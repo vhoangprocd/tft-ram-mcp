@@ -1,0 +1,135 @@
+{
+  "device": {
+    "model": "Android Landscape (2340x1080 reference)",
+    "serial": "",
+    "package": "com.riotgames.league.teamfighttacticsvn",
+    "version": "rls-19.1.0.6110175.Set19.Shipping.live",
+    "resolution_landscape": {
+      "width": 2340,
+      "height": 1080,
+      "raw_screencap_format": 1,
+      "raw_screencap_bytes": 10108816
+    }
+  },
+  "lobby_and_onboarding": {
+    "pengus_journey_entry": [400, 240],
+    "pengus_journey_skip_icon": [2258, 148],
+    "pengus_journey_skip_button": [1220, 770],
+    "pengus_journey_skip_confirm": [1320, 638],
+    "normal_start_button": [1985, 875],
+    "home_play_button": [1960, 920],
+    "home_normal_mode_card": [950, 380],
+    "home_ranked_mode_card": [1273, 420],
+    "home_profile_avatar": [216, 66],
+    "dialog_confirm_checkmark": [1170, 600],
+    "match_found_accept": [1170, 795],
+    "back_button_top_left": [240, 60],
+    "settings_button": [2175, 58],
+    "settings_close_x": [1942, 155],
+    "missions_drawer_button": [1980, 58],
+    "team_planner_button": [1888, 58]
+  },
+  "in_game": {
+    "shop_toggle_bag": [2245, 965],
+    "buy_xp": [195, 955],
+    "sell_champ_left_zone": [195, 940],
+    "reroll": [2200, 710],
+    "shop_cards_y": 285,
+    "shop_cards_x": [940, 1250, 1560, 1865, 2170],
+    "shop_card_dark_bars_y": 370,
+    "bench_y": 950,
+    "bench_x": [607, 747, 887, 1027, 1166, 1306, 1446, 1585, 1725],
+    "board_row3_front_mid": [
+      [822, 618], [962, 618], [1101, 618], [1240, 618], [1380, 618], [1519, 618], [1659, 618]
+    ],
+    "board_row4_backline": [
+      [791, 820], [943, 820], [1095, 820], [1247, 820], [1399, 820], [1550, 820], [1702, 820]
+    ],
+    "board_rows_xy": [
+      [[791, 820], [943, 820], [1095, 820], [1247, 820], [1399, 820], [1550, 820], [1702, 820]],
+      [[735, 714], [880, 714], [1025, 714], [1171, 714], [1316, 714], [1461, 714], [1607, 714]],
+      [[822, 618], [962, 618], [1101, 618], [1240, 618], [1380, 618], [1519, 618], [1659, 618]],
+      [[769, 528], [903, 528], [1037, 528], [1171, 528], [1305, 528], [1438, 528], [1572, 528]]
+    ],
+    "android_gesture_safe_box": {
+      "x_min": 165,
+      "x_max": 2175,
+      "y_min": 65,
+      "y_max": 1010,
+      "note": "MIUI 14 / Android 13 full-screen edge gesture guard: NEVER start swipes/drags at x<165, x>2175, y<65, or y>1010 (triggers System Back / Home gesture)."
+    },
+    "item_bench_slots": [
+      [185, 205], [282, 205],
+      [185, 310], [282, 310],
+      [185, 415], [282, 415],
+      [185, 520], [282, 520],
+      [185, 625], [282, 625]
+    ],
+    "item_bench_note": "Live-verified 2x5 TFT Mobile item bench (x=185, 282; y=205..625, 105px pitch). All 10 slots strictly satisfy x>=185>=165 (zero MIUI Back Gesture) and equip onto board hexes even while shop is open.",
+    "augment_or_anvil_center": [1260, 560],
+    "augment_left": [760, 560],
+    "augment_right": [1760, 560],
+    "carousel_center": [1170, 520],
+    "orb_sweep_points": [
+      [660, 480], [1260, 470], [1760, 520],
+      [1700, 730], [1100, 730], [660, 700]
+    ],
+    "scoreboard_slots_x": 2285,
+    "scoreboard_slots_y": [175, 255, 335, 415, 495, 575, 655, 735],
+    "home_board_return": [2245, 965],
+    "exit_now_eliminated": [1170, 678],
+    "post_game_continue_center": [1170, 930],
+    "post_game_continue_right": [1985, 875]
+  },
+  "pixel_probes": {
+    "lobby_start_cyan_3pts": [[1850, 875], [1985, 875], [2120, 875]],
+    "shop_bag_gold_pt": [2200, 920],
+    "shop_open_dark_bars": [[860, 315], [1480, 315]],
+    "in_game_gear_bright_pt": [2045, 60]
+  },
+  "ocr_crops": {
+    "stage": [850, 0, 1080, 52],
+    "timer": [1340, 0, 1585, 52],
+    "gold": [2210, 942, 2296, 996],
+    "level": [268, 996, 318, 1038],
+    "level_fallback": [110, 810, 460, 1055],
+    "xp_text": [150, 832, 260, 872],
+    "shop_name_bars": [
+      [795, 348, 1030, 392],
+      [1103, 348, 1338, 392],
+      [1411, 348, 1646, 392],
+      [1719, 348, 1954, 392],
+      [2027, 348, 2262, 392]
+    ],
+    "shop_card_portraits": [
+      [805, 165, 1065, 342],
+      [1113, 165, 1373, 342],
+      [1421, 165, 1681, 342],
+      [1729, 165, 1989, 342],
+      [2037, 165, 2297, 342]
+    ],
+    "active_traits": [180, 140, 390, 620],
+    "scoreboard": [2080, 135, 2335, 770],
+    "augment_cards": [
+      [560, 480, 960, 700],
+      [1060, 480, 1460, 700],
+      [1560, 480, 1960, 700]
+    ],
+    "lobby_top_left_header": [150, 20, 650, 110],
+    "lobby_bottom_right_button": [1720, 820, 2240, 1000],
+    "dialog_center_box": [720, 340, 1620, 740],
+    "match_found_accept_box": [960, 740, 1380, 860],
+    "match_history_row1_placement": [215, 160, 295, 205],
+    "match_history_row1_meta": [150, 120, 700, 240]
+  },
+  "tft_log_signals": {
+    "device_log_path": "/sdcard/Android/data/com.riotgames.league.teamfighttacticsvn/files/UnrealGame/TFT/TFT/Saved/Logs/TFT.log",
+    "planning_phase": "Phase[ETFTPhaseType::PlanningDeparture]",
+    "combat_phase": "Phase[ETFTPhaseType::CombatDeparture]",
+    "carousel_enter": "WB_Carousel_FG_C_",
+    "augment_choice": "WB_AugmentChoice_Mobile_C_",
+    "shop_active": "WB_Shop_mobile19_C_",
+    "unit_purchase": "Audio.Event.VO.Unit.Purchase",
+    "combat_victory": "Audio.Event.VO.Army.Round.UnitCombatVictory"
+  }
+}

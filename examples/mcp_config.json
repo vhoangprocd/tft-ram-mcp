@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tft-ram": {
+      "command": "python3",
+      "args": ["/path/to/tft-ram-mcp/mcp_server.py"],
+      "env": {
+        "TFT_ADB_SERIAL": "",
+        "TFT_PACKAGE": "com.riotgames.league.teamfighttacticsvn"
+      }
+    }
+  }
+}

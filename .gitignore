@@ -1,0 +1,19 @@
+# Compiled ARM64 native binaries
+native/tft_state
+native/touchctl
+native/uobj_scan
+native/libs/
+*.so
+*.o
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime & secrets
+.env
+*.log
+*.jsonl
+*.bin
