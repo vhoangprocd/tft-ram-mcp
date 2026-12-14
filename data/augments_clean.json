@@ -1,0 +1,6124 @@
+[
+  {
+    "apiName": "DA_AdvancedLoan",
+    "name": "Vay Tạm Ứng",
+    "en_name": "Advanced Loan",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 24 Vàng. Nâng cấp tiếp theo của bạn bị giảm 1 bậc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Variant.AdvancedLoan"
+    ],
+    "icon": "T_AugmentIcon_AdvancedLoan"
+  },
+  {
+    "apiName": "DA_AdvancedLoanPlus",
+    "name": "Vay Tạm Ứng+",
+    "en_name": "Advanced Loan+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 33 Vàng. Nâng cấp tiếp theo của bạn bị giảm 1 bậc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Variant.AdvancedLoan"
+    ],
+    "icon": "T_AugmentIcon_AdvancedLoanPlus"
+  },
+  {
+    "apiName": "DA_19_AimHigh",
+    "name": "Hướng Tới Đỉnh Cao",
+    "en_name": "Aim High",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "2 lần đầu tiên bạn mua 1 tướng 5 vàng có thể mở khóa riêng biệt, nhận 1 trang bị khuyên dùng cho tướng đó.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.AimHigh"
+    ],
+    "icon": "T_AugmentIcon_AimHigh"
+  },
+  {
+    "apiName": "DA_AllThatShimmers",
+    "name": "Kim Long Lấp Lánh",
+    "en_name": "All That Shimmers",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Chọn 1 Tạo Tác sinh vàng. Nhận 1 Nam Châm Ma Thuật.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.AllThatShimmers"
+    ],
+    "icon": "T_AugmentIcon_AllThatShimmers_Gold_Big"
+  },
+  {
+    "apiName": "DA_AllThatShimmers+",
+    "name": "Kim Long Lấp Lánh+",
+    "en_name": "All That Shimmers+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Chọn 1 Tạo Tác sinh vàng. Nhận 1 Nam Châm Ma Thuật và 4 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.AllThatShimmers"
+    ],
+    "icon": "T_AugmentIcon_AllThatShimmers_Gold_Big"
+  },
+  {
+    "apiName": "DA_ArcaneViktory",
+    "name": "Arcane Viktor-y",
+    "en_name": "Arcane Viktor-y",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Sau 8 giây giao tranh, làm choáng đội địch trong 1.5 giây. Lặp lại hiệu ứng này sau 18 giây giao tranh.\n\nĐTCL Macao Open, 2024",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ArcaneViktory"
+    ],
+    "icon": "T_AugmentIcon_ArcaneViktory_AugmentMasks"
+  },
+  {
+    "apiName": "DA_ArmedAndGenerous",
+    "name": "Vũ Trang Và Hào Phóng",
+    "en_name": "Armed and Generous",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Kiếm Súng Hextech. Hiệu ứng hồi máu cho đồng minh của các Kiếm Súng giờ cũng áp dụng lên mục tiêu thứ hai với 75% hiệu quả.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ArmedAndGenerous",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "t_augmenticon_ArmedandGenerous"
+  },
+  {
+    "apiName": "DA_ArmorStand",
+    "name": "Giá Treo Giáp",
+    "en_name": "Armor Stand",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Nhận 1 Hình Nhân mang Găng Đạo Tặc. Nó luôn xuất hiện trang bị Đỡ Đòn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Omelas"
+    ],
+    "icon": "T_AugmentIcon_Armor_Stand"
+  },
+  {
+    "apiName": "DA_Ascension",
+    "name": "Thăng Hoa",
+    "en_name": "Ascension",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Sau 12 giây giao tranh, các tướng của bạn nhận thêm 35% Khuếch Đại Sát Thương.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Ascension"
+    ],
+    "icon": "T_AugmentIcon_Ascension"
+  },
+  {
+    "apiName": "DA_PartialAscension",
+    "name": "Bán Thăng Hoa",
+    "en_name": "Partial Ascension",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Sau 12 giây giao tranh, các tướng của bạn nhận thêm 20% Khuếch Đại Sát Thương.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Ascension"
+    ],
+    "icon": "T_AugmentIcon_Ascension"
+  },
+  {
+    "apiName": "DA_AugmentedPower",
+    "name": "Nâng Tầm Uy Lực",
+    "en_name": "Augmented Power",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nâng Cấp tiếp theo của bạn được tăng một bậc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.AugmentedPower"
+    ],
+    "icon": "T_AugmentIcon_AugmentedPower"
+  },
+  {
+    "apiName": "DA_BacklineBlueprint",
+    "name": "Sơ Đồ Tuyến Sau",
+    "en_name": "Backline Blueprint",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 tướng 3 vàng không phải Đỡ Đòn và 1 Ấn phù hợp với hệ của tướng đó.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BacklineBlueprint"
+    ],
+    "icon": "T_AugmentIcon_BacklineBlueprint"
+  },
+  {
+    "apiName": "DA_BattleOfTheBands",
+    "name": "Ban Nhạc Đại Chiến",
+    "en_name": "Battle of the Bands",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nếu bạn có 2 Ban Nhạc đang kích hoạt trở lên, đội của bạn nhận 18% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BattleOfTheBands"
+    ],
+    "icon": "T_AugmentIcon_BattleoftheBands"
+  },
+  {
+    "apiName": "DA_BigGrabBag",
+    "name": "Túi Đồ Cỡ Đại",
+    "en_name": "Big Grab Bag",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 3 trang bị thành phần ngẫu nhiên, 2 vàng và 1 Búa Rèn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_BigGrabBag_Gold_Big"
+  },
+  {
+    "apiName": "DA_BirthdayPresent",
+    "name": "Quà Sinh Nhật",
+    "en_name": "Birthday Present",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận một tướng 2 sao và 1 vàng mỗi lần bạn lên cấp. Bậc của tướng sẽ là cấp của bạn trừ 4 (tối đa: 5 vàng).",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_GoldenGifts"
+  },
+  {
+    "apiName": "DA_VIPAccess",
+    "name": "Hộp Mù",
+    "en_name": "Blind Box",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất 5 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "t_augmenticon_blindbox"
+  },
+  {
+    "apiName": "DA_VIPAccessII",
+    "name": "Túi Mù II",
+    "en_name": "Blind Box II",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên, nhưng mất 8 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_Bargain_Bin"
+  },
+  {
+    "apiName": "DA_VIPAccessIIPlus",
+    "name": "Hộp Mù II",
+    "en_name": "Blind Box II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên, nhưng mất 12 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_Bargain_Bin"
+  },
+  {
+    "apiName": "DA_VIPAccessPlus",
+    "name": "Hộp Mù",
+    "en_name": "Blind Box",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất 8 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_Bargain_Bin"
+  },
+  {
+    "apiName": "DA_VIPAccessPlusPlus",
+    "name": "Hộp Mù",
+    "en_name": "Blind Box",
+    "rarity": "Silver",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất 14 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_Bargain_Bin"
+  },
+  {
+    "apiName": "DA_BodyguardTraining",
+    "name": "Huấn Luyện Cận Vệ",
+    "en_name": "Bodyguard Training",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Các đồng minh nhận 15 Giáp và Kháng Phép, tăng thêm 2 với mỗi cấp người chơi.\n\nChung Kết Thế Giới Thời Đại Công Nghệ, 2022",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BodyguardTraining"
+    ],
+    "icon": "T_AugmentIcon_BodyguardTraining"
+  },
+  {
+    "apiName": "DA_BonusGift",
+    "name": "Quà Tặng Thêm",
+    "en_name": "Bonus Gifts",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Bất cứ khi nào bạn mở hộp vật phẩm, bạn có 35% cơ hội nhận được 1 hộp vật phẩm xám. Nhận 1 hộp vật phẩm xám.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BonusGift",
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_BonusGift"
+  },
+  {
+    "apiName": "DA_BonusGiftPlus",
+    "name": "Quà Tặng Thêm+",
+    "en_name": "Bonus Gifts+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Bất cứ khi nào bạn mở hộp vật phẩm, bạn có 35% cơ hội nhận được 1 hộp vật phẩm xám. Nhận 2 hộp vật phẩm xám.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BonusGift",
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_BonusGift"
+  },
+  {
+    "apiName": "DA_BoosterBox",
+    "name": "Hộp Tăng Cường",
+    "en_name": "Booster Box",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Ngay bây giờ và vào thời điểm bắt đầu của 2 vòng tiếp theo, nhận 1 gói tướng. (Đảm bảo có ít nhất một tướng dạng ba chiều!)",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BoosterPack",
+      "Augment.Category.Economic"
+    ],
+    "icon": "t_augmenticon_boosterbox"
+  },
+  {
+    "apiName": "DA_BoosterPack",
+    "name": "Gói Tăng Cường",
+    "en_name": "Booster Pack",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận các tướng ngẫu nhiên có tổng giá là 12 vàng. (Đảm bảo có ít nhất một tướng 3 vàng!)",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BoosterPack",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_BoosterPack1"
+  },
+  {
+    "apiName": "DA_BoosterPackPlus",
+    "name": "Gói Tăng Cường+",
+    "en_name": "Booster Pack+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận các tướng ngẫu nhiên có tổng giá là 18 vàng. (Đảm bảo có ít nhất một tướng 4 vàng!)",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BoosterPack",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_BoosterPack3"
+  },
+  {
+    "apiName": "DA_BoosterPackPlusPlus",
+    "name": "Gói Tăng Cường++",
+    "en_name": "Booster Pack++",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận các tướng ngẫu nhiên có tổng giá là 26 vàng. (Đảm bảo có ít nhất một tướng 5 vàng!)",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BoosterPack",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_BoosterPack2"
+  },
+  {
+    "apiName": "DA_BoxingLessons",
+    "name": "Tập Chịu Đòn",
+    "en_name": "Boxing Lessons",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 30 Máu với mỗi đồng minh bắt đầu giao tranh ở 2 hàng đầu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BoxingLessons",
+      "Augment.Category.Positioning.Line"
+    ],
+    "icon": "T_AugmentIcon_BoxingLessons"
+  },
+  {
+    "apiName": "DA_BranchingOut",
+    "name": "Phân Nhánh",
+    "en_name": "Branching Out",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn ngẫu nhiên.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BranchingOut",
+      "Augment.Category.GrantsEmblem"
+    ],
+    "icon": "T_AugmentIcon_BranchingOut"
+  },
+  {
+    "apiName": "DA_BranchingOutPlus",
+    "name": "Phân Nhánh+",
+    "en_name": "Branching Out+",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Ấn ngẫu nhiên và 1 Búa Rèn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BranchingOut",
+      "Augment.Category.GrantsEmblem"
+    ],
+    "icon": "T_AugmentIcon_BranchingOut"
+  },
+  {
+    "apiName": "DA_BronzeForLifeI",
+    "name": "Tất Tay Bậc Đồng",
+    "en_name": "Bronze For Life",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 2.5% Khuếch Đại Sát Thương cho mỗi tộc/hệ bậc Đồng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BronzeForLife",
+      "Augment.Complexity.Complex"
+    ],
+    "icon": "T_AugmentIcon_BronzeForLife"
+  },
+  {
+    "apiName": "DA_BronzeForLifeII",
+    "name": "Tất Tay Bậc Đồng II",
+    "en_name": "Bronze For Life II",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 2.5% Khuếch Đại Sát Thương và 2.5 Giáp & Kháng Phép cho mỗi tộc/hệ bậc Đồng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BronzeForLife",
+      "Augment.Complexity.Complex"
+    ],
+    "icon": "T_AugmentIcon_BronzeForLife"
+  },
+  {
+    "apiName": "DA_BuildABud",
+    "name": "Tự Lập Đội",
+    "en_name": "Build A Bud",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 tướng 1 vàng 3 sao ngẫu nhiên. Nhận 9 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BuildaBud"
+    ],
+    "icon": "T_AugmentIcon_BuildABud"
+  },
+  {
+    "apiName": "DA_BundleOShrooms",
+    "name": "Bó Nấm II",
+    "en_name": "Bundle o' Shrooms II",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 11 nấm, mỗi cây cho 1 lượt đổi, 2 XP hoặc 3 Máu Linh Thú.\n\nNấm có một tỉ lệ nhỏ trở nên KHỔNG LỒ và cho gấp đôi chiến lợi phẩm.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_Bundle_o__Shrooms"
+  },
+  {
+    "apiName": "DA_BundleOShrooms",
+    "name": "Bó Nấm",
+    "en_name": "Bundle o' Shrooms",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 6 nấm, mỗi cây cho 1 lượt đổi, 2 XP hoặc 3 Máu Linh Thú.\n\nNấm có một tỉ lệ nhỏ trở nên KHỔNG LỒ và cho gấp đôi chiến lợi phẩm.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_Bundle_o__Shrooms"
+  },
+  {
+    "apiName": "DA_CalculatedLoss",
+    "name": "Thua Có Tính Toán",
+    "en_name": "Calculated Loss",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Sau khi thua giao tranh, nhận 2 vàng và 1 lượt đổi Cửa Hàng miễn phí.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeTockers",
+      "Augment.Variant.CalculatedLoss"
+    ],
+    "icon": "T_AugmentIcon_CalculatedLoss_Gold_Big"
+  },
+  {
+    "apiName": "DA_CalledShot",
+    "name": "Đòn Quyết Định",
+    "en_name": "Called Shot",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Đặt chuỗi thắng của bạn thành +4. Nhận 4 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_CalledShot"
+  },
+  {
+    "apiName": "DA_CapitalGainsI",
+    "name": "Tăng Vốn",
+    "en_name": "Capital Gains",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Tích trữ vàng bằng với lượng lợi tức bạn kiếm được. Ở vòng 3-3, nhận lượng vàng bằng 100% số vàng đã tích trữ. Nhận ngay 1 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_CapitalGains"
+  },
+  {
+    "apiName": "DA_CapitalGainsII",
+    "name": "Tăng Vốn II",
+    "en_name": "Capital Gains II",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Tích trữ vàng bằng với lượng lợi tức bạn kiếm được. Ở vòng 3-3, nhận lượng vàng bằng 125% số vàng đã tích trữ. Nhận ngay 3 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_CapitalGains"
+  },
+  {
+    "apiName": "DA_CaretakersAlly",
+    "name": "Đồng Minh Của Bụt",
+    "en_name": "Caretaker's Ally",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận ngay 1 tướng 2 vàng ngẫu nhiên. Mỗi lần thăng cấp, nhận được tướng này một lần nữa.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_CaretakersAlly"
+  },
+  {
+    "apiName": "DA_CasterApprentice",
+    "name": "Thuật Sư Tập Sự",
+    "en_name": "Caster Apprentice",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Nước Mắt Nữ Thần. Sau 3 giao tranh người chơi, nhận 1 Gậy Quá Khổ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Caster_Apprentice"
+  },
+  {
+    "apiName": "DA_BeltSmith1",
+    "name": "Thợ Rèn Đai",
+    "en_name": "Beltsmith",
+    "rarity": "Silver",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Đai Khổng Lồ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Variant.Beltsmith"
+    ],
+    "icon": "t_augmenticon_beltsmith"
+  },
+  {
+    "apiName": "DA_BeltSmith2",
+    "name": "Thợ Rèn Đai II",
+    "en_name": "Beltsmith II",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên ghép từ Đai Khổng Lồ ngay lập tức và 1 trang bị nữa sau 1 vòng đấu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Variant.Beltsmith"
+    ],
+    "icon": "t_augmenticon_beltsmith"
+  },
+  {
+    "apiName": "DA_StaffSmith1",
+    "name": "Thợ Rèn Gậy",
+    "en_name": "Staffsmith",
+    "rarity": "Silver",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Gậy Quá Khổ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_StaffSmith1"
+  },
+  {
+    "apiName": "DA_SwordSmith1",
+    "name": "Thợ Rèn Kiếm",
+    "en_name": "Swordsmith",
+    "rarity": "Silver",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Kiếm B.F.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_SwordSmith1"
+  },
+  {
+    "apiName": "DA_CelestialBlessingI",
+    "name": "Thiên Giới Ban Phước",
+    "en_name": "Celestial Blessing",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 12% Hút Máu Toàn Phần. Lượng hồi máu phụ trội sẽ được chuyển thành lá chắn, tối đa 200 Máu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CelestialBlessing"
+    ],
+    "icon": "T_AugmentIcon_Celestial-Blessings-I_TFT_Set16"
+  },
+  {
+    "apiName": "DA_CelestialBlessingII",
+    "name": "Phước Lành Vũ Trụ II",
+    "en_name": "Celestial Blessing II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 18% Hút Máu Toàn Phần. Lượng hồi máu phụ trội sẽ được chuyển thành lá chắn, tối đa 400 Máu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CelestialBlessing"
+    ],
+    "icon": "T_AugmentIcon_Celestial-Blessings-I_TFT_Set16"
+  },
+  {
+    "apiName": "DA_CelestialBlessingIII",
+    "name": "Phước Lành Vũ Trụ III",
+    "en_name": "Celestial Blessing III",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 25% Hút Máu Toàn Phần. Lượng hồi máu phụ trội sẽ được chuyển thành lá chắn, tối đa 1000 Máu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CelestialBlessing"
+    ],
+    "icon": "T_AugmentIcon_Celestial-Blessings-I_TFT_Set16"
+  },
+  {
+    "apiName": "DA_ChallengersGrace",
+    "name": "Ân Huệ Thách Đấu",
+    "en_name": "Challenger's Grace",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Ở đầu giao tranh, đồng minh tăng 30% Tốc Độ Đánh trong 4 giây. Khi tham gia hạ gục, đồng minh lướt tới mục tiêu tiếp theo và nhận lại hiệu ứng này.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ChallengersGrace"
+    ],
+    "icon": "T_AugmentIcon_ChallengersGrace"
+  },
+  {
+    "apiName": "DA_ChampDelivery",
+    "name": "Phân Phối Tướng",
+    "en_name": "Champ Delivery",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 3 tướng 2 vàng. Sau 6 vòng, nhận thêm 3 tướng cùng bậc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_ChampDelivery"
+  },
+  {
+    "apiName": "DA_ChampDeliveryPlus",
+    "name": "Phân Phối Tướng+",
+    "en_name": "Champ Delivery+",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 3 tướng 3 vàng. Sau 6 vòng, nhận thêm 3 tướng cùng bậc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_ChampDelivery"
+  },
+  {
+    "apiName": "DA_ChampDeliveryPlusPlus",
+    "name": "Phân Phối Tướng++",
+    "en_name": "Champ Delivery++",
+    "rarity": "Silver",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 3 tướng 4 vàng. Sau 6 vòng, nhận thêm 3 tướng cùng bậc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_ChampDelivery"
+  },
+  {
+    "apiName": "DA_ChampionAirdrop",
+    "name": "Tiếp Tế Tướng",
+    "en_name": "Champion Airdrop",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận ngay 3 tướng 2 vàng và thêm 3 tướng nữa cùng bậc giá sau 5 vòng. Sau mỗi lần thả vật phẩm, tăng thời gian chờ giữa các vòng và số lượng tướng thêm 1.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ChampionAirdrop"
+    ],
+    "icon": "T_AugmentIcon_Champion_Airdrop"
+  },
+  {
+    "apiName": "DA_CheatCode",
+    "name": "Mã Gian Lận",
+    "en_name": "Cheat Code",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Ngay bây giờ và khi bắt đầu mỗi vòng đấu, nhận được một mã gian lận mới. Lần đầu tiên bạn thực hiện chính xác chuỗi hành động đó, nhận một phần thưởng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CheatCode",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "t_augmenticon_cheatcode"
+  },
+  {
+    "apiName": "DA_CheatCodeGold",
+    "name": "Mã Gian Lận II",
+    "en_name": "Cheat Code II",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Ngay bây giờ và khi bắt đầu mỗi vòng đấu, nhận được một mã gian lận mới. Lần đầu tiên bạn thực hiện chính xác chuỗi hành động đó, nhận một phần thưởng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CheatCode",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "t_augmenticon_cheatcode"
+  },
+  {
+    "apiName": "DA_CheatCodePrismatic",
+    "name": "Mã Gian Lận III",
+    "en_name": "Cheat Code III",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Ngay bây giờ và khi bắt đầu mỗi vòng đấu, nhận được một mã gian lận mới. Lần đầu tiên bạn thực hiện chính xác chuỗi hành động đó, nhận một phần thưởng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CheatCode",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "t_augmenticon_cheatcode"
+  },
+  {
+    "apiName": "DA_ClearMind",
+    "name": "Thông Thoáng",
+    "en_name": "Clear Mind",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nếu không có tướng trong hàng chờ khi kết thúc giao tranh người chơi, nhận 3 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ClearMind",
+      "Augment.Property.GrantsXP",
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeDoubleUp"
+    ],
+    "icon": "T_AugmentIcon_ClearMind_Gold_Big"
+  },
+  {
+    "apiName": "DA_ClockworkAccelerator",
+    "name": "Động Cơ Tăng Tốc",
+    "en_name": "Clockwork Accelerator",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn được tăng 12% Tốc Độ Đánh sau mỗi 3 giây giao tranh.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_ClockworkAccelerator"
+  },
+  {
+    "apiName": "DA_Cloning",
+    "name": "Nhân Bản",
+    "en_name": "Cloning",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Sau mỗi giao tranh người chơi, nhận 1 bản sao của một tướng ngẫu nhiên trên bàn đấu của bạn.\n\nNếu bạn có ít hơn 3 tướng khác nhau, bạn có thể nhận vàng thay vì tướng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Cloning"
+    ],
+    "icon": "T_AugmentIcon_Cloning"
+  },
+  {
+    "apiName": "DA_ClutteredMind",
+    "name": "Bừa Bộn",
+    "en_name": "Cluttered Mind",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 4 tướng 1 vàng ngay lập tức. Nếu hàng chờ của bạn đầy khi kết thúc giao tranh người chơi, nhận 3 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ClearMind",
+      "Augment.Category.Economic",
+      "Augment.Property.GrantsXP",
+      "Augment.Mode.ExcludeDoubleUp"
+    ],
+    "icon": "T_AugmentIcon_ClutteredMind_Gold_Big"
+  },
+  {
+    "apiName": "DA_CognitiveTax",
+    "name": "Thuế Nhận Thức",
+    "en_name": "Cognitive Tax",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 8 vàng và 1 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CognitiveTax",
+      "Augment.Rarity.Common",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_Cognitive-Tax_TFT_Set17"
+  },
+  {
+    "apiName": "DA_CognitiveTaxPlus",
+    "name": "Thuế Nhận Thức+",
+    "en_name": "Cognitive Tax+",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 12 vàng và 3 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CognitiveTax",
+      "Augment.Rarity.Common",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_Cognitive-Tax_TFT_Set17"
+  },
+  {
+    "apiName": "DA_ComebackStory",
+    "name": "Cố Gắng Lật Kèo",
+    "en_name": "Comeback Story",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Đội của bạn nhận 4 Máu và 0.4% Tốc Độ Đánh với mỗi Máu người chơi đã mất.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ComebackStory",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_ComebackStory"
+  },
+  {
+    "apiName": "DA_CommerceCore",
+    "name": "Trung Tâm Thương Mại",
+    "en_name": "Commerce Core",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 16 lượt đổi cửa hàng miễn phí ngay lập tức và 3 lượt đổi mỗi vòng đấu cho đến hết trận.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CommerceCore",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_CommerceCore"
+  },
+  {
+    "apiName": "DA_ConstructACompanion",
+    "name": "Người Bạn Vàng",
+    "en_name": "Construct a Companion",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Tướng 1 vàng tiếp theo bạn mua được nâng lên 3 sao. Nhận 2 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ConstructACompanion"
+    ],
+    "icon": "T_AugmentIcon_ConstructACompanion"
+  },
+  {
+    "apiName": "DA_ForgeAFriend",
+    "name": "Chế Tạo Bằng Hữu",
+    "en_name": "Forge A Friend",
+    "rarity": "Silver",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Tướng 1 vàng tiếp theo bạn mua được nâng lên 3 sao. Nhận 5 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ForgeAFriend"
+    ],
+    "icon": "T_AugmentIcon_ConstructACompanion"
+  },
+  {
+    "apiName": "DA_Corrosion",
+    "name": "Ăn Mòn",
+    "en_name": "Corrosion",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Tướng địch đứng ở 2 hàng trên sẽ bị mất 3 Giáp và Kháng Phép sau mỗi 2 giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Corrosion"
+    ],
+    "icon": "T_AugmentIcon_Corrosion"
+  },
+  {
+    "apiName": "DA_CritQuintessence",
+    "name": "Ngọc Chí Mạng",
+    "en_name": "Crit Rune",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 8 vàng. Đội của bạn nhận 1% Tỉ Lệ Chí Mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CritQuintessence",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_Crit_Quintessence"
+  },
+  {
+    "apiName": "DA_CritQuintessence",
+    "name": "Ngọc Chí Mạng+",
+    "en_name": "Crit Rune+",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 14 vàng. Đội của bạn nhận 1% Tỉ Lệ Chí Mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CritQuintessence",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_Crit_Quintessence"
+  },
+  {
+    "apiName": "DA_CursedCrown",
+    "name": "Vương Miện Hắc Hóa",
+    "en_name": "Cursed Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Tăng +2 số lượng tướng tối đa, nhưng bạn sẽ nhận gấp đôi sát thương lên Linh Thú khi thua giao tranh người chơi.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CursedCrown",
+      "Augment.Category.GrantsItems",
+      "Augment.Complexity.Complex",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_CursedCrown"
+  },
+  {
+    "apiName": "DA_GoldDestiny",
+    "name": "Vận Mệnh Vàng",
+    "en_name": "Gold Destiny",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên và 3 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_destiny"
+  },
+  {
+    "apiName": "DA_GoldDestinyPlus",
+    "name": "Vận Mệnh Vàng+",
+    "en_name": "Gold Destiny+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên và 5 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_destiny"
+  },
+  {
+    "apiName": "DA_PrismaticDestiny",
+    "name": "Vận Mệnh Kim Cương",
+    "en_name": "Prismatic Destiny",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên và 2 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_destiny"
+  },
+  {
+    "apiName": "DA_PrismaticDestinyPlus",
+    "name": "Vận Mệnh Kim Cương+",
+    "en_name": "Prismatic Destiny+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên và 7 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_destiny"
+  },
+  {
+    "apiName": "DA_SilverDestiny",
+    "name": "Vận Mệnh Bạc",
+    "en_name": "Silver Destiny",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Bạc và 2 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_destiny"
+  },
+  {
+    "apiName": "DA_SilverDestinyPlus",
+    "name": "Vận Mệnh Bạc+",
+    "en_name": "Silver Destiny+",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Bạc và 4 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_destiny"
+  },
+  {
+    "apiName": "DA_SilverDestinyPlusPlus",
+    "name": "Vận Mệnh Bạc++",
+    "en_name": "Silver Destiny++",
+    "rarity": "Silver",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 Nâng Cấp Bạc và 7 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Destiny",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_destiny"
+  },
+  {
+    "apiName": "DA_DoubleTrouble",
+    "name": "Cặp Đôi Hoàn Cảnh",
+    "en_name": "Double Trouble",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Khi triển khai đúng 2 bản sao của một tướng, cả 2 tướng đó được tăng 30% SMCK & SMPT, và 30 Giáp & Kháng Phép. Khi ghép tướng 3 sao, nhận 1 bản sao 2 sao.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Complexity.Complex",
+      "Augment.Category.Reroll"
+    ],
+    "icon": "T_AugmentIcon_DoubleTrouble_Gold"
+  },
+  {
+    "apiName": "DA_DuoQueue",
+    "name": "Hàng Chờ Đấu Đôi",
+    "en_name": "Duo Queue",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 2 tướng 5 vàng ngẫu nhiên và 2 bản sao của một trang bị thành phần ngẫu nhiên.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_DuoQueue"
+  },
+  {
+    "apiName": "DA_DuplicatorDeal",
+    "name": "Ưu Đãi Nhân Bản",
+    "en_name": "Duplicator Deal",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 3 Máy Sao Chép Tướng. Bạn không thể nâng tướng lên 3 sao nữa.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Complexity.Complex",
+      "Augment.Mode.ExcludeChonccsTreasure",
+      "Augment.Mode.ExcludeDoubleUp"
+    ],
+    "icon": "T_AugmentIcon_Duplicator_Deal"
+  },
+  {
+    "apiName": "DA_EarlyLearnings",
+    "name": "Bài Học Sơ Khai",
+    "en_name": "Early Learnings",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Đội của bạn nhận 3% Sức Mạnh Công Kích & Sức Mạnh Phép Thuật. Lượng này sẽ tăng thêm 1% sau mỗi giao tranh người chơi. Tướng 1 vàng nhận gấp đôi.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.EarlyLearnings",
+      "Augment.Category.Reroll"
+    ],
+    "icon": "T_AugmentIcon_EarlyLearning"
+  },
+  {
+    "apiName": "DA_ElectrochargeI",
+    "name": "Tụ Điện",
+    "en_name": "Electrocharge",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Mỗi khi đồng minh nhận 4 đòn đánh, họ sẽ gây 25 - 80 (dựa trên Giai Đoạn hiện tại) sát thương phép lên kẻ địch gần đó (1 giây hồi chiêu).",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Electrocharge"
+    ],
+    "icon": "T_AugmentIcon_Electrocharge-I"
+  },
+  {
+    "apiName": "DA_ElectrochargeII",
+    "name": "Tụ Điện II",
+    "en_name": "Electrocharge II",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Mỗi khi đồng minh nhận 4 đòn đánh, họ sẽ gây 55 - 110 (dựa trên Giai Đoạn hiện tại) sát thương phép lên kẻ địch gần đó (1 giây hồi chiêu).",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Electrocharge"
+    ],
+    "icon": "T_AugmentIcon_Electrocharge-I"
+  },
+  {
+    "apiName": "DA_EpicRolldown",
+    "name": "Xúc Xắc Hoành Tráng",
+    "en_name": "Epic Rolldown",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Khi đạt Cấp 8, nhận 20 lượt đổi Cửa Hàng.\n\nGiải Vô Địch Runeterra Tái Hợp, 2023",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.EpicRolldown",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_EpicRolldown"
+  },
+  {
+    "apiName": "DA_Epoch",
+    "name": "Kỷ Nguyên",
+    "en_name": "Epoch",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Ngay lập tức, và khi bắt đầu mỗi giai đoạn, nhận 4 XP và 2 lượt đổi miễn phí.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Epoch",
+      "Augment.Category.Economic",
+      "Augment.Property.GrantsXP",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_Epoch"
+  },
+  {
+    "apiName": "DA_EpochPlus",
+    "name": "Kỷ Nguyên+",
+    "en_name": "Epoch+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Ngay lập tức, và khi bắt đầu mỗi giai đoạn, nhận 8 XP và 2 lượt đổi miễn phí.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Epoch",
+      "Augment.Category.Economic",
+      "Augment.Property.GrantsXP",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_Epoch"
+  },
+  {
+    "apiName": "DA_ExplosiveGrowth",
+    "name": "Tăng Trưởng Bùng Nổ",
+    "en_name": "Explosive Growth",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 7 XP ngay bây giờ và khi bắt đầu 3 vòng đấu tiếp theo.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ExplosiveGrowth",
+      "Augment.Property.GrantsXP",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_Explosive-Growth"
+  },
+  {
+    "apiName": "DA_ExplosiveGrowthPlus",
+    "name": "Tăng Trưởng Bùng Nổ+",
+    "en_name": "Explosive Growth+",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 9 XP ngay bây giờ và khi bắt đầu 3 vòng đấu tiếp theo.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ExplosiveGrowth",
+      "Augment.Category.Economic",
+      "Augment.Property.GrantsXP"
+    ],
+    "icon": "T_AugmentIcon_Explosive-Growth"
+  },
+  {
+    "apiName": "DA_FeelingLucky",
+    "name": "Cảm Thấy May Mắn",
+    "en_name": "Feeling Lucky",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 12 vàng, sau đó tung đồng xu. Nếu ra mặt ngửa, nhận thêm 4 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.FeelingLucky",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_FeelingLucky"
+  },
+  {
+    "apiName": "DA_FeelingLucky",
+    "name": "Cảm Thấy May Mắn+",
+    "en_name": "Feeling Lucky+",
+    "rarity": "Silver",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 18 vàng, sau đó tung đồng xu. Nếu ra mặt ngửa, nhận thêm 6 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.FeelingLucky",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_FeelingLucky"
+  },
+  {
+    "apiName": "DA_FighterApprentice",
+    "name": "Đấu Sĩ Tập Sự",
+    "en_name": "Fighter Apprentice",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận Găng Đấu Tập. Sau 3 giao tranh người chơi, nhận 1 Giáp Lưới.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Fighter_Apprentice"
+  },
+  {
+    "apiName": "DA_FighterFlightII",
+    "name": "Phi Đội Đấu Sĩ II",
+    "en_name": "Fighter Flight II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Tướng Đấu Sĩ và Sát Thủ của bạn di chuyển nhanh hơn và nhận 18% Tốc Độ Đánh. Các hiệu ứng thưởng này được nhân đôi khi còn dưới 50% Máu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.FighterFlight"
+    ],
+    "icon": "T_AugmentIcon_FighterFlight"
+  },
+  {
+    "apiName": "DA_FighterFlight",
+    "name": "Phi Đội Đấu Sĩ",
+    "en_name": "Fighter Flight",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Tướng Đấu Sĩ và Sát Thủ của bạn di chuyển nhanh hơn và nhận 10% Tốc Độ Đánh. Các hiệu ứng thưởng này được nhân đôi khi còn dưới 50% Máu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.FighterFlight"
+    ],
+    "icon": "T_AugmentIcon_FighterFlight"
+  },
+  {
+    "apiName": "DA_FindYourCenter",
+    "name": "Tiền Vệ Trung Tâm",
+    "en_name": "Find Your Center",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Tướng bắt đầu giao tranh ở chính giữa hàng trên sẽ được nhận 15% Khuếch Đại Sát Thương và 25% Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_FindYourCenter_Silver"
+  },
+  {
+    "apiName": "DA_FocusedFire",
+    "name": "Tập Trung Hỏa Lực",
+    "en_name": "Focused Fire",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận thêm 10% Sức Mạnh Công Kích. Cứ mỗi 5 giây, họ nhận thêm 4% nữa.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Tier.Silver"
+    ],
+    "icon": "T_AugmentIcon_FocusedFire"
+  },
+  {
+    "apiName": "DA_18_FOURcing",
+    "name": "Ép Bốn",
+    "en_name": "FOURcing",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 tướng 4 vàng ngẫu nhiên. Với mỗi trang bị được gắn trên tướng đó, đội của bạn nhận 100 máu.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_Fourcing"
+  },
+  {
+    "apiName": "DA_FourFourTime",
+    "name": "Nhịp 4/4",
+    "en_name": "4/4 Time",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 4 vàng, 4 Máu Người Chơi, và 4 lượt đổi ngay bây giờ, cùng 1 tướng 4 vàng ngẫu nhiên trong 4 vòng đấu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CommonTime",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_4_4_Time"
+  },
+  {
+    "apiName": "DA_ThreeFourTime",
+    "name": "Nhịp 3/4",
+    "en_name": "3/4 Time",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 3 vàng, 3 Máu Người Chơi, và 3 lượt đổi ngay bây giờ, cùng 1 tướng 3 vàng ngẫu nhiên trong 4 vòng đấu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CommonTime",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_3_4_Time"
+  },
+  {
+    "apiName": "DA_FrontlineFoundation",
+    "name": "Củng Cố Tuyến Trước",
+    "en_name": "Frontline Foundation",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 tướng Đỡ Đòn 1 vàng 2 sao và 1 Ấn phù hợp với hệ của tướng đó.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.FrontlineFoundation"
+    ],
+    "icon": "T_AugmentIcon_FrontlineFoundation"
+  },
+  {
+    "apiName": "DA_FutureFocused",
+    "name": "Định Hướng Tương Lai",
+    "en_name": "Future Focused",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Linh Thú của bạn mất 20 Máu, nhưng sau 5 giao tranh người chơi, nhận 3 tướng 4 vàng và 5 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_FutureFocused"
+  },
+  {
+    "apiName": "DA_GainGold",
+    "name": "Nhận 21 Vàng",
+    "en_name": "Gain 21 Gold",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 21 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.GainGold",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_GainGold"
+  },
+  {
+    "apiName": "DA_GainGold",
+    "name": "Nhận 28 Vàng",
+    "en_name": "Gain 28 Gold",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 28 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.GainGold",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_GainGold"
+  },
+  {
+    "apiName": "DA_GiantAndMighty",
+    "name": "To Lớn & Mạnh Mẽ",
+    "en_name": "Giant and Mighty",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn hóa lớn, được tăng 225 Máu và 10% Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_GiantAndMighty"
+  },
+  {
+    "apiName": "DA_GildedSteel",
+    "name": "Thép Mạ Vàng",
+    "en_name": "Gilded Steel",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 2 tướng 5 vàng. Nếu bạn triển khai ít nhất 1 tướng 5 vàng, các tướng từ 1 đến 4 vàng của bạn nhận được 8% Chống Chịu.\n\nTactician’s Crown K.O. Đại Chiến Anh Hùng, 2025",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Rarity.Common",
+      "Augment.Variant.GildedSteel"
+    ],
+    "icon": "T_AugmentIcon_GildedSteel"
+  },
+  {
+    "apiName": "DA_GlassCannon_Silver",
+    "name": "Lấy Công Bù Thủ",
+    "en_name": "Glass Cannon",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đồng minh bắt đầu giao tranh ở hàng sau sẽ khởi đầu với 80% Máu nhưng được tăng 16% Khuếch Đại Sát Thương.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.GlassCannon",
+      "Augment.Complexity.Complex",
+      "Augment.Category.Positioning.Line"
+    ],
+    "icon": "T_AugmentIcon_GlassCannon"
+  },
+  {
+    "apiName": "DA_GlassCannon_Gold",
+    "name": "Lấy Công Bù Thủ II",
+    "en_name": "Glass Cannon II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đồng minh bắt đầu giao tranh ở hàng sau sẽ khởi đầu với 80% Máu nhưng được tăng 25% Khuếch Đại Sát Thương.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.GlassCannon",
+      "Augment.Complexity.Complex",
+      "Augment.Category.Positioning.Line"
+    ],
+    "icon": "T_AugmentIcon_GlassCannon"
+  },
+  {
+    "apiName": "DA_GoingLong",
+    "name": "Thích Mở Rộng",
+    "en_name": "Going Long",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Bạn sẽ không còn nhận được lợi tức. Nhận ngay 10 vàng. Nhận 4 XP sau mỗi giao tranh người chơi.\n\nLợi tức là lượng vàng bạn nhận được thêm từ mỗi 10 vàng bạn giữ lại.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.GoingLong",
+      "Augment.Category.Economic",
+      "Augment.Complexity.Complex"
+    ],
+    "icon": "T_AugmentIcon_GoingLong"
+  },
+  {
+    "apiName": "DA_GoodForSomethingI",
+    "name": "Được Cái Này Mất Cái Kia",
+    "en_name": "Good For Something",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Tướng không mang trang bị có 45% xác suất rơi ra 1 vàng khi hy sinh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.GoodForSomething"
+    ],
+    "icon": "T_AugmentIcon_GoodForSomething"
+  },
+  {
+    "apiName": "DA_GoodFOURtune",
+    "name": "May Mắn Nhân Bốn",
+    "en_name": "Good FOURtune",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Mở một cửa hàng gồm các tướng 4 vàng 2 sao. Bạn chỉ có thể mua 1. Nhận 16 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_Good_FOURtune"
+  },
+  {
+    "apiName": "DA_GroupHugI",
+    "name": "Ôm Tập Thể",
+    "en_name": "Group Hug",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Bắt đầu giao tranh: Đồng minh sẽ tăng cho các đồng minh liền kề khác 7 Giáp và Kháng Phép. Hiệu ứng này có thể cộng dồn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.GroupHug",
+      "Augment.Category.Positioning.Clump"
+    ],
+    "icon": "T_AugmentIcon_Group-Hug-1_TFT_Set17"
+  },
+  {
+    "apiName": "DA_GroupHugII",
+    "name": "Ôm Tập Thể II",
+    "en_name": "Group Hug II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Bắt đầu giao tranh: Đồng minh sẽ tăng cho các đồng minh liền kề khác 10 Giáp và Kháng Phép. Hiệu ứng này có thể cộng dồn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.GroupHug",
+      "Augment.Category.Positioning.Clump"
+    ],
+    "icon": "T_AugmentIcon_GroupHug_Gold"
+  },
+  {
+    "apiName": "DA_HardBargain",
+    "name": "Thương Vụ Khó Xơi",
+    "en_name": "Hard Bargain",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Bạn không thể chọn phần thưởng trong Vòng Đi Chợ. Nhận thêm 6 máu người chơi và 8 vàng mỗi vòng đi chợ.\nKhi bạn không chọn Phần Thưởng Ở Vòng Đi Chợ, bạn sẽ được trao 1 tướng chưa có người chọn cùng trang bị đi kèm.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_HardBargain"
+  },
+  {
+    "apiName": "DA_HealingOrbsI",
+    "name": "Cầu Hồi Phục",
+    "en_name": "Healing Orbs",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Khi 1 kẻ địch bị hạ gục, 1 đồng minh gần đó sẽ được hồi 250 Máu.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_HealingOrbs_Gold_Big"
+  },
+  {
+    "apiName": "DA_HealingOrbsII",
+    "name": "Cầu Hồi Phục II",
+    "en_name": "Healing Orbs II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Khi 1 kẻ địch bị hạ gục, 1 đồng minh gần đó sẽ được hồi 575 Máu.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_HealingOrbs_Gold_Big"
+  },
+  {
+    "apiName": "DA_HedgeFund",
+    "name": "Quỹ Phòng Hộ",
+    "en_name": "Hedge Fund",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 22 vàng. Lợi tức tối đa của bạn tăng lên thành 10.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.HedgeFund",
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_HedgeFund_Gold_Big"
+  },
+  {
+    "apiName": "DA_HoldTheLine",
+    "name": "Giữ Vững Hàng Ngũ",
+    "en_name": "Hold the Line",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Các đồng minh ở 2 hàng sau nhận 11% Sức Mạnh Phép Thuật và 11% Sức Mạnh Công Kích với mỗi đồng minh bắt đầu giao tranh ở hàng trên.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.HoldtheLine",
+      "Augment.Category.Positioning.Line"
+    ],
+    "icon": "T_AugmentIcon_HoldTheLine"
+  },
+  {
+    "apiName": "DA_Hustler",
+    "name": "Sống Vội",
+    "en_name": "Hustler",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Bạn không còn lợi tức, nhưng sẽ nhận 3 vàng khi bắt đầu mỗi vòng giao tranh người chơi. Nhận ngay 3 vàng.\n\nLợi tức là lượng vàng bạn nhận được thêm từ mỗi 10 vàng bạn giữ lại.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Variant.Hustler",
+      "Augment.Complexity.Complex"
+    ],
+    "icon": "T_AugmentIcon_Hustler"
+  },
+  {
+    "apiName": "DA_InvestmentStrategyI",
+    "name": "Chiến Thuật Đầu Tư",
+    "en_name": "Investment Strategy",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Tướng của bạn nhận thêm vĩnh viễn 8 máu tối đa với mỗi vàng lợi tức bạn kiếm được. Nhận ngay 3 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.InvestmentStrategy",
+      "Augment.Category.Reroll"
+    ],
+    "icon": "T_AugmentIcon_InvestmentStrategy"
+  },
+  {
+    "apiName": "DA_InvestmentStrategy",
+    "name": "Chiến Thuật Đầu Tư II",
+    "en_name": "Investment Strategy II",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Tướng của bạn nhận thêm vĩnh viễn 10 máu tối đa với mỗi vàng lợi tức bạn kiếm được. Lợi tức tối đa của bạn được tăng thêm 2. Nhận ngay 6 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.InvestmentStrategy",
+      "Augment.Category.Reroll"
+    ],
+    "icon": "T_AugmentIcon_InvestmentStrategy"
+  },
+  {
+    "apiName": "DA_ItsMeBaby",
+    "name": "Là Ta Đây",
+    "en_name": "It's Me, Baby",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 ô vô địch ở góc dưới bên phải. Tướng bên trong nhận 15% Khuếch Đại Sát Thương và 15% Tốc Độ Đánh, đồng thời rơi ra 1 vàng mỗi 5 lần tham gia hạ gục.\n\nTactician's Crown Truyền Thuyết & Huyền Thoại, 2026",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_itsmebaby"
+  },
+  {
+    "apiName": "DA_JeweledLotus_I",
+    "name": "Khảm Bảo Thạch",
+    "en_name": "Jeweled Lotus",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 15% Tỉ Lệ Chí Mạng và Chuẩn Xác.\n\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.JeweledLotus"
+    ],
+    "icon": "T_AugmentIcon_JeweledLotus"
+  },
+  {
+    "apiName": "DA_JeweledLotus_II",
+    "name": "Khảm Bảo Thạch II",
+    "en_name": "Jeweled Lotus II",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 25% Tỉ Lệ Chí Mạng, 10% Sát Thương Chí Mạng và Chuẩn Xác.\n\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.JeweledLotus"
+    ],
+    "icon": "T_AugmentIcon_JeweledLotus"
+  },
+  {
+    "apiName": "DA_Steamroll",
+    "name": "Giữ Nhịp",
+    "en_name": "Keeping Tempo",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Sau khi thắng giao tranh người chơi, nhận một lượt đổi Cửa Hàng miễn phí.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_KeepingTempo"
+  },
+  {
+    "apiName": "DA_KickStart",
+    "name": "Khởi Động Nhanh",
+    "en_name": "Kick Start",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 tướng 2 vàng 2 sao ngẫu nhiên và 1 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.KickStart",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_KickStart"
+  },
+  {
+    "apiName": "DA_Kingslayer",
+    "name": "Đồ Vương",
+    "en_name": "Kingslayer",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Sau khi thắng giao tranh người chơi, nhận 1 vàng. Nếu đối thủ có nhiều máu hơn bạn, thay vào đó nhận 6 Vàng. Nhận 1 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Kingslayer",
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_Kingslayer_Silver"
+  },
+  {
+    "apiName": "DA_KnowledgeDownload",
+    "name": "Tải Xuống Tri Thức",
+    "en_name": "Knowledge Download",
+    "rarity": "Silver",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 20 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.KnowledgeDownloadI",
+      "Augment.Category.Economic",
+      "Augment.Property.GrantsXP"
+    ],
+    "icon": "t_augmenticon_knowledgedownload"
+  },
+  {
+    "apiName": "DA_GainGold",
+    "name": "Tải Xuống Tri Thức II",
+    "en_name": "Knowledge Download II",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 30 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.KnowledgeDownloadII",
+      "Augment.Category.Economic",
+      "Augment.Property.GrantsXP"
+    ],
+    "icon": "t_augmenticon_knowledgedownload"
+  },
+  {
+    "apiName": "DA_KnowYourEnemy",
+    "name": "Nắm Rõ Đối Thủ",
+    "en_name": "Know Your Enemy",
+    "rarity": "Gold",
+    "rounds": [],
+    "desc": "Bạn có thể biết được đối thủ tiếp theo của mình. Đội của bạn nhận 8% Khuếch Đại Sát Thương, tăng lên thành 15% nếu bạn và đối thủ kích hoạt trùng tộc/hệ bất kỳ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.KnowYourEnemy",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_Know-Your-Enemy-II"
+  },
+  {
+    "apiName": "DA_LateGameScaling",
+    "name": "Thăng Tiến Cuối Trận",
+    "en_name": "Late Game Scaling",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 2 XP khi bắt đầu vòng giao tranh người chơi. Các tướng 5 vàng của bạn nhận thêm 12% Máu và 12% Tốc Độ Đánh.\n\nTactician's Crown Thành Phố Công Nghệ, 2025",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.LateGameScaling",
+      "Augment.Property.GrantsXP",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_LateGameScaling"
+  },
+  {
+    "apiName": "DA_LateGameSpecialist",
+    "name": "Hướng Đến Hồi Kết",
+    "en_name": "Late Game Specialist",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Khi bạn đạt Cấp 9, nhận 27 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.LateGameSpecialist",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_LateGameSpecialist"
+  },
+  {
+    "apiName": "DA_LevelUp",
+    "name": "Thăng Cấp!",
+    "en_name": "Level Up!",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Khi bạn mua XP, nhận thêm 2 XP. Ngay lập tức nhận 10 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.LevelUp",
+      "Augment.Category.Economic",
+      "Augment.Property.GrantsXP"
+    ],
+    "icon": "T_AugmentIcon_LevelUp_Gold_Big"
+  },
+  {
+    "apiName": "DA_LoadedDice",
+    "name": "Gian Lận",
+    "en_name": "Loaded Dice",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Xúc xắc và xu của bạn có tỉ lệ may mắn hơn.\n\nĐổ một xúc xắc và nhận số vàng bằng với số điểm đổ được. Sau đó tung đồng xu và nhận 1 vàng nếu tung ra mặt ngửa.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.LoadedDice",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_Loaded_Dice"
+  },
+  {
+    "apiName": "DA_MadScience",
+    "name": "Khoa Học Điên Rồ",
+    "en_name": "Mad Science",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Mỗi đồng minh ngẫu nhiên trở thành khổng lồ hoặc tí hon.\n\nĐơn vị khổng lồ nhận 12% Máu tối đa cũng như 20% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Đơn vị tí hon nhận 0.89 Chống Chịu và 20% Tốc Độ Đánh",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.MadScience"
+    ],
+    "icon": "T_AugmentIcon_Mad_Science"
+  },
+  {
+    "apiName": "DA_MakeshiftArmorI",
+    "name": "Giáp Tự Chế",
+    "en_name": "Makeshift Armor",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Các tướng không mang trang bị nhận 30 Giáp và Kháng Phép.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.MakeshiftArmor"
+    ],
+    "icon": "T_AugmentIcon_MakeshiftArmor"
+  },
+  {
+    "apiName": "DA_MakeshiftArmorII",
+    "name": "Giáp Tự Chế II",
+    "en_name": "Makeshift Armor II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Các tướng không mang trang bị nhận 50 Giáp và Kháng Phép.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.MakeshiftArmor"
+    ],
+    "icon": "T_AugmentIcon_MakeshiftArmor"
+  },
+  {
+    "apiName": "DA_MaliciousMonetization",
+    "name": "Dòng Tiền Mờ Ám",
+    "en_name": "Malicious Monetization",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 6 vàng. Trong 2 vòng tiếp theo, tướng địch sẽ rớt ra 2 vàng khi bị tiêu diệt.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_MaliciousMonetization"
+  },
+  {
+    "apiName": "DA_MarksmanApprentice",
+    "name": "Xạ Thủ Tập Sự",
+    "en_name": "Marksman Apprentice",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Cung Gỗ. Sau 3 giao tranh người chơi, nhận 1 Kiếm B.F.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Marksman_Apprentice"
+  },
+  {
+    "apiName": "DA_MissedConnections",
+    "name": "Kết Nối Gián Đoạn",
+    "en_name": "Missed Connections",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 bản sao của mỗi tướng 1 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.MissedConnections"
+    ],
+    "icon": "T_AugmentIcon_MissedConnections_Gold_Big"
+  },
+  {
+    "apiName": "DA_MoneyHungry_NotBroken",
+    "name": "Cơn Khát Vàng",
+    "en_name": "Money Hungry",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 7 vàng ngay lập tức, sau đó nhận thêm 7 vàng vào khởi đầu mỗi giai đoạn. Nhặt vàng sẽ khiến Linh Thú của bạn to hơn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.MoneyHungry",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_Money-Hungry-1"
+  },
+  {
+    "apiName": "DA_MoneyHungryPlus",
+    "name": "Cơn Khát Vàng+",
+    "en_name": "Money Hungry+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 13 vàng ngay lập tức, sau đó nhận thêm 7 vàng vào khởi đầu mỗi giai đoạn. Nhặt vàng sẽ khiến Linh Thú của bạn to hơn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.MoneyHungry",
+      "Augment.Category.Economic",
+      "Augment.Rarity.Common"
+    ],
+    "icon": "T_AugmentIcon_Money-Hungry-2"
+  },
+  {
+    "apiName": "DA_MoneyMonsoon",
+    "name": "Bão Vàng",
+    "en_name": "Money Monsoon",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 7 vàng ngay bây giờ và mỗi vòng đấu cho đến hết trận.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_Money-Hungry-1"
+  },
+  {
+    "apiName": "DA_NoScoutNoPivot",
+    "name": "NHẮM MẮT CHƠI BỪA",
+    "en_name": "NO SCOUT NO PIVOT",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Các tướng tham gia giao tranh người chơi không thể được đưa về hàng chờ hoặc bán. Tướng của bạn nhận 1% Máu, 1% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật sau giao tranh người chơi.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.NOSCOUTNOPIVOT",
+      "Augment.Complexity.Complex",
+      "Augment.Category.Reroll",
+      "Augment.Mode.ExcludeDoubleUp"
+    ],
+    "icon": "T_AugmentIcon_NoScoutNoPivot_II_TFT_Set13"
+  },
+  {
+    "apiName": "DA_OneTwoFive",
+    "name": "Một, Hai, Năm!",
+    "en_name": "One, Two, Five!",
+    "rarity": "Silver",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 trang bị thành phần ngẫu nhiên, 2 vàng và 1 tướng 5 vàng ngẫu nhiên",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_OneTwoFive"
+  },
+  {
+    "apiName": "DA_OneTwosThree",
+    "name": "Một, Hai, Ba",
+    "en_name": "One Twos Three",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 2 tướng 1 vàng, 2 tướng 2 vàng và 1 tướng 3 vàng.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_OneTwosThree"
+  },
+  {
+    "apiName": "DA_PandorasBench",
+    "name": "Hàng Chờ Pandora",
+    "en_name": "Pandora's Bench",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Ở đầu mỗi vòng đấu, các tướng ở 3 ô ngoài cùng bên phải hàng chờ sẽ được chuyển đổi thành tướng ngẫu nhiên cùng giá tiền. Nhận 1 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.PandorasBench",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_PandorasBench"
+  },
+  {
+    "apiName": "DA_PandorasBox",
+    "name": "Hộp Pandora",
+    "en_name": "Pandora's Box",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Tất cả tướng trên sân đấu của bạn sẽ vĩnh viễn chuyển thành tướng ngẫu nhiên với giá cao hơn 1 bậc (tối đa 5). Sau đó rèn lại tất cả trang bị của bạn, nhận 1 nâng cấp vàng ngẫu nhiên và nhận 1 trang bị hoàn chỉnh ngẫu nhiên.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Recombobulator",
+      "Augment.Complexity.Complex",
+      "Augment.Category.RandomAugment"
+    ],
+    "icon": "T_AugmentIcon_Pandora_s_Box"
+  },
+  {
+    "apiName": "DA_PatienceIsAVirtue",
+    "name": "Kiên Nhẫn Là Một Đức Tính",
+    "en_name": "Patience Is A Virtue",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận ngay 5 lượt đổi lại. Mỗi vòng đấu, nhận 1 lượt đổi miễn phí nếu bạn không mua tướng ở vòng đấu trước.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.PatienceIsAVirtue",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_PatienceIsAVirtue"
+  },
+  {
+    "apiName": "DA_PatientStudy",
+    "name": "Kiên Nhẫn Học Tập",
+    "en_name": "Patient Study",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Sau giao tranh người chơi, nhận thêm 2 XP nếu bạn thắng hoặc 3 XP nếu bạn thua.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Property.GrantsXP"
+    ],
+    "icon": "T_AugmentIcon_PatientStudy_Gold_Big"
+  },
+  {
+    "apiName": "DA_Pinata",
+    "name": "Piñata",
+    "en_name": "Piñata",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Nhận 1 Hình Nhân mang 3 Đai Khổng Lồ. Các hình nhân của bạn sẽ rơi ra 1 vàng với mỗi 700 sát thương gánh chịu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Pinata"
+    ],
+    "icon": "T_AugmentIcon_Pin_ata"
+  },
+  {
+    "apiName": "DA_PlotArmor",
+    "name": "Hào Quang Nhân Vật Chính",
+    "en_name": "Plot Armor",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 10 Giáp và Kháng Phép. Sau khi còn dưới 50% Máu, tăng hiệu ứng này lên thành 40 cho đến hết giao tranh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.PlotArmor"
+    ],
+    "icon": "T_AugmentIcon_PlotArmor"
+  },
+  {
+    "apiName": "DA_PrismaticTicket",
+    "name": "Vé Kim Cương",
+    "en_name": "Prismatic Ticket",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Mỗi khi cửa hàng được đổi lại, bạn có 45% tỉ lệ nhận được thêm 1 lượt đổi miễn phí.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Category.Reroll",
+      "Augment.Variant.PrismaticTicket"
+    ],
+    "icon": "T_AugmentIcon_PrismaticTicket_Big"
+  },
+  {
+    "apiName": "DA_19_PyramidScheme",
+    "name": "Mô Hình Đa Cấp Độ",
+    "en_name": "Pyramid Scheme",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Sau khi giao đấu với một người chơi chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 3 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.\n\nBắt Đầu Vòng Đấu: Nhận 1 vàng với mỗi người chơi trong Mô Hình, hoặc 10 vàng nếu tất cả người chơi đều trong Mô Hình",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.PyramidScheme",
+      "Augment.Category.Economic",
+      "Augment.Complexity.Complex",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_Pyramid_Scheme"
+  },
+  {
+    "apiName": "DA_19_PyramidScheme_Level2",
+    "name": "Mô Hình Đa Cấp Độ, Cấp 2",
+    "en_name": "Pyramid Scheme, Level 2",
+    "rarity": "Silver",
+    "rounds": [],
+    "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 2 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.ExcludeFromCatalog"
+    ],
+    "icon": "T_AugmentIcon_Pyramid_Scheme"
+  },
+  {
+    "apiName": "DA_19_PyramidScheme_Level3",
+    "name": "Mô Hình Đa Cấp Độ, Cấp 3",
+    "en_name": "Pyramid Scheme, Level 3",
+    "rarity": "Silver",
+    "rounds": [],
+    "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 1 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.ExcludeFromCatalog"
+    ],
+    "icon": "T_AugmentIcon_Pyramid_Scheme"
+  },
+  {
+    "apiName": "DA_19_PyramidScheme_Level4",
+    "name": "Mô Hình Đa Cấp Độ, Cấp 4",
+    "en_name": "Pyramid Scheme, Level 4",
+    "rarity": "Silver",
+    "rounds": [],
+    "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp, đánh cắp 1 vàng từ họ và cho họ 1 bản sao yếu hơn của nâng cấp này.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.ExcludeFromCatalog"
+    ],
+    "icon": "T_AugmentIcon_Pyramid_Scheme"
+  },
+  {
+    "apiName": "DA_19_PyramidScheme_Level5",
+    "name": "Mô Hình Đa Cấp Độ, Cấp 5",
+    "en_name": "Pyramid Scheme, Level 5",
+    "rarity": "Silver",
+    "rounds": [],
+    "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 1 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.ExcludeFromCatalog"
+    ],
+    "icon": "T_AugmentIcon_Pyramid_Scheme"
+  },
+  {
+    "apiName": "DA_19_PyramidScheme_Level6",
+    "name": "Mô Hình Đa Cấp Độ, Cấp 6",
+    "en_name": "Pyramid Scheme, Level 6",
+    "rarity": "Silver",
+    "rounds": [],
+    "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 1 vàng từ họ và cho họ 1 bản sao yếu hơn của nâng cấp này.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.ExcludeFromCatalog"
+    ],
+    "icon": "T_AugmentIcon_Pyramid_Scheme"
+  },
+  {
+    "apiName": "DA_19_PyramidScheme_Level7",
+    "name": "Mô Hình Đa Cấp Độ, Cấp 7",
+    "en_name": "Pyramid Scheme, Level 7",
+    "rarity": "Silver",
+    "rounds": [],
+    "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp [GoldStolen] vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.ExcludeFromCatalog"
+    ],
+    "icon": "T_AugmentIcon_Pyramid_Scheme"
+  },
+  {
+    "apiName": "DA_19_PyramidScheme_Level8",
+    "name": "Mô Hình Đa Cấp Độ, Cấp 8",
+    "en_name": "Pyramid Scheme, Level 8",
+    "rarity": "Silver",
+    "rounds": [],
+    "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp 1 vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.ExcludeFromCatalog"
+    ],
+    "icon": "T_AugmentIcon_Pyramid_Scheme"
+  },
+  {
+    "apiName": "DA_QuickStreaks",
+    "name": "Tích Chuỗi Nhanh",
+    "en_name": "Quick Streaks",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Bạn nhận được gấp đôi tiến trình chuỗi thắng và chuỗi thua. Nhận 2 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_RapidStreaker"
+  },
+  {
+    "apiName": "DA_19_RareCollection",
+    "name": "Bộ Sưu Tập Hiếm",
+    "en_name": "Rare Collection",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 40 Máu và 3% Tốc Độ Đánh với mỗi tướng có thể mở khóa khác nhau được triển khai.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.RareCollection",
+      "Augment.Complexity.Complex"
+    ],
+    "icon": "T_AugmentIcon_Rare_Collection"
+  },
+  {
+    "apiName": "DA_ReunionShowI",
+    "name": "Chương Trình Đoàn Tụ",
+    "en_name": "Reunion Show",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận các tướng có tổng giá trị 10 vàng cùng chung 1 tộc/hệ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ReunionShow"
+    ],
+    "icon": "T_AugmentIcon_Reunion_Show_I_II"
+  },
+  {
+    "apiName": "DA_ReunionShowII",
+    "name": "Chương Trình Đoàn Tụ II",
+    "en_name": "Reunion Show II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận các tướng có tổng giá trị 16 vàng cùng chung 1 tộc/hệ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ReunionShow"
+    ],
+    "icon": "T_AugmentIcon_Reunion_Show_I_II"
+  },
+  {
+    "apiName": "DA_RollingForDays",
+    "name": "Xúc Xắc Vô Tận",
+    "en_name": "Rolling For Days",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 10 lượt đổi Cửa Hàng miễn phí.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Variant.RollingForDays"
+    ],
+    "icon": "T_AugmentIcon_RollingForDays_Gold_Big"
+  },
+  {
+    "apiName": "DA_Royalties",
+    "name": "Tiền Bản Quyền",
+    "en_name": "Royalties",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 Vương Miện Chiến Thuật và 2 vàng. Mỗi vòng đấu cho đến hết trận, nhận 2 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Royalties"
+    ],
+    "icon": "T_AugmentIcon_Royalties"
+  },
+  {
+    "apiName": "DA_Omelas",
+    "name": "Hình Nhân Hiến Tế",
+    "en_name": "Sacrificial Dummy",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Hình Nhân với 0.4 Chống Chịu. Khi nó còn sống, mọi sát thương các tướng của bạn phải gánh chịu sẽ được chuyển hướng sang hình nhân.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Omelas"
+    ],
+    "icon": "T_AugmentIcon_Omelas"
+  },
+  {
+    "apiName": "DA_ShoppingSpree",
+    "name": "Tín Đồ Mua Sắm",
+    "en_name": "Shopping Spree",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Khi bạn thăng cấp, nhận số lượt đổi Cửa Hàng tương đương với cấp của bạn +1. Nhận 7 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ShoppingSpree",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_ShoppingSpree_Big"
+  },
+  {
+    "apiName": "DA_SilverSpoon",
+    "name": "Đặc Quyền Phú Gia",
+    "en_name": "Silver Spoon",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 10 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_SilverSpoon_Gold_Big"
+  },
+  {
+    "apiName": "DA_SliceOfLife",
+    "name": "Chuyện Đời Thường",
+    "en_name": "Slice of Life",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Hai lần mỗi giai đoạn, nhận 1 tướng ngẫu nhiên. Giá của tướng tăng theo Giai Đoạn. Hiệu ứng này kết thúc sau khi nhận được 1 tướng 5 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SliceofLife",
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_SliceOfLife"
+  },
+  {
+    "apiName": "DA_SoulAwakening",
+    "name": "Thức Tỉnh Linh Hồn",
+    "en_name": "Soul Awakening",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Bắt đầu giao tranh: Đội của bạn nhận 1.5% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật mỗi giây trong 10 giây. Khi đạt cộng dồn tối đa, gây thêm 10% sát thương chuẩn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Rarity.Common",
+      "Augment.Variant.SoulAwakening"
+    ],
+    "icon": "T_AugmentIcon_Soul-Awakening"
+  },
+  {
+    "apiName": "DA_StandUnited",
+    "name": "Nhất Thống",
+    "en_name": "Stand United",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận 1.5% Sức Mạnh Công Kích và 1.5% Sức Mạnh Phép Thuật với mỗi tộc/hệ không phải duy nhất đang kích hoạt.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.StandUnited",
+      "Augment.Complexity.Complex"
+    ],
+    "icon": "T_AugmentIcon_StandUnited_Gold_Big"
+  },
+  {
+    "apiName": "DA_StarOfTheShow",
+    "name": "Ngôi Sao Tâm Điểm",
+    "en_name": "Star of the Show",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 tướng không phải Đỡ Đòn 1 vàng 2 sao và 1 Ấn của một trong các tộc/hệ của tướng đó. Tại Vòng 3-1, nhận thêm 6 bản sao của tướng đó.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.StarOfTheShow",
+      "Augment.Category.GrantsItems",
+      "Augment.Category.GrantsEmblem",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "t_augmenticon_starsoftheshow"
+  },
+  {
+    "apiName": "DA_StatsOnStats",
+    "name": "Bội Thu Chỉ Số",
+    "en_name": "Stats On Stats",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Ngay lập tức và sau mỗi 5 vòng, nhận 2 vật phẩm tiêu thụ tăng chỉ số.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_Stats_on_Stats"
+  },
+  {
+    "apiName": "DA_StatsOnStatsII",
+    "name": "Bội Thu Chỉ Số II",
+    "en_name": "Stats On Stats II",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Ngay lập tức và sau mỗi 5 vòng, nhận 3 vật phẩm tiêu thụ tăng chỉ số.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_Stats_on_Stats"
+  },
+  {
+    "apiName": "DA_DangerousDuetII",
+    "name": "Song Ca Kỳ Lạ II",
+    "en_name": "Strange Duet II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đồng minh bắt đầu giao tranh tách biệt theo cặp nhận 0.95 Chống Chịu và 8% Khuếch Đại Sát Thương.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.DangerousDuet",
+      "Augment.Category.Positioning.Pair"
+    ],
+    "icon": "T_AugmentIcon_Duet"
+  },
+  {
+    "apiName": "DA_DangerousDuetIII",
+    "name": "Song Ca Kỳ Lạ III",
+    "en_name": "Strange Duet III",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đồng minh bắt đầu giao tranh tách biệt theo cặp nhận 0.92 Chống Chịu và 14% Khuếch Đại Sát Thương.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.DangerousDuet",
+      "Augment.Category.Positioning.Pair"
+    ],
+    "icon": "T_AugmentIcon_Duet"
+  },
+  {
+    "apiName": "DA_DangerousDuet",
+    "name": "Song Ca Kỳ Lạ",
+    "en_name": "Strange Duet",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đồng minh bắt đầu giao tranh tách biệt theo cặp nhận 0.97 Chống Chịu và 5% Khuếch Đại Sát Thương.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.DangerousDuet",
+      "Augment.Category.Positioning.Pair"
+    ],
+    "icon": "T_AugmentIcon_Duet"
+  },
+  {
+    "apiName": "DA_SubmitToThePit",
+    "name": "Quy Phục Đấu Trường",
+    "en_name": "Submit to the Pit",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "2 hàng đầu của bạn và đối thủ là Đấu Trường. Đồng minh nhận 3% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật cho mỗi giây họ ở trong Đấu Trường.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SubmitToThePit"
+    ],
+    "icon": "T_AugmentIcon_SubmittothePit"
+  },
+  {
+    "apiName": "DA_ChaliceOfPowerAugment",
+    "name": "Cốc Sức Mạnh",
+    "en_name": "Chalice of Power",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Cốc Sức Mạnh, trang bị này cho chủ sở hữu và đồng minh trong phạm vi 2 ô cùng hàng 25% Sức Mạnh Phép Thuật và 1 Hồi Năng Lượng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems.UniqueItem",
+      "Augment.Category.Positioning.Line"
+    ],
+    "icon": "T_AugmentIcon_Rename_Chalice_of_Power"
+  },
+  {
+    "apiName": "DA_RanduinsOmenAugment",
+    "name": "Khiên Băng Randuin",
+    "en_name": "Randuin's Omen",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Khiên Băng Randuin, trang bị trao 33 Giáp & Kháng Phép cho chủ sở hữu và đồng minh trong phạm vi 1 ô.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems.UniqueItem",
+      "Augment.Category.Positioning.Clump"
+    ],
+    "icon": "T_AugmentIcon_Immovable_Object"
+  },
+  {
+    "apiName": "DA_ZekesHeraldAugment",
+    "name": "Tụ Bão Zeke",
+    "en_name": "Zeke's Herald",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Tụ Bão Zeke, trang bị cho chủ sở hữu và các đồng minh trong phạm vi 2 ô cùng hàng 33% Tốc Độ Đánh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems.UniqueItem",
+      "Augment.Category.Positioning.Line"
+    ],
+    "icon": "T_AugmentIcon_Rename_Zeke_s_Herald"
+  },
+  {
+    "apiName": "DA_ZZRotAugment",
+    "name": "Thông Đạo Zz'rot",
+    "en_name": "Zz'Rot Portal",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Thông Đạo Zz'rot, một trang bị triệu hồi 1 Bọ Hư Không lớn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems.UniqueItem"
+    ],
+    "icon": "T_AugmentIcon_ZZrot_portal"
+  },
+  {
+    "apiName": "DA_TankApprentice",
+    "name": "Đỡ Đòn Tập Sự",
+    "en_name": "Tank Apprentice",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Đai Khổng Lồ. Sau 3 giao tranh người chơi, nhận 1 Áo Choàng Bạc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Tank_Apprentice"
+  },
+  {
+    "apiName": "DA_ThatsThatEspresso",
+    "name": "Espresso",
+    "en_name": "Espresso",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Cung Gỗ. Đội của bạn nhận thêm 10% Tốc Độ Đánh. Sau 12 giây giao tranh, tăng lượng này lên 30%.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ThatsThatEspresso",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Espresso"
+  },
+  {
+    "apiName": "DA_TheDropGold",
+    "name": "Cực Bốc II",
+    "en_name": "The Drop II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Sau 12 giây giao tranh, đội của bạn hồi máu bằng 16% Máu tối đa và kẻ địch chịu sát thương chuẩn bằng 12% Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.TheDrop"
+    ],
+    "icon": "T_AugmentIcon_The_Drop"
+  },
+  {
+    "apiName": "DA_TheDrop",
+    "name": "Cực Bốc",
+    "en_name": "The Drop",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Sau 12 giây giao tranh, đội của bạn hồi máu bằng 12% Máu tối đa và kẻ địch chịu sát thương chuẩn bằng 8% Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.TheDrop"
+    ],
+    "icon": "T_AugmentIcon_The_Drop"
+  },
+  {
+    "apiName": "DA_ThreeStepsAhead",
+    "name": "Đi Trước 3 Bước",
+    "en_name": "Three Steps Ahead",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Trong 3 lần thua giao tranh với người chơi tiếp theo, nhận 1 tướng 5 vàng và 2 trang bị thành phần.\n\nTactician's Crown Thần Không Gian, 2026",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_Huanmie_Championship_Augment"
+  },
+  {
+    "apiName": "DA_TimeSkip",
+    "name": "Vượt Thời Gian",
+    "en_name": "Time Skip",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Vô hiệu hóa cửa hàng của bạn trong 3 vòng tiếp theo. Sau đó nhận 32 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_TimeSkip"
+  },
+  {
+    "apiName": "DA_TonsOfStatsI",
+    "name": "Cộng Mệt Nghỉ!",
+    "en_name": "Tons of Stats!",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận thêm 44 Máu, 4% Sức Mạnh Công Kích, 4% Sức Mạnh Phép Thuật, 4 Giáp, 4 Kháng Phép, 4% Tốc Độ Đánh và 4 Năng Lượng.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_TonsofStats"
+  },
+  {
+    "apiName": "DA_TonsOfStatsII",
+    "name": "Cộng Mệt Nghỉ!",
+    "en_name": "TONS of Stats!",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Đội của bạn nhận thêm 88 Máu, 8% Sức Mạnh Công Kích, 8% Sức Mạnh Phép Thuật, 8 Giáp, 8 Kháng Phép, 8% Tốc Độ Đánh và 8 Năng Lượng.",
+    "associatedTraits": [],
+    "tags": [],
+    "icon": "T_AugmentIcon_TonsofStats"
+  },
+  {
+    "apiName": "DA_TradeSector",
+    "name": "Khu Giao Dịch",
+    "en_name": "Trade Sector",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 lượt đổi Cửa Hàng mỗi vòng đấu. Nhận 2 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.TradeSector",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_TradeSector_Big"
+  },
+  {
+    "apiName": "DA_TradeSectorPlus",
+    "name": "Khu Giao Dịch+",
+    "en_name": "Trade Sector+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 lượt đổi Cửa Hàng mỗi vòng đấu. Nhận 8 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.TradeSector",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_TradeSector_Big"
+  },
+  {
+    "apiName": "DA_TwinGuardians",
+    "name": "Song Vệ",
+    "en_name": "Twin Guardians",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nếu bạn có đúng 2 đồng minh ở hàng đầu, tăng cho họ 100 Máu, 35 Giáp và 35 Kháng Phép.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.TwinGuardians",
+      "Augment.Rarity.Common"
+    ],
+    "icon": "T_AugmentIcon_TwinGuardians"
+  },
+  {
+    "apiName": "DA_UpwardMobility",
+    "name": "Đẩy Nhanh Tiến Độ",
+    "en_name": "Upward Mobility",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Giảm 1 vàng khi mua XP. Nhận 2 Máu và 2 lượt đổi Cửa Hàng mỗi khi bạn thăng cấp.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Rarity.Common",
+      "Augment.Variant.UpwardMobility",
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeDoubleUp"
+    ],
+    "icon": "T_AugmentIcon_UpwardMobility"
+  },
+  {
+    "apiName": "DA_VerticalityI",
+    "name": "Chỉ Một Con Đường",
+    "en_name": "Verticality",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Các Tướng nhận được 1% Sức Mạnh Công Kích, 1% Sức Mạnh Phép Thuật, 1.5 Giáp và 1.5 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Verticality"
+    ],
+    "icon": "T_AugmentIcon_Verticality"
+  },
+  {
+    "apiName": "DA_VerticalityII",
+    "name": "Chỉ Một Con Đường II",
+    "en_name": "Verticality II",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Các Tướng nhận được 2% Sức Mạnh Công Kích, 2% Sức Mạnh Phép Thuật, 2 Giáp và 2 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Verticality"
+    ],
+    "icon": "T_AugmentIcon_Verticality"
+  },
+  {
+    "apiName": "DA_VerticalityIII",
+    "name": "Chỉ Một Con Đường III",
+    "en_name": "Verticality III",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Các Tướng nhận được 3.5% Sức Mạnh Công Kích, 3.5% Sức Mạnh Phép Thuật, 3 Giáp và 3 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Verticality"
+    ],
+    "icon": "T_AugmentIcon_Verticality"
+  },
+  {
+    "apiName": "DA_18_WeightTheWorth",
+    "name": "Xứng Đáng Chờ Đợi",
+    "en_name": "Weight The Worth",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Lần đầu tiên bạn nâng một tướng lên 3 sao, nhận 1 bản sao của tướng đó mỗi vòng đấu cho đến hết trận. Nâng tướng đó lên 3 sao lần nữa sẽ nhận thêm bản sao. Nhận 1 Máy Sao Chép Tướng Cỡ Nhỏ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Complexity.Complex",
+      "Augment.Category.Reroll",
+      "Augment.Variant.WeightTheWorth"
+    ],
+    "icon": "T_AugmentIcon_Weight_The_Worth_2"
+  },
+  {
+    "apiName": "DA_WorldTour",
+    "name": "World Tour",
+    "en_name": "World Tour",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Sau mỗi 7 giao tranh người chơi, nhận 1 gói trang bị hoàn chỉnh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.WorldTour",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_WorldTour"
+  },
+  {
+    "apiName": "DA_WorththeWait",
+    "name": "Chờ Đợi Xứng Đáng",
+    "en_name": "Worth the Wait",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 tướng 1 vàng ngẫu nhiên. Nhận 1 bản sao nữa của tướng đó khi bắt đầu mỗi vòng đấu cho đến hết trận.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.WorthTheWait"
+    ],
+    "icon": "T_AugmentIcon_WorthTheWait"
+  },
+  {
+    "apiName": "DA_WorththeWaitII",
+    "name": "Chờ Đợi Xứng Đáng II",
+    "en_name": "Worth the Wait II",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 2 bản sao của 1 tướng 2 vàng ngẫu nhiên. Nhận 1 bản sao nữa của tướng đó khi bắt đầu mỗi vòng đấu cho đến hết trận.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.WorthTheWait"
+    ],
+    "icon": "T_AugmentIcon_WorthTheWait"
+  },
+  {
+    "apiName": "DA_YoungAndWildAndFree",
+    "name": "Trẻ, Khỏe & Tự Do",
+    "en_name": "Young and Wild and Free",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Bạn sẽ luôn được di chuyển tự do trong Vòng Đi Chợ. Nhận 5 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_Youngandwildandfree"
+  },
+  {
+    "apiName": "DA_BackupBows",
+    "name": "Cung Dự Phòng",
+    "en_name": "Backup Bows",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Cung Gỗ. Sau khi các tướng của bạn tấn công 1000 lần, nhận thêm 2 Cung Gỗ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BackupBows",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_BackupBows"
+  },
+  {
+    "apiName": "DA_BandOfThieves",
+    "name": "Băng Trộm",
+    "en_name": "Band of Thieves",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Găng Đạo Tặc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BandOfThieves",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_BandOfThieves"
+  },
+  {
+    "apiName": "DA_BandOfThievesII",
+    "name": "Băng Trộm II",
+    "en_name": "Band of Thieves II",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 2 Găng Đạo Tặc. Sau 5 giao tranh người chơi, nhận thêm 1 Găng Đạo Tặc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BandOfThieves",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_BandOfThieves"
+  },
+  {
+    "apiName": "DA_BandOfThievesIIPlus",
+    "name": "Băng Trộm II+",
+    "en_name": "Band of Thieves II+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 2 Găng Đạo Tặc. Sau 5 giao tranh người chơi, nhận thêm 1 Găng Đạo Tặc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BandOfThieves",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_BandOfThieves"
+  },
+  {
+    "apiName": "DA_BandOfThievesIIPlusPlus",
+    "name": "Băng Trộm II++",
+    "en_name": "Band of Thieves II++",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 2 Găng Đạo Tặc. Sau 3 giao tranh người chơi, nhận thêm 1 Găng Đạo Tặc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BandOfThieves",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_BandOfThieves"
+  },
+  {
+    "apiName": "DA_BaronsLair",
+    "name": "Hang Ổ Baron",
+    "en_name": "Baron's Lair",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 trang bị Đỡ Đòn ngẫu nhiên. Sau 8 giây giao tranh, đội của bạn nhận thêm 4% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật mỗi giây cho đến hết giao tranh.\n\nTFT Paris Open, 2025",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Rarity.Common",
+      "Augment.Variant.BaronsLair"
+    ],
+    "icon": "T_AugmentIcon_TheBaronsLair"
+  },
+  {
+    "apiName": "DA_BeltOverflow",
+    "name": "Đam Mê Đai Lưng",
+    "en_name": "Belt Overflow",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 4 Đai Khổng Lồ. Đai Khổng Lồ của bạn cho thêm +85 Máu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_BeltOverflow"
+  },
+  {
+    "apiName": "DA_BirthdayReunion",
+    "name": "Sinh Nhật Đoàn Tụ",
+    "en_name": "Birthday Reunion",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 tướng 2 vàng 2 sao ngẫu nhiên. Ở Cấp 6, nhận 1 trang bị thành phần ngẫu nhiên. Ở Cấp 9, nhận 1 tướng 5 vàng 2 sao ngẫu nhiên.\n\nTactician's Crown Họa Thế Chi Linh, 2024",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BirthdayReunion",
+      "Augment.Rarity.Common"
+    ],
+    "icon": "T_AugmentIcon_BirthdayReunion"
+  },
+  {
+    "apiName": "DA_BuriedTreasuresIII",
+    "name": "Kho Báu Chôn Giấu III",
+    "en_name": "Buried Treasures III",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 trang bị thành phần ngẫu nhiên ngay bây giờ và khi bắt đầu 6 vòng tiếp theo.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.BuriedTreasures",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_BuriedTreasures_Gold_Big"
+  },
+  {
+    "apiName": "DA_CallToChaos",
+    "name": "Triệu Gọi Hỗn Mang",
+    "en_name": "Call To Chaos",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 phần thưởng mạnh mẽ và ngẫu nhiên.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CallToChaos",
+      "Augment.Rarity.Common"
+    ],
+    "icon": "T_AugmentIcon_CallToChaos"
+  },
+  {
+    "apiName": "DA_CaretakersFavor",
+    "name": "Chúc Phúc Của Bụt",
+    "en_name": "Caretaker's Favor",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 gói trang bị thành phần khi bạn đạt cấp 5, 6, 7 và 8.\n\nGói trang bị thành phần cho 4 lựa chọn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_CaretakersAlly"
+  },
+  {
+    "apiName": "DA_CarveAPath",
+    "name": "Mở Lối",
+    "en_name": "Carve a Path",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Kiếm B.F. Sau khi các tướng của bạn gây 65000 sát thương vật lý, nhận thêm 2 Kiếm B.F.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CarveAPath",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Carve-A-Path"
+  },
+  {
+    "apiName": "DA_Staffsmith",
+    "name": "Thợ Rèn Gậy II",
+    "en_name": "Staffsmith II",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Gậy Quá Khổ ngay lập tức và sau 1 vòng đấu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Staffsmith"
+  },
+  {
+    "apiName": "DA_Swordsmith",
+    "name": "Thợ Rèn Kiếm II",
+    "en_name": "Swordsmith II",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên được ghép từ Kiếm B.F. ngay lập tức và sau 1 vòng đấu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Swordsmith"
+  },
+  {
+    "apiName": "DA_CognitiveOverload",
+    "name": "Quá Tải Tư Duy",
+    "en_name": "Cognitive Overload",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 7 vàng, 1 tướng 1 vàng 2 sao, 1 tướng 2 vàng, 2 tướng 3 vàng, 1 XP và 1 lượt đổi Cửa Hàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CognitiveOverload",
+      "Augment.Property.GrantsXP",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_CognitiveOverload"
+  },
+  {
+    "apiName": "DA_ComponentBuffet",
+    "name": "Đại Tiệc Trang Bị",
+    "en_name": "Component Buffet",
+    "rarity": "Silver",
+    "rounds": [],
+    "desc": "Mỗi khi nhận 1 trang bị thành phần, nó biến đổi thành gói trang bị thành phần. Nhận 1 trang bị thành phần ngẫu nhiên. Gói trang bị này sẽ đưa ra 4 lựa chọn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_ComponentBuffet_Silver_Big"
+  },
+  {
+    "apiName": "DA_ComponentQuest",
+    "name": "Nhiệm Vụ Trang Bị",
+    "en_name": "Component Quest",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 trang bị thành phần ngẫu nhiên và 1 vàng. Trong 7 lần tiếp theo bạn thắng giao tranh người chơi, nhận 1 trang bị thành phần ngẫu nhiên khác nhau. Sau đó, nhận 1 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ComponentQuest",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_ComponentQuest"
+  },
+  {
+    "apiName": "DA_CookingPot",
+    "name": "Nồi Nấu Ăn",
+    "en_name": "Cooking Pot",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Khi bắt đầu mỗi vòng đấu, tất cả các đồng minh đang mang trang bị Xẻng Vàng hoặc Chảo Vàng sẽ vĩnh viễn tăng cho tướng gần nhất 70 Máu. Nhận 1 Chảo Vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CookingPot",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_CookingPot"
+  },
+  {
+    "apiName": "DA_CraftedCrafting",
+    "name": "Khéo Tay Hay Làm",
+    "en_name": "Crafted Crafting",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Mỗi khi bạn chế tạo 1 trang bị hoàn chỉnh, nhận 2 lượt đổi.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CraftedCrafting",
+      "Augment.Category.Economic"
+    ],
+    "icon": "T_AugmentIcon_CraftedCrafting"
+  },
+  {
+    "apiName": "DA_CryMeARiver",
+    "name": "Giọt Lệ Bi Ai",
+    "en_name": "Cry Me A River",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Nhận 1 Nước Mắt Nữ Thần. Đội của bạn nhận 1 Hồi Năng Lượng. Sau 12 giây giao tranh, tăng hiệu ứng này lên thành 3.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CryMeARiver",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_CryMeARiver"
+  },
+  {
+    "apiName": "DA_CyberneticImplants_Gold",
+    "name": "Cấy Ghép Siêu Công Nghệ",
+    "en_name": "Cybernetic Implants",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Tướng có sở hữu trang bị nhận 100 Máu và 15% Sức Mạnh Công Kích. Nhận 1 Kiếm B.F.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CyberneticImplantsAllTiers",
+      "Augment.Variant.CyberneticImplants"
+    ],
+    "icon": "T_AugmentIcon_Cybernetic_Gold_Big"
+  },
+  {
+    "apiName": "DA_CyberneticUplink_Gold",
+    "name": "Trí Tuệ Siêu Công Nghệ",
+    "en_name": "Cybernetic Uplink",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Tướng có sở hữu trang bị nhận 100 Máu và 2 Hồi Phục Năng Lượng. Nhận 1 Nước Mắt Nữ Thần.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.CyberneticUplink",
+      "Augment.Variant.CyberneticUplinkAllTiers"
+    ],
+    "icon": "T_AugmentIcon_CyberneticUplink"
+  },
+  {
+    "apiName": "DA_DeadlierBlades",
+    "name": "Kiếm Tử Thần",
+    "en_name": "Deadlier Blades",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Kiếm Tử Thần. Kiếm Tử Thần vĩnh viễn tăng thêm 1% Sức Mạnh Công Kích mỗi khi chủ sở hữu tham gia hạ gục.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.DeadlierBlades",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_DeadlierBlades"
+  },
+  {
+    "apiName": "DA_DeadlierCaps",
+    "name": "Mũ Tử Thần",
+    "en_name": "Deadlier Caps",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Mũ Phù Thủy Rabadon. Mũ Phù Thủy Rabadon cho 1 Hồi Năng Lượng và vĩnh viễn tăng thêm 1% Sức Mạnh Phép Thuật mỗi khi chủ sở hữu tham gia hạ gục.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.DeadlierCaps",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_DeadlierCaps"
+  },
+  {
+    "apiName": "DA_Dummify",
+    "name": "Hình Nhân Hóa",
+    "en_name": "Dummify",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Mất đi tất cả tướng trên bàn đấu và hàng chờ của bạn. Nhận 1 Hình Nhân mang 60% tổng máu của tất cả các tướng đó. Hình Nhân nhận thêm 1150 Máu mỗi giai đoạn. Nhận ngẫu nhiên 1 tướng 2 vàng 2 sao không phải đỡ đòn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Dummify",
+      "Augment.Complexity.Complex",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_Dummify"
+  },
+  {
+    "apiName": "DA_ExclusiveCustomization",
+    "name": "Lựa Chọn Độc Quyền",
+    "en_name": "Exclusive Customization",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Rương Trang Bị May Mắn, 1 Nam Châm Ma Thuật và 7 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ExclusiveCustomization",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_ExclusiveCustomization"
+  },
+  {
+    "apiName": "DA_Expedition",
+    "name": "Cuộc Viễn Chinh",
+    "en_name": "Expedition",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Khi bắt đầu mỗi vòng đấu, mất đi vị tướng ở ô ngoài cùng bên phải hàng dự bị. Sau khi tổng giá tướng mất đi theo cách này là 33 vàng, nhận một phần thưởng mạnh mẽ. Nhận ngay 1 tướng 3 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Expedition",
+      "Augment.Complexity.Complex",
+      "Augment.Mode.ExcludeDoubleUp"
+    ],
+    "icon": "T_AugmentIcon_Expedition"
+  },
+  {
+    "apiName": "DA_ExtraBuckles",
+    "name": "Khóa Dự Phòng",
+    "en_name": "Extra Buckles",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Đai Khổng Lồ. Sau khi các tướng của bạn chịu 75000 sát thương, nhận thêm 2 Đai Khổng Lồ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.ExtraBuckles",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_ExtraBuckles_Silver"
+  },
+  {
+    "apiName": "DA_Flexible",
+    "name": "Linh Hoạt",
+    "en_name": "Flexible",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn ngẫu nhiên. Khi bắt đầu mỗi Giai Đoạn, nhận 1 Ấn ngẫu nhiên. Đội của bạn nhận 18 Máu với mỗi Ấn mà họ đang mang.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Flexible",
+      "Augment.Mode.ExcludeTockers",
+      "Augment.Category.GrantsEmblem"
+    ],
+    "icon": "T_AugmentIcon_Flexible"
+  },
+  {
+    "apiName": "DA_FlowingTears",
+    "name": "Lệ Lưu Ly",
+    "en_name": "Flowing Tears",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Nước Mắt Nữ Thần. Sau khi các tướng của bạn tiêu tốn 7000 Năng Lượng, nhận thêm 2 Nước Mắt Nữ Thần.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.FlowingTears",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_FlowingTears_I"
+  },
+  {
+    "apiName": "DA_ForgedInStrength",
+    "name": "Tôi Luyện Sức Mạnh",
+    "en_name": "Forged In Strength",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Tạo Tác ngẫu nhiên. Khi bạn xuống dưới 35 Máu, nhận thêm 1 Tạo Tác ngẫu nhiên, 1 trang bị hoàn chỉnh ngẫu nhiên, và 3 trang bị thành phần ngẫu nhiên.\n\nGiải Vô Địch Remix Rumble, 2023",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Property.GrantsArtifactAnvil",
+      "Augment.Category.GrantsItems",
+      "Augment.Variant.ForgedinStrength"
+    ],
+    "icon": "T_AugmentIcon_ForgedInStrength"
+  },
+  {
+    "apiName": "DA_GoldenEgg",
+    "name": "Rồng Đẻ Trứng Vàng",
+    "en_name": "The Golden Egg",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 trứng vàng nở ra sau 11 vòng đấu, cho lượng lớn báu vật. Chiến thắng vòng giao tranh người chơi sẽ đẩy nhanh thời gian nở trứng thêm 1 vòng đấu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Economic",
+      "Augment.Variant.GoldenEgg",
+      "Augment.Category.NoLowHealth",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_The-Golden-Egg-III"
+  },
+  {
+    "apiName": "DA_GoldenGamble",
+    "name": "Ván Cược Hoàng Kim",
+    "en_name": "Golden Gamble",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 2 vàng và tung đồng xu. Nếu ra mặt ngửa, nhận 1 Rương Trang Bị Ánh Sáng May Mắn. Nếu ra mặt sấp, nhận 2 Gói Trang Bị Hoàn Chỉnh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Variant.GoldenGamble"
+    ],
+    "icon": "T_AugmentIcon_GoldenGamble"
+  },
+  {
+    "apiName": "DA_GoldenGamblePlus",
+    "name": "Ván Cược Hoàng Kim+",
+    "en_name": "Golden Gamble+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 3 vàng và tung đồng xu. Nếu ra mặt ngửa, nhận 1 Rương Trang Bị Ánh Sáng May Mắn. Nếu ra mặt sấp, nhận 2 Gói Trang Bị Hoàn Chỉnh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Variant.GoldenGamble"
+    ],
+    "icon": "T_AugmentIcon_GoldenGamble"
+  },
+  {
+    "apiName": "DA_GoldenGamblePlusPlus",
+    "name": "Ván Cược Hoàng Kim++",
+    "en_name": "Golden Gamble++",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 6 vàng và tung đồng xu. Nếu ra mặt ngửa, nhận 1 Rương Trang Bị Ánh Sáng May Mắn. Nếu ra mặt sấp, nhận 2 Gói Trang Bị Hoàn Chỉnh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Variant.GoldenGamble"
+    ],
+    "icon": "T_AugmentIcon_GoldenGamble"
+  },
+  {
+    "apiName": "DA_HeartOfSteel",
+    "name": "Trái Tim Sắt Đá",
+    "en_name": "Heart of Steel",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Trái Tim Kiên Định. Mỗi 10 giây mà chủ sở hữu sống sót trong giao tranh, Trái Tim Kiên Định nhận thêm vĩnh viễn 18 Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.HeartOfSteel",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_HeartOfSteel"
+  },
+  {
+    "apiName": "DA_HeroicGrabBag",
+    "name": "Túi Đồ Siêu Hùng",
+    "en_name": "Heroic Grab Bag",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 2 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận 6 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.HeroicGrabBag",
+      "Augment.Category.Reroll"
+    ],
+    "icon": "T_AugmentIcon_HeroicGrabBag"
+  },
+  {
+    "apiName": "DA_HeroicGrabBagPlus",
+    "name": "Túi Đồ Siêu Hùng+",
+    "en_name": "Heroic Grab Bag+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 2 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận 8 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.HeroicGrabBag"
+    ],
+    "icon": "T_AugmentIcon_HeroicGrabBag"
+  },
+  {
+    "apiName": "DA_HeroicGrabBagPlusPlus",
+    "name": "Túi Đồ Siêu Hùng++",
+    "en_name": "Heroic Grab Bag++",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 2 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận 14 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.HeroicGrabBag",
+      "Augment.Category.Reroll"
+    ],
+    "icon": "T_AugmentIcon_HeroicGrabBag"
+  },
+  {
+    "apiName": "DA_InfinityProtection",
+    "name": "Bảo Hộ Vô Tận",
+    "en_name": "Infinity Protection",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận ngay 5 vàng. Tại Vòng 3-7, nhận 1 Tam Luyện Kiếm. Tam Luyện Kiếm trao cho các đồng minh cùng hàng một lá chắn bằng 15% Máu.\n\nGiải Vô Địch Quái Vật Tấn Công, 2023",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Mode.ExcludeTockers",
+      "Augment.Category.Positioning.Line"
+    ],
+    "icon": "T_AugmentIcon_Infinity-Protection"
+  },
+  {
+    "apiName": "DA_InvestedPlus",
+    "name": "Đầu Tư+",
+    "en_name": "Invested+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 26 vàng. Khi bắt đầu mỗi vòng đấu, nhận 1 lượt làm mới Cửa Hàng với mỗi 10 vàng vượt hơn 50 (tối đa 80 vàng).",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Invested+",
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_Invested"
+  },
+  {
+    "apiName": "DA_InvestedPlusPlus",
+    "name": "Đầu Tư++",
+    "en_name": "Invested++",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 45 vàng. Khi bắt đầu mỗi vòng đấu, nhận 1 lượt làm mới Cửa Hàng với mỗi 10 vàng vượt hơn 50 (tối đa 80 vàng).",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Invested++",
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_Invested"
+  },
+  {
+    "apiName": "DA_IronAssets",
+    "name": "Kho Báu Sắt",
+    "en_name": "Iron Assets",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 gói trang bị thành phần và 3 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_IronAssets_Silver_Big"
+  },
+  {
+    "apiName": "DA_ItemGrabBag",
+    "name": "Tiếp Tế Trang Bị",
+    "en_name": "Item Grab Bag",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_ItemGrabBag_Gold_Big"
+  },
+  {
+    "apiName": "DA_LatentForge",
+    "name": "Lò Rèn Tiềm Ẩn",
+    "en_name": "Latent Forge",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Sau 8 giao tranh người chơi, nhận 1 Gói Trang Bị Tạo Tác.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Property.GrantsArtifactAnvil"
+    ],
+    "icon": "T_AugmentIcon_LatentForge_Gold_Big"
+  },
+  {
+    "apiName": "DA_LegionOfThrees",
+    "name": "Quân Đoàn 3 Sao",
+    "en_name": "Legion Of Threes",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn ngẫu nhiên. Các tướng 3 vàng của bạn và mọi đồng minh được trang bị Ấn nhận 150 Máu và 12% Tốc Độ Đánh.\n\nGiải Vô Địch Ngày Phán Quyết, 2021",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Variant.LegionofThrees"
+    ],
+    "icon": "T_AugmentIcon_LegionofThrees"
+  },
+  {
+    "apiName": "DA_LivingForge",
+    "name": "Chế Tạo Tại Chỗ",
+    "en_name": "Living Forge",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Gói Trang Bị Tạo Tác ngay lập tức và sau mỗi 10 giao tranh người chơi.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.LivingForge",
+      "Augment.Property.GrantsArtifactAnvil",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_LivingForge_Gold_Big"
+  },
+  {
+    "apiName": "DA_LuckyGloves",
+    "name": "Đo Ni Đóng Giày",
+    "en_name": "Lucky Gloves",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Găng Đạo Tặc sẽ luôn cho tướng của bạn những trang bị lý tưởng. Nhận 2 Găng Đấu Tập và 4 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.LuckyGloves",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_LuckyGloves"
+  },
+  {
+    "apiName": "DA_LuckyGlovesPlus",
+    "name": "Đo Ni Đóng Giày+",
+    "en_name": "Lucky Gloves+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Găng Đạo Tặc sẽ luôn cho tướng của bạn những trang bị lý tưởng. Nhận ngay 2 Găng Đấu Tập, nhận thêm 1 găng sau 4 giao tranh người chơi.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.LuckyGloves",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_LuckyGloves"
+  },
+  {
+    "apiName": "DA_LuxurySubscription",
+    "name": "Gói Đăng Ký Hạng Sang",
+    "en_name": "Luxury Subscription",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 gói quà chứa 1 tướng 5 vàng, 1 tướng 1 vàng 2 sao và 5 vàng.\n\nKhi bắt đầu 2 giai đoạn tiếp theo, nhận gói quà này một lần nữa.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.LuxurySubscription"
+    ],
+    "icon": "T_AugmentIcon_Luxury-Subscription"
+  },
+  {
+    "apiName": "DA_ExpectedUnexpectedness",
+    "name": "Kỳ Vọng Bất Ngờ",
+    "en_name": "Expected Unexpectedness",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Ngay bây giờ và khi bắt đầu 2 giai đoạn tiếp theo, đổ 3 xúc xắc. Nhận nhiều loại phần thưởng dựa trên tổng số đổ được.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.MagicRoll",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_ExpectedUnexpectedness"
+  },
+  {
+    "apiName": "DA_MagicRoll",
+    "name": "Xúc Xắc Ma Pháp",
+    "en_name": "Magic Roll",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Đổ 3 xúc xắc. Nhận nhiều loại phần thưởng dựa trên tổng số đã đổ được.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.MagicRoll"
+    ],
+    "icon": "T_AugmentIcon_MagicalRoll"
+  },
+  {
+    "apiName": "DA_SlightlyMagicRoll",
+    "name": "Quay Trúng Thưởng",
+    "en_name": "Slightly Magic Roll",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Đổ 1 con xúc xắc. Nhận thưởng dựa trên số xúc xắc đổ ra.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.MagicRoll"
+    ],
+    "icon": "T_AugmentIcon_SlightlyMagicRoll_Silver"
+  },
+  {
+    "apiName": "DA_MaxBuild",
+    "name": "Đội Hình Tối Ưu",
+    "en_name": "Max Build",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 10 lượt đổi Cửa Hàng miễn phí. Khi bạn đạt cấp 9, nhận 3 lượt làm mới Cửa Hàng miễn phí và 1 Máy Sao Chép Tướng.\n\nGiải Vô Địch Thiên Hà, 2020",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.MaxBuild",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_MaxBuild"
+  },
+  {
+    "apiName": "DA_Min_Max",
+    "name": "Tối Đa Hóa",
+    "en_name": "Min-Max",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Nam Châm Hoàng Kim, 4 trang bị thành phần ngẫu nhiên và 4 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Mode.ExcludeChonccsTreasure",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_MinMax_Prismatic"
+  },
+  {
+    "apiName": "DA_NestingAnvils",
+    "name": "Gói Trang Bị Bất Ngờ",
+    "en_name": "Nesting Anvils",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Gói Trang Bị Tạo Tác. Sau khi bạn mở nó, nhận 1 Gói Trang Bị Thành Phần. Sau khi bạn mở thứ đó, nhận 6 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.NestingAnvils",
+      "Augment.Property.GrantsArtifactAnvil"
+    ],
+    "icon": "T_AugmentIcon_NestingAnvils"
+  },
+  {
+    "apiName": "DA_NestingAnvilsPlus",
+    "name": "Gói Trang Bị Bất Ngờ+",
+    "en_name": "Nesting Anvils+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 Gói Trang Bị Tạo Tác. Sau khi bạn mở nó, nhận 1 Gói Trang Bị Thành Phần. Sau khi bạn mở thứ đó, nhận 8 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.NestingAnvils",
+      "Augment.Property.GrantsArtifactAnvil"
+    ],
+    "icon": "T_AugmentIcon_NestingAnvils"
+  },
+  {
+    "apiName": "DA_OneBuffTwoBuff",
+    "name": "Một Bùa, Hai Bùa",
+    "en_name": "One Buff Two Buff",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Bùa Đỏ, 1 Bùa Xanh và 1 Máy Sao Chép Tướng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.OneBuffTwoBuff",
+      "Augment.Category.GrantsItems",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_OneBuffTwoBuff"
+  },
+  {
+    "apiName": "DA_PandorasItemsI",
+    "name": "Trang Bị Pandora",
+    "en_name": "Pandora's Items",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\n\nNhận 1 trang bị thành phần ngẫu nhiên.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.PandorasItems",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_PandorasItems"
+  },
+  {
+    "apiName": "DA_PandorasItemsIIMinus",
+    "name": "Trang Bị Pandora II",
+    "en_name": "Pandora's Items II",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\n\nNhận 2 trang bị thành phần ngẫu nhiên và 1 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.PandorasItems",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_PandorasItems"
+  },
+  {
+    "apiName": "DA_PandorasItemsIIPlus",
+    "name": "Trang Bị Pandora II+",
+    "en_name": "Pandora's Items II+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\n\nNhận 2 trang bị thành phần ngẫu nhiên và 4 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.PandorasItems",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_PandorasItems"
+  },
+  {
+    "apiName": "DA_PandorasItemsIIPlusPlus",
+    "name": "Trang Bị Pandora II++",
+    "en_name": "Pandora's Items II++",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\n\nNhận 2 trang bị thành phần ngẫu nhiên và 7 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.PandorasItems",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_PandorasItems"
+  },
+  {
+    "apiName": "DA_PandorasItemsIII",
+    "name": "Trang Bị Pandora III",
+    "en_name": "Pandora's Items III",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên.\n\nNhận 1 trang bị Ánh Sáng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.PandorasItems",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_PandorasItems"
+  },
+  {
+    "apiName": "DA_Pilfer",
+    "name": "Ăn Trộm",
+    "en_name": "Pilfer",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Mỗi vòng đấu, nhận 1 bản sao 1 sao của tướng đầu tiên bạn tiêu diệt ở vòng giao tranh trước. Lần đầu tiên bạn nhận được số lượng tướng trị giá 21 vàng theo cách này, nhận 1 Găng Đạo Tặc.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Pilfer",
+      "Augment.Rarity.Common",
+      "Augment.Category.Economic",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_Pilfer"
+  },
+  {
+    "apiName": "DA_PortableForge",
+    "name": "Lò Rèn Thần Thoại",
+    "en_name": "Portable Forge",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Chọn 1 trong 4 Tạo Tác. Tạo Tác là những trang bị mạnh mẽ hơn với hiệu ứng đặc biệt.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Property.GrantsArtifactAnvil",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_PortableForge_Gold_Big"
+  },
+  {
+    "apiName": "DA_PromisedProtection",
+    "name": "Thệ Ước Bảo Hộ",
+    "en_name": "Promised Protection",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Nhận 1 Lời Thề Hộ Vệ. Lời Thề Hộ Vệ cho chủ sở hữu thêm 20% Năng Lượng từ mọi nguồn và 175 Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.PromisedProtection",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_PromisedProtection_II"
+  },
+  {
+    "apiName": "DA_RadiantRascal",
+    "name": "Quang Lân Tiểu Yêu",
+    "en_name": "Radiant Rascal",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 trang bị Găng Đạo Tặc Ánh Sáng. Vật phẩm này sẽ lắp 2 trang bị Ánh Sáng ngẫu nhiên mỗi vòng đấu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.RadiantRascal",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_RadiantRascal"
+  },
+  {
+    "apiName": "DA_RadiantRelic",
+    "name": "Kho Thần Tích",
+    "en_name": "Radiant Relics",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Chọn 1 trong 5 Trang Bị Ánh Sáng. Nhận 1 Nam Châm Ma Thuật.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_RadiantRelics_Gold_Big"
+  },
+  {
+    "apiName": "DA_Recombobulator",
+    "name": "Xoay Bài Tự Động",
+    "en_name": "Recombobulator",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Tất cả tướng trên sân đấu của bạn sẽ vĩnh viễn chuyển thành tướng ngẫu nhiên với giá cao hơn 1 bậc (tối đa 5). Nhận 2 Nam Châm Ma Thuật và 3 lượt đổi miễn phí.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Recombobulator",
+      "Augment.Complexity.Complex"
+    ],
+    "icon": "T_AugmentIcon_Recombobulator"
+  },
+  {
+    "apiName": "DA_Replication",
+    "name": "Nhân Bản",
+    "en_name": "Replication",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Chọn 1 trong 3 trang bị thành phần. Trong 2 vòng đấu tiếp theo, nhận 1 bản sao của trang bị thành phần đó.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Replication"
+  },
+  {
+    "apiName": "DA_Retribution",
+    "name": "Báo Oán",
+    "en_name": "Retribution",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 2 Bàn Tay Công Lý. Đồng minh được trang bị Bàn Tay Công Lý nhận Chuẩn Xác và 15% Tỉ Lệ Chí Mạng.\n\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Retribution",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Retribution"
+  },
+  {
+    "apiName": "DA_SalvageBin",
+    "name": "Nhà Máy Tái Chế",
+    "en_name": "Salvage Bin",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên ngay lập tức, và 1 trang bị thành phần sau 8 vòng giao tranh người chơi. Bán tướng sẽ tách trang bị hoàn chỉnh của tướng đó ra thành trang bị thành phần (ngoại trừ các trang bị Chiến Thuật và Ấn).",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SalvageBin",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Salvage1"
+  },
+  {
+    "apiName": "DA_SalvageBinPlus",
+    "name": "Nhà Máy Tái Chế+",
+    "en_name": "Salvage Bin+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên ngay lập tức, và 1 trang bị thành phần sau 4 vòng giao tranh người chơi. Bán tướng sẽ tách trang bị hoàn chỉnh của tướng đó ra thành trang bị thành phần (ngoại trừ các trang bị Chiến Thuật và Ấn).",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Variant.SalvageBin"
+    ],
+    "icon": "T_AugmentIcon_Salvage1"
+  },
+  {
+    "apiName": "DA_SeraphimsStaff",
+    "name": "Trượng Đại Thiên Sứ",
+    "en_name": "Seraphim's Staff",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Nhận 1 Quyền Trượng Thiên Thần. Quyền Trượng Thiên Thần tăng thêm 2 Hồi Phục Năng Lượng nếu chủ sở hữu có 110% Sức Mạnh Phép Thuật trở lên.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_SeraphimsStaff"
+  },
+  {
+    "apiName": "DA_ShimmerscaleEssence",
+    "name": "Tinh Túy Kim Long",
+    "en_name": "Shimmerscale Essence",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Kiếm Của Tay Bạc. Sau 6 giao tranh người chơi, nhận 1 Giáp Đại Hãn.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_ShimmerscaleEssence"
+  },
+  {
+    "apiName": "DA_Slammin",
+    "name": "Hạ Đo Ván",
+    "en_name": "Slammin'",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 3 vàng. Sau mỗi giao tranh người chơi, nếu không có trang bị nào của bạn nằm ở hàng chờ (ngoài các trang bị tiêu thụ), nhận 2 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Slammin",
+      "Augment.Category.GrantsItems",
+      "Augment.Property.GrantsXP",
+      "Augment.Mode.ExcludeDoubleUp"
+    ],
+    "icon": "T_AugmentIcon_Slammin"
+  },
+  {
+    "apiName": "DA_SlamminPlus",
+    "name": "Hạ Đo Ván+",
+    "en_name": "Slammin'+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận ngay 4 vàng và 10 XP. Sau mỗi giao tranh người chơi, nếu không có trang bị nào của bạn nằm ở hàng chờ (ngoài các trang bị tiêu thụ), nhận 2 XP.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Slammin",
+      "Augment.Category.GrantsItems",
+      "Augment.Property.GrantsXP",
+      "Augment.Mode.ExcludeDoubleUp"
+    ],
+    "icon": "T_AugmentIcon_Slammin"
+  },
+  {
+    "apiName": "DA_SmallGrabBag",
+    "name": "Túi Đồ Cỡ Nhỏ",
+    "en_name": "Small Grab Bag",
+    "rarity": "Silver",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 2 trang bị thành phần ngẫu nhiên.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SmallGrabBag",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_SmallGrabBag"
+  },
+  {
+    "apiName": "DA_SoloLeveling",
+    "name": "Tôi Thăng Cấp Một Mình",
+    "en_name": "Solo Leveling",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Trong 5 giao tranh tiếp theo, bạn chỉ được triển khai 1 tướng, nhưng tướng đó sẽ được tăng mạnh chỉ số. Nhận 1 XP với mỗi mạng hạ gục tướng đó đạt được. Sau đó, nhận 2 trang bị thành phần.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SoloLeveling",
+      "Augment.Complexity.Complex",
+      "Augment.Mode.ExcludeTockers",
+      "Augment.Mode.ExcludeChonccsTreasure"
+    ],
+    "icon": "T_AugmentIcon_SoloLeveling"
+  },
+  {
+    "apiName": "DA_SoloPlate",
+    "name": "Khiên Đơn Đấu",
+    "en_name": "Solo Plate",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Nhận 1 Thú Tượng Thạch Giáp. Các đồng minh mang Thú Tượng Thạch Giáp nhận 17% Máu tối đa nếu họ đứng một mình một hàng khi bắt đầu giao tranh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SoloPlate",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_SoloPlate"
+  },
+  {
+    "apiName": "DA_SpeedyDoubleKill",
+    "name": "Song Sát Tốc Hành",
+    "en_name": "Speedy Double Kill",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Cuồng Đao Guinsoo. Sau khi 2 người chơi đã bị loại, nhận 40 vàng.\n\nGiải Vô Địch Định Mệnh, 2021",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SpeedyDoubleKill",
+      "Augment.Category.GrantsItems",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_SpeedyDoubleKill_II"
+  },
+  {
+    "apiName": "DA_SpiritOfRedemption",
+    "name": "Linh Hồn Chuộc Tội",
+    "en_name": "Spirit Of Redemption",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Nhận 1 Giáp Tâm Linh. Mỗi 5 giây, Giáp Tâm Linh hồi lại cho các đồng minh trong phạm vi 1 ô 8% Máu đã mất của họ.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SpiritofRedemption",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Spirit-of-Redemption"
+  },
+  {
+    "apiName": "DA_SpreadingRoots",
+    "name": "Cắm Rễ Phân Tán",
+    "en_name": "Spreading Roots",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn ngẫu nhiên. Sau 3 giao tranh, nhận thêm 1 Ấn nữa.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SpreadingRoots",
+      "Augment.Category.GrantsItems",
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_SpreadingRoots"
+  },
+  {
+    "apiName": "DA_SpreadingRootsPlus",
+    "name": "Cắm Rễ Phân Tán+",
+    "en_name": "Spreading Roots+",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 2 Ấn ngẫu nhiên và 2 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SpreadingRoots",
+      "Augment.Category.GrantsItems",
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_SpreadingRoots"
+  },
+  {
+    "apiName": "DA_SweetTreats",
+    "name": "Món Quà Ngọt Ngào",
+    "en_name": "Sweet Treats",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 gói Trang Bị Tạo Tác. Đội của bạn nhận 16 Máu với mỗi trang bị đang mang trên tướng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.SweetTreats",
+      "Augment.Property.GrantsArtifactAnvil",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_SweetTreats"
+  },
+  {
+    "apiName": "DA_SwordOverflow",
+    "name": "Đam Mê Kiếm",
+    "en_name": "Sword Overflow",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 4 Kiếm BF. Kiếm BF của bạn sẽ cho +4% Tốc Độ Đánh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_BladeOverflow"
+  },
+  {
+    "apiName": "DA_TacticiansKitchen",
+    "name": "Linh Thú Vào Bếp",
+    "en_name": "Tactician's Kitchen",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn ngẫu nhiên. Sau 3 vòng đấu, nhận 1 Áo Choàng Chiến Thuật.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_Tacticians-Kitchen"
+  },
+  {
+    "apiName": "DA_TeamBuilding",
+    "name": "Xây Dựng Đội Hình",
+    "en_name": "Team Building",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Nhận 1 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận thêm 1 Máy Sao Chép Tướng Cỡ Nhỏ nữa sau 5 vòng giao tranh người chơi.\n\nTrang bị này cho phép bạn sao chép 1 tướng 3 vàng trở xuống.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.TeamBuilding",
+      "Augment.Category.Reroll"
+    ],
+    "icon": "T_AugmentIcon_TeamBuilding_Silver"
+  },
+  {
+    "apiName": "DA_TheGoldenDragon",
+    "name": "Kim Long",
+    "en_name": "The Golden Dragon",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Giáp Đại Hãn. Tướng sở hữu Giáp Đại Hãn chiếm +1 vị trí trong đội hình nhưng nhận thêm 600 Máu và 15% Chống Chịu.\n\nGiáp Đại Hãn này mang lại vàng và tăng sức mạnh chiến đấu.\nGiải Vô Địch Thế Giới Rồng, 2022",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.TheGoldenDragon",
+      "Augment.Category.GrantsItems",
+      "Augment.Complexity.Complex"
+    ],
+    "icon": "T_AugmentIcon_TheGoldenDragon_II"
+  },
+  {
+    "apiName": "DA_TheTower",
+    "name": "Tòa Tháp",
+    "en_name": "The Tower",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Hình Nhân khổng lồ. Cứ mỗi 4 giây, nó phóng điện vào 3 kẻ địch gần nhất, gây sát thương chuẩn tương đương 5% Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.TheTower"
+    ],
+    "icon": "T_AugmentIcon_TheTower"
+  },
+  {
+    "apiName": "DA_TheTraitTree",
+    "name": "Cây Tộc/Hệ",
+    "en_name": "The Trait Tree",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 3 Ấn ngẫu nhiên và 2 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.TheTraitTree",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_TheTraitTree"
+  },
+  {
+    "apiName": "DA_TheTraitTreePlus",
+    "name": "Cây Tộc/Hệ+",
+    "en_name": "The Trait Tree+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 3 Ấn ngẫu nhiên, 1 Búa Rèn và 4 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.TheTraitTree",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_TheTraitTree"
+  },
+  {
+    "apiName": "DA_TraitLadder",
+    "name": "Thứ Hạng Tộc Hệ",
+    "en_name": "Trait Ladder",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 ấn ngẫu nhiên. Sau khi triển khai 2 tộc/hệ không độc nhất trong giao tranh người chơi, nhận 1 phần thưởng. Sau đó tăng số tộc/hệ cần thiết và giá trị của phần thưởng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Complexity.Complex",
+      "Augment.Variant.TraitLadder"
+    ],
+    "icon": "T_AugmentIcon_Trait_Ladder"
+  },
+  {
+    "apiName": "DA_URF",
+    "name": "U.R.F",
+    "en_name": "U.R.F",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Xẻng Vàng. Xẻng Vàng và Chảo Vàng nhận thêm 20% Tốc Độ Đánh và 3 Hồi Năng Lượng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Variant.URF"
+    ],
+    "icon": "T_AugmentIcon_UltraRapidFire"
+  },
+  {
+    "apiName": "DA_UrfsGrabBag",
+    "name": "Túi Đồ Urf",
+    "en_name": "Urf's Grab Bag",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Xẻng Vàng, 3 trang bị thành phần ngẫu nhiên và 5 vàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems",
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_UrfsGrabBag"
+  },
+  {
+    "apiName": "DA_WandOverflow",
+    "name": "Đam Mê Gậy",
+    "en_name": "Wand Overflow",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 4 Gậy Quá Khổ. Gậy Quá Khổ của bạn sẽ cho +5% Tốc Độ Đánh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_WandOverflow"
+  },
+  {
+    "apiName": "DA_Warpath",
+    "name": "Đường Ra Trận",
+    "en_name": "Warpath",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 tướng 2 vàng 2 sao. Sau khi gây 80 sát thương lên người chơi, nhận 1 rương chứa các trang bị và tướng bậc cao.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.Warpath",
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Mode.ExcludeTockers"
+    ],
+    "icon": "T_AugmentIcon_Warpath"
+  },
+  {
+    "apiName": "DA_WeStickTogether",
+    "name": "Kề Vai Sát Cánh",
+    "en_name": "We Stick Together",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn tộc/hệ ngẫu nhiên và một gói trang bị hoàn chỉnh. Các đồng minh mang tộc/hệ đó nhận 25% Tốc Độ Đánh.\n \n\nTactician's Crown Bước Vào Arcane, 2025",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.WeStickTogether",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_WeStickTogeter"
+  },
+  {
+    "apiName": "DA_WovenMagic",
+    "name": "Ma Thuật Đan Kết",
+    "en_name": "Woven Magic",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 trang bị thành phần ngẫu nhiên. Mỗi 2200 Năng Lượng tướng của bạn tiêu hao sẽ trao thêm 1 trang bị thành phần (tối đa: /3).",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Variant.WovenMagic",
+      "Augment.Category.GrantsItems"
+    ],
+    "icon": "T_AugmentIcon_WovenMagic"
+  },
+  {
+    "apiName": "DA_Annie19_HeroAugment",
+    "name": "Tibbers! Tôi Không Thể Nhìn Thấy Sân Khấu",
+    "en_name": "Tibbers! I Can't See the Stage",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Annie và mở khóa Tibbers. Annie mạnh nhất của bạn trở thành một Thuật Sư Phép và sẽ nhảy lên Tibbers mạnh nhất của bạn khi bắt đầu giao tranh.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Hero"
+    ],
+    "icon": "T_AugmentIcon_Annie_Augment"
+  },
+  {
+    "apiName": "DA_Elise19_HeroAugment",
+    "name": "Vết Cắn",
+    "en_name": "Bite Marks",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Elise. Elise mạnh nhất của bạn trở thành một Sát Thủ Phép với cú cắn có thể tái thi triển lên kẻ địch thấp Máu mỗi khi hạ gục mục tiêu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Hero",
+      "Augment.Variant.19EliseHeroAugment"
+    ],
+    "icon": "T_AugmentIcon_Bite_Marks"
+  },
+  {
+    "apiName": "DA_Kennen19_HeroAugment",
+    "name": "Anh Chàng Sấm Sét",
+    "en_name": "He's Electric",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Kennen. Kennen mạnh nhất của bạn trở thành Sát Thủ Phép, vĩnh viễn cộng thêm Sát Thương Chuẩn vào Kỹ Năng của mình khi hạ gục kẻ địch.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Hero",
+      "Augment.Variant.19KennenHeroAugment"
+    ],
+    "icon": "T_AugmentIcon_Forever_Hes_Electric"
+  },
+  {
+    "apiName": "DA_Lillia19_HeroAugment",
+    "name": "Nhảy Múa Tung Tăng",
+    "en_name": "Dancin' n' Prancin'",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Lillia. Lillia mạnh nhất của bạn trở thành Đấu Sĩ Phép, tung tăng khắp bàn đấu và gây sát thương phép cộng dồn theo thời gian.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Hero",
+      "Augment.Variant.19LilliaHeroAugment"
+    ],
+    "icon": "T_AugmentIcon_Dancin__n_Prancin_"
+  },
+  {
+    "apiName": "DA_Olaf19_HeroAugment",
+    "name": "Rìu Khúc Tột Đỉnh",
+    "en_name": "Axe Crescendo",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Olaf. Olaf mạnh nhất của bạn trở thành Xạ Thủ Vật Lý đánh xa với Kỹ Năng đơn mục tiêu và mạnh dần lên sau mỗi lần tung chiêu.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Hero",
+      "Augment.Variant.19OlafHeroAugment"
+    ],
+    "icon": "T_AugmentIcon_Axe_Crescendo"
+  },
+  {
+    "apiName": "DA_Renekton19_HeroAugment",
+    "name": "Cứu Hộ Sẵn Sàng",
+    "en_name": "Lifeguard on Duty",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Renekton. Renekton mạnh nhất của bạn trở thành một Đấu Sĩ Vật Lý, bắt đầu giao tranh bằng cách tắm nắng và sẽ lao vào hành động khi một đồng minh gặp nguy hiểm.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Hero",
+      "Augment.Variant.19RenektonHeroAugment"
+    ],
+    "icon": "T_AugmentIcon_Lifeguard_on_Duty"
+  },
+  {
+    "apiName": "DA_Sett19_HeroAugment",
+    "name": "Cú Chốt",
+    "en_name": "Punch Line",
+    "rarity": "Silver",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Sett. Sett mạnh nhất của bạn trở thành Đấu Sĩ Vật Lý với một cú đấm có thể hành quyết kẻ địch, hất bay chúng đi.",
+    "associatedTraits": [],
+    "tags": [
+      "Augment.Category.Hero",
+      "Augment.Variant.19SettHeroAugment"
+    ],
+    "icon": "T_AugmentIcon_Punch_Line"
+  },
+  {
+    "apiName": "DA_19_ArcanistCirclet",
+    "name": "Vòng Tròn Pháp Sư",
+    "en_name": "Arcanist Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Pháp Sư, 1 Nước Mắt Nữ Thần và 1 Swain.",
+    "associatedTraits": [
+      "DA_Arcanist19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.ArcanistCirclet"
+    ],
+    "icon": "T_AugmentIcon_arcanist_crown"
+  },
+  {
+    "apiName": "DA_19_ArcanistCrown",
+    "name": "Vương Miện Pháp Sư",
+    "en_name": "Arcanist Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Pháp Sư, 1 Găng Bảo Thạch và 1 Swain.",
+    "associatedTraits": [
+      "DA_Arcanist19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.ArcanistCrown"
+    ],
+    "icon": "T_AugmentIcon_arcanist_crown"
+  },
+  {
+    "apiName": "DA_19_ChoreographerCirclet",
+    "name": "Vòng Tròn Biên Đạo",
+    "en_name": "Choreographer Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Biên Đạo, 1 Đai Khổng Lồ và 1 Garen",
+    "associatedTraits": [
+      "DA_Choreographer19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.ChoreographerCirclet"
+    ],
+    "icon": "T_AugmentIcon_choreographer_crown"
+  },
+  {
+    "apiName": "DA_19_ChoreographerCrown",
+    "name": "Vương Miện Biên Đạo",
+    "en_name": "Choreographer Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Biên Đạo, 1 Mũ Thích Nghi và 1 Syndra.",
+    "associatedTraits": [
+      "DA_Choreographer19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.ChoreographerCrown"
+    ],
+    "icon": "T_AugmentIcon_choreographer_crown"
+  },
+  {
+    "apiName": "DA_Choreographer19_DanceParty",
+    "name": "Đại Tiệc Khiêu Vũ",
+    "en_name": "Dance Party",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Khi bạn thắng giao tranh, mỗi tướng sống sót có 5% tỉ lệ rơi ra 1 vàng. Tỉ lệ này tăng thêm 15% với mỗi tướng Biên Đạo bạn đang triển khai. Nhận 2 tướng Biên Đạo.",
+    "associatedTraits": [
+      "DA_Choreographer19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Dance_Party"
+  },
+  {
+    "apiName": "DA_19_DemonVisionCirclet",
+    "name": "Vòng Tròn Rock",
+    "en_name": "Rock Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Rock, 1 Gậy Quá Khổ và 1 Swain.",
+    "associatedTraits": [
+      "DA_DemonVision19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.DemonVisionCirclet"
+    ],
+    "icon": "T_AugmentIcon_rock_crown"
+  },
+  {
+    "apiName": "DA_19_DemonVisionCrown",
+    "name": "Vương Miện Rock",
+    "en_name": "Rock Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Rock, 1 Bàn Tay Công Lý và 1 Camille.",
+    "associatedTraits": [
+      "DA_DemonVision19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.DemonVisionCrown"
+    ],
+    "icon": "T_AugmentIcon_rock_crown"
+  },
+  {
+    "apiName": "DA_DemonVision19_Deathbringer",
+    "name": "Tử Thần",
+    "en_name": "Deathbringer",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Sau mỗi 2 mạng hạ gục của các tướng Rock hoặc Thần Tượng Hỏa Ngục, hắn nhận vĩnh viễn 15 Máu cùng 2% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Nhận 1 Varus, 1 Olaf và 1 Camille.",
+    "associatedTraits": [
+      "DA_DemonVision19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Deathbringer"
+  },
+  {
+    "apiName": "DA_DemonVision19_RockAllNite",
+    "name": "Rock Xuyên Màn Đêm",
+    "en_name": "Rock All Nite",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Các tướng Rock nhận 10% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Mỗi 2 giây Thần Tượng Hỏa Ngục tồn tại, họ nhận thêm 1%. Nhận 1 Varus, 1 Olaf và 1 Camille.",
+    "associatedTraits": [
+      "DA_DemonVision19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Rock_All_Nite"
+  },
+  {
+    "apiName": "DA_Glitterbomb19_RerollExe",
+    "name": "reroll.exe",
+    "en_name": "reroll.exe",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Khi bắt đầu mỗi giai đoạn, bao gồm cả giai đoạn này, nhận 2 lượt đổi miễn phí, cộng thêm 1 cho mỗi 250 Hyperpop Phấn Khích bạn có. Nhận 1 Ziggs 2 sao.",
+    "associatedTraits": [
+      "DA_GlitterBomb19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_rerollsexe"
+  },
+  {
+    "apiName": "DA_Augment19_Heartsteel_BigSolo",
+    "name": "Màn Solo Đỉnh Cao",
+    "en_name": "Big Solo",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Các Bias Heartsteel của bạn nhận thêm 150% mọi hiệu ứng thưởng Heartsteel đang kích hoạt. Nhận 1 Sett, 1 Kayn và 1 Ezreal.",
+    "associatedTraits": [
+      "DA_Heartsteel19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Big_Solo"
+  },
+  {
+    "apiName": "DA_19_HeartsteelCirclet",
+    "name": "Vòng Tròn Heartsteel",
+    "en_name": "Heartsteel Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Heartsteel, 1 Găng Đấu Tập và 1 K'Sante.",
+    "associatedTraits": [
+      "DA_Heartsteel19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.HeartsteelCirclet"
+    ],
+    "icon": "T_AugmentIcon_heartsteel_crown"
+  },
+  {
+    "apiName": "DA_19_HeartsteelCrown",
+    "name": "Vương Miện Heartsteel",
+    "en_name": "Heartsteel Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Heartsteel, 1 Trái Tim Kiên Định và 1 K'Sante.",
+    "associatedTraits": [
+      "DA_Heartsteel19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.HeartsteelCrown"
+    ],
+    "icon": "T_AugmentIcon_heartsteel_crown"
+  },
+  {
+    "apiName": "DA_19_HeartsteelPrismaticTour",
+    "name": "Heartsteel Nhạc Hội Muôn Màu",
+    "en_name": "Heartsteel Prismatic Tour",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận Nhiệm Vụ Kim Cương Heartsteel, 3 tướng Heartsteel, 1 Rương Trang Bị May Mắn và 7 vàng.\n\nĐể các đồng đội Heartsteel gây sát thương, chặn sát thương và hồi máu khi đang kích hoạt 7 Heartsteel!",
+    "associatedTraits": [
+      "DA_Heartsteel19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PrismaticTour.Heartsteel"
+    ],
+    "icon": "T_AugmentIcon_Heartsteel_Prismatic_Tour"
+  },
+  {
+    "apiName": "DA_19_HeartsteelPrismaticTourPlus",
+    "name": "Heartsteel Nhạc Hội Muôn Màu+",
+    "en_name": "Heartsteel Prismatic Tour+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận Nhiệm Vụ Kim Cương Heartsteel, 3 tướng Heartsteel, 3 trang bị thành phần và 2 vàng.\n\nĐể các đồng minh Heartsteel gây sát thương, chặn sát thương và hồi máu khi đang kích hoạt 7 Heartsteel!",
+    "associatedTraits": [
+      "DA_Heartsteel19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PrismaticTour.Heartsteel"
+    ],
+    "icon": "T_AugmentIcon_Heartsteel_Prismatic_Tour"
+  },
+  {
+    "apiName": "DA_Augment19_Heartsteel_SmallSquad",
+    "name": "Biệt Đội Nhỏ",
+    "en_name": "Small Squad",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Khi triển khai ít hơn 3 tướng Heartsteel, tăng các chỉ số cộng thêm của họ thêm 125%. Nhận 1 Sett và 1 Ezreal.",
+    "associatedTraits": [
+      "DA_Heartsteel19"
+    ],
+    "tags": [
+      "Augment.Variant.HeartsteelSmallSquad"
+    ],
+    "icon": "T_AugmentIcon_Small_Squad"
+  },
+  {
+    "apiName": "DA_Heavenscale19_TheImmortalJourney",
+    "name": "Hành Trình Bất Tử",
+    "en_name": "The Immortal Journey",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Xayah, 1 Ngọn Giáo Shojin và 10 vàng.",
+    "associatedTraits": [
+      "DA_Heavenscale19"
+    ],
+    "tags": [
+      "Augment.Mode.ExcludeDoubleUp",
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_The_Immortal_Journey"
+  },
+  {
+    "apiName": "DA_19_HitmakerCirclet",
+    "name": "Vòng Tròn Hitmaker",
+    "en_name": "Hitmaker Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Hitmaker, 1 Kiếm B.F. và 1 Senna.",
+    "associatedTraits": [
+      "DA_Hitmaker19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.HitmakerCirclet"
+    ],
+    "icon": "T_AugmentIcon_hitmaker_crown"
+  },
+  {
+    "apiName": "DA_19_HitmakerCrown",
+    "name": "Vương Miện Hitmaker",
+    "en_name": "Hitmaker Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Hitmaker, 1 Vô Cực Kiếm và 1 Senna.",
+    "associatedTraits": [
+      "DA_Hitmaker19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.HitmakerCrown"
+    ],
+    "icon": "T_AugmentIcon_hitmaker_crown"
+  },
+  {
+    "apiName": "DA_19_IllBeatsCirclet",
+    "name": "Vòng Tròn Illbeats",
+    "en_name": "Illbeats Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Illbeats, 1 Nước Mắt Nữ Thần và 1 Draven.",
+    "associatedTraits": [
+      "DA_Illbeats19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.IllBeatsCirclet"
+    ],
+    "icon": "T_AugmentIcon_illbeATS_crown"
+  },
+  {
+    "apiName": "DA_19_IllBeatsCrown",
+    "name": "Vương Miện Illbeats",
+    "en_name": "Illbeats Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Illbeats, 1 Ngọn Giáo Shojin và 1 Draven.",
+    "associatedTraits": [
+      "DA_Illbeats19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.IllBeatsCrown"
+    ],
+    "icon": "T_AugmentIcon_illbeATS_crown"
+  },
+  {
+    "apiName": "DA_19_IonicSparkCirclet",
+    "name": "Vòng Tròn Ionic Spark",
+    "en_name": "Ionic Spark Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Ionic Spark, 1 Gậy Quá Khổ và 1 Briar.",
+    "associatedTraits": [
+      "DA_IonicSpark19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.IonicSparkCirclet"
+    ],
+    "icon": "T_AugmentIcon_IONICSPARK_crown"
+  },
+  {
+    "apiName": "DA_19_IonicSparkCrown",
+    "name": "Vương Miện Ionic Spark",
+    "en_name": "Ionic Spark Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Ionic Spark, 1 Áo Choàng Bạc và 1 Elise.",
+    "associatedTraits": [
+      "DA_IonicSpark19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.IonicSparkCrown"
+    ],
+    "icon": "T_AugmentIcon_IONICSPARK_crown"
+  },
+  {
+    "apiName": "DA_IonicSpark19_ForeverBurningBrighter",
+    "name": "Mãi Mãi Cháy Sáng",
+    "en_name": "Forever Burning Brighter",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Các tướng Ionic Spark của bạn nhận 5% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật, tăng vĩnh viễn thêm 1% với mỗi 50 món quà từ người hâm mộ. Nhận 1 Elise, 1 Yunara và 1 Annie.",
+    "associatedTraits": [
+      "DA_IonicSpark19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Forever_Burning_Brighter"
+  },
+  {
+    "apiName": "DA_19_IonicSparkPrismaticTour",
+    "name": "Nhạc Hội Muôn Màu Ionic Spark",
+    "en_name": "Ionic Spark Prismatic Tour",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận Nhiệm Vụ Kim Cương Ionic Spark, 3 tướng Ionic Spark, 1 Rương Trang Bị May Mắn và 7 vàng.\n\nKhi 7 Ionic Spark đang kích hoạt, thu thập chữ ký album trong 10 vòng đấu, rồi triển khai 10 Ionic Spark!",
+    "associatedTraits": [
+      "DA_IonicSpark19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PrismaticTour.IonicSpark"
+    ],
+    "icon": "T_AugmentIcon_Ionic_Spark_Prismatic_Tour"
+  },
+  {
+    "apiName": "DA_19_IonicSparkPrismaticTourPlus",
+    "name": "Ionic Spark Nhạc Hội Muôn Màu+",
+    "en_name": "Ionic Spark Prismatic Tour+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận Nhiệm Vụ Kim Cương Ionic Spark, 3 tướng Ionic Spark, 2 trang bị thành phần và 10 vàng.\n\nKhi kích hoạt 7 Ionic Spark, thu thập chữ ký album trong 10 vòng, sau đó triển khai 10 Ionic Spark!",
+    "associatedTraits": [
+      "DA_IonicSpark19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PrismaticTour.IonicSpark"
+    ],
+    "icon": "T_AugmentIcon_Ionic_Spark_Prismatic_Tour"
+  },
+  {
+    "apiName": "DA_IonicSpark19_LightUpTheSky",
+    "name": "Thắp Sáng Bầu Trời",
+    "en_name": "Light up the Sky",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Sau mỗi 3 giây, 3 kẻ địch có Máu cao nhất chịu sát thương phép bằng 5% Máu tối đa + 1% với mỗi tướng Ionic Spark bạn đang triển khai. Nhận 1 Elise, 1 Yunara và 1 Annie.",
+    "associatedTraits": [
+      "DA_IonicSpark19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Light_up_the_Sky"
+  },
+  {
+    "apiName": "DA_IonicSpark19_OurHeartsAligned",
+    "name": "Trái Tim Hòa Nhịp",
+    "en_name": "Our Hearts Aligned",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Mỗi khi các tướng Ionic Spark tiêu hao tổng cộng 650 Năng Lượng, họ nhận được Lá Chắn bằng 10% Máu tối đa trong 6 giây. Nhận 1 Elise, 1 Yunara và 1 Annie.",
+    "associatedTraits": [
+      "DA_IonicSpark19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Our_Hearts_Aligned_"
+  },
+  {
+    "apiName": "DA_19_JazzCirclet",
+    "name": "Vòng Tròn Jazz",
+    "en_name": "Jazz Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Jazz, 1 Cung Gỗ và 1 Bard.",
+    "associatedTraits": [
+      "DA_Jazz19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.JazzCirclet"
+    ],
+    "icon": "T_AugmentIcon_JAZZ_crown"
+  },
+  {
+    "apiName": "DA_19_JazzCrown",
+    "name": "Vương Miện Jazz",
+    "en_name": "Jazz Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Jazz, 1 Giáp Tâm Linh và 1 Galio.",
+    "associatedTraits": [
+      "DA_Jazz19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.JazzCrown"
+    ],
+    "icon": "T_AugmentIcon_JAZZ_crown"
+  },
+  {
+    "apiName": "DA_Jazz19_DigOnThis",
+    "name": "Tận Hưởng Nào",
+    "en_name": "Dig on This",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Các tướng Jazz của bạn nhận thêm 150% Máu và Khuếch Đại Sát Thương từ tộc/hệ Jazz. Nhận 1 Lucian và 1 Galio.",
+    "associatedTraits": [
+      "DA_Jazz19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Dig_on_This"
+  },
+  {
+    "apiName": "DA_19_KDACirclet",
+    "name": "Vòng Tròn K/DA",
+    "en_name": "K/DA Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn K/DA, 1 Gậy Quá Khổ và 1 Kai'Sa.",
+    "associatedTraits": [
+      "DA_KDA19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.KDACirclet"
+    ],
+    "icon": "T_AugmentIcon_KDA_crown"
+  },
+  {
+    "apiName": "DA_19_KDACrown",
+    "name": "Vương Miện K/DA",
+    "en_name": "K/DA Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn K/DA, 1 Gậy Quá Khổ và 1 Neeko.",
+    "associatedTraits": [
+      "DA_KDA19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.KDACrown"
+    ],
+    "icon": "T_AugmentIcon_KDA_crown"
+  },
+  {
+    "apiName": "DA_19_KDAPrismaticTour",
+    "name": "Nhạc Hội Muôn Màu K/DA",
+    "en_name": "K/DA Prismatic Tour",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận Nhiệm Vụ Kim Cương K/DA, 3 tướng K/DA, 2 Máy Sao Chép Tí Hon, 1 Máy Sao Chép Tướng Cỡ Nhỏ và 10 vàng.\n\nĐạt 21 cấp sao tướng K/DA!",
+    "associatedTraits": [
+      "DA_KDA19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PrismaticTour.KDA"
+    ],
+    "icon": "T_AugmentIcon_KDA_Prismatic_Tour"
+  },
+  {
+    "apiName": "DA_19_KDAPrismaticTourPlus",
+    "name": "K/DA Nhạc Hội Muôn Màu+",
+    "en_name": "K/DA Prismatic Tour+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận Nhiệm Vụ Kim Cương K/DA, 3 tướng K/DA, 1 Máy Sao Chép Tí Hon, 1 Máy Sao Chép Tướng Cỡ Nhỏ và 6 lượt làm mới miễn phí.\n\nĐạt 21 cấp sao tướng K/DA!",
+    "associatedTraits": [
+      "DA_KDA19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PrismaticTour.KDA"
+    ],
+    "icon": "T_AugmentIcon_KDA_Prismatic_Tour"
+  },
+  {
+    "apiName": "DA_KDA19_RunningWild",
+    "name": "Tả Xung Hữu Đột",
+    "en_name": "Running Wild",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Khi Bắt Đầu Giao Tranh, 2 tướng K/DA mạnh nhất không có 3 trang bị của bạn sẽ nhận một trang bị khuyên dùng tạm thời và 30 Máu. Nhận 1 Neeko và 1 Lillia.",
+    "associatedTraits": [
+      "DA_KDA19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Running_Wild"
+  },
+  {
+    "apiName": "DA_KDA19_StarPower",
+    "name": "Sức Mạnh Siêu Sao",
+    "en_name": "Star Power",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Khi bạn nâng 1 tướng K/DA lên 2 sao, nhận miễn phí 1 tướng K/DA. Nhận 1 Lillia và 1 Neeko.",
+    "associatedTraits": [
+      "DA_KDA19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Star_Power"
+  },
+  {
+    "apiName": "DA_Augment19_Manager_ManagementTrack",
+    "name": "Tiến Trình Quản Lý",
+    "en_name": "Management Track",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận 1 Ấn Quản Lý và 1 Leona. Khi tướng nhận hiệu ứng thưởng từ Quản Lý, có 50% tỉ lệ nhận 1 vàng.\n\nSau khi thu được 35 vàng từ tộc/hệ Quản Lý, nhận 1 Dr. Mundo và 1 Giáp Máu Warmog.",
+    "associatedTraits": [
+      "DA_Manager19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.ManagementTrack"
+    ],
+    "icon": "T_AugmentIcon_Management_Track"
+  },
+  {
+    "apiName": "DA_Augment19_Manager_ManagementTrackPlus",
+    "name": "Tiến Trình Quản Lý+",
+    "en_name": "Management Track+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Quản Lý và 1 Leona. Khi tướng nhận hiệu ứng thưởng từ Quản Lý, có 50% tỉ lệ nhận 1 vàng.\n\nSau khi thu được 25 vàng từ tộc/hệ Quản Lý, nhận 1 Dr. Mundo và 1 Giáp Máu Warmog.",
+    "associatedTraits": [
+      "DA_Manager19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.ManagementTrack"
+    ],
+    "icon": "T_AugmentIcon_Management_Track"
+  },
+  {
+    "apiName": "DA_Augment19_Manager_StakeholderMeeting",
+    "name": "Quản Lý Cổ Đông",
+    "en_name": "Stakeholder Management",
+    "rarity": "Gold",
+    "rounds": [
+      "3-2"
+    ],
+    "desc": "Nhận thêm 2 ô Quản Lý. Tướng Quản Lý đặt ở ô Quản Lý nhận thêm 10% Máu tối đa và thêm 50% hiệu ứng thưởng từ ô. Sau 4 vòng đấu, nhận 1 Leona và 2 tướng Phi Thường.",
+    "associatedTraits": [
+      "DA_Manager19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.StakeholderMeeting"
+    ],
+    "icon": "T_AugmentIcon_Stakeholder_Management"
+  },
+  {
+    "apiName": "DA_Augment19_Manager_StakeholderMeetingLate",
+    "name": "Quản Lý Cổ Đông+",
+    "en_name": "Stakeholder Management+",
+    "rarity": "Gold",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận thêm 2 ô Quản Lý. Tướng Quản Lý đặt ở ô Quản Lý nhận thêm 10% Máu tối đa và thêm 50% hiệu ứng thưởng từ ô. Nhận 1 Leona và 2 tướng Phi Thường.",
+    "associatedTraits": [
+      "DA_Manager19"
+    ],
+    "tags": [
+      "Augment.Variant.StakeholderMeeting"
+    ],
+    "icon": "T_AugmentIcon_Stakeholder_Management"
+  },
+  {
+    "apiName": "DA_19_MosherCirclet",
+    "name": "Vòng Tròn Đồ Tể",
+    "en_name": "Slayer Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Đồ Tể, 1 Giáp Lưới và 1 Briar.",
+    "associatedTraits": [
+      "DA_Mosher19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.MosherCirclet"
+    ],
+    "icon": "T_AugmentIcon_SLAYER_crown"
+  },
+  {
+    "apiName": "DA_19_MosherCrown",
+    "name": "Vương Miện Đồ Tể",
+    "en_name": "Slayer Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Đồ Tể, 1 Quyền Năng Khổng Lồ và 1 Camille.",
+    "associatedTraits": [
+      "DA_Mosher19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.MosherCrown"
+    ],
+    "icon": "T_AugmentIcon_SLAYER_crown"
+  },
+  {
+    "apiName": "DA_19_OceanSongCirclet",
+    "name": "Vòng Tròn Beach Pop",
+    "en_name": "Beach Pop Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Beach Pop, 1 Găng Đấu Tập và 1 Syndra.",
+    "associatedTraits": [
+      "DA_OceanSong19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.OceanSongCirclet"
+    ],
+    "icon": "T_AugmentIcon_beachpop_crown"
+  },
+  {
+    "apiName": "DA_19_OceanSongCrown",
+    "name": "Vương Miện Beach Pop",
+    "en_name": "Beach Pop Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Beach Pop, 1 Bùa Xanh và 1 Syndra.",
+    "associatedTraits": [
+      "DA_OceanSong19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.OceanSongCrown"
+    ],
+    "icon": "T_AugmentIcon_beachpop_crown"
+  },
+  {
+    "apiName": "DA_Oceansong19_EconAugment",
+    "name": "Kho Báu Được Khai Quật",
+    "en_name": "Unearthed Treasure",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Sau giao tranh người chơi, mỗi tướng Beach Pop khác nhau được cường hóa bởi một nhạc cụ Beach Pop có tỉ lệ tìm thấy báu vật! Nhận 1 Taric, 1 Zoe và 1 Renekton.",
+    "associatedTraits": [
+      "DA_OceanSong19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Unearthed_Treasure"
+  },
+  {
+    "apiName": "DA_19_PentakillCirclet",
+    "name": "Vòng Tròn Pentakill",
+    "en_name": "Pentakill Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Pentakill, 1 Áo Choàng Bạc và 1 Viego.",
+    "associatedTraits": [
+      "DA_Pentakill19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PentakillCirclet"
+    ],
+    "icon": "T_AugmentIcon_pentakill_crown"
+  },
+  {
+    "apiName": "DA_19_PentakillCrown",
+    "name": "Vương Miện Pentakill",
+    "en_name": "Pentakill Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Pentakill, 1 Cung Gỗ và 1 Gnar.",
+    "associatedTraits": [
+      "DA_Pentakill19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PentakillCrown"
+    ],
+    "icon": "T_AugmentIcon_pentakill_crown"
+  },
+  {
+    "apiName": "DA_Pentakill19_GatheringStorm",
+    "name": "Cuồng Phong Tích Tụ",
+    "en_name": "Gathering Storm",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Các tướng Pentakill của bạn nhận vĩnh viễn 8 Máu mỗi khi tộc/hệ Pentakill hành quyết một kẻ địch. Nhận 1 Olaf, 1 Gnar và 1 Karthus.",
+    "associatedTraits": [
+      "DA_Pentakill19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Forever_Gathering_Storm"
+  },
+  {
+    "apiName": "DA_19_PentakillPrismaticTour",
+    "name": "Nhạc Hội Muôn Màu Pentakill",
+    "en_name": "Pentakill Prismatic Tour",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận Nhiệm Vụ Kim Cương Pentakill, 3 tướng Pentakill, 1 Rương Trang Bị May Mắn và 7 vàng.\n\nKhi kích hoạt mốc 7 Pentakill, hãy để Lightbringer hạ gục kẻ địch và đạt cấp 10!",
+    "associatedTraits": [
+      "DA_Pentakill19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PrismaticTour.Pentakill"
+    ],
+    "icon": "T_AugmentIcon_Pentakill_Prismatic_Tour"
+  },
+  {
+    "apiName": "DA_19_PentakillPrismaticTourPlus",
+    "name": "Pentakill Nhạc Hội Muôn Màu+",
+    "en_name": "Pentakill Prismatic Tour+",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận Nhiệm Vụ Kim Cương Pentakill, 3 tướng Pentakill, 2 trang bị thành phần và 10 vàng.\n\nKhi kích hoạt mốc 7 Pentakill, hãy để Lightbringer hạ gục kẻ địch và đạt cấp 10!",
+    "associatedTraits": [
+      "DA_Pentakill19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PrismaticTour.Pentakill"
+    ],
+    "icon": "T_AugmentIcon_Pentakill_Prismatic_Tour"
+  },
+  {
+    "apiName": "DA_19_RenegadeCirclet",
+    "name": "Vòng Tròn Ngoại Đạo",
+    "en_name": "Renegade Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Ngoại Đạo, 1 Găng Đấu Tập và 1 Qiyana 2 sao.",
+    "associatedTraits": [
+      "DA_Renegade19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.RenegadeCirclet"
+    ],
+    "icon": "T_AugmentIcon_renegade_crown"
+  },
+  {
+    "apiName": "DA_19_RenegadeCrown",
+    "name": "Vương Miện Ngoại Đạo",
+    "en_name": "Renegade Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Ngoại Đạo, 1 Bàn Tay Công Lý và 1 Qiyana.",
+    "associatedTraits": [
+      "DA_Renegade19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.RenegadeCrown"
+    ],
+    "icon": "T_AugmentIcon_renegade_crown"
+  },
+  {
+    "apiName": "DA_Renegade19_HighRolling",
+    "name": "Đặt Cược Rủi Ro",
+    "en_name": "High Rolling",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2"
+    ],
+    "desc": "Khi tướng Ngoại Đạo tiêu diệt kẻ địch, có cơ hội rớt ra báu vật, xác suất tăng theo Tỉ Lệ Chí Mạng. Giá trị của báu vật cũng có thể chí mạng, cho ra báu vật còn giá trị hơn. Nhận 1 Qiyana.",
+    "associatedTraits": [
+      "DA_Renegade19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Forever_High_Rolling"
+  },
+  {
+    "apiName": "DA_19_SwiftstrikerCirclet",
+    "name": "Vòng Tròn Tốc Kích",
+    "en_name": "Swiftstriker Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Tốc Kích, 1 Cung Gỗ và 1 Bard.",
+    "associatedTraits": [
+      "DA_Swiftstriker19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.SwiftstrikerCirclet"
+    ],
+    "icon": "T_AugmentIcon_swiftstriker_crown"
+  },
+  {
+    "apiName": "DA_19_SwiftstrikerCrown",
+    "name": "Vương Miện Tốc Kích",
+    "en_name": "Swiftstriker Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Tốc Kích, 1 Mũ Phù Thủy Rabadon và 1 Bard.",
+    "associatedTraits": [
+      "DA_Swiftstriker19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.SwiftstrikerCrown"
+    ],
+    "icon": "T_AugmentIcon_swiftstriker_crown"
+  },
+  {
+    "apiName": "DA_Swiftstriker19_DeathByAThousandCuts",
+    "name": "Ngàn Nhát Cắt",
+    "en_name": "Death by a Thousand Cuts",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Sau 250 và 1000 đòn đánh của tướng Tốc Kích, nhận 1 Gói Trang Bị Hoàn Chỉnh và 12 Vàng. Nhận 1 Ziggs và 1 Yunara.",
+    "associatedTraits": [
+      "DA_Swiftstriker19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Death_by_a_Thousand_Cuts"
+  },
+  {
+    "apiName": "DA_19_TrueDamageCirclet",
+    "name": "Vòng Tròn True Damage",
+    "en_name": "True Damage Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn True Damage, 1 Đai Khổng Lồ và 1 Ekko.",
+    "associatedTraits": [
+      "DA_TrueDamage19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.TrueDamageCirclet"
+    ],
+    "icon": "T_AugmentIcon_truedamage_crown"
+  },
+  {
+    "apiName": "DA_19_TrueDamageCrown",
+    "name": "Vương Miện True Damage",
+    "en_name": "True Damage Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn True Damage, 1 Vô Cực Kiếm và 1 Senna.",
+    "associatedTraits": [
+      "DA_TrueDamage19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.TrueDamageCrown"
+    ],
+    "icon": "T_AugmentIcon_truedamage_crown"
+  },
+  {
+    "apiName": "DA_TrueDamage19_PainIntoPassion",
+    "name": "Đau Thương Hóa Đam Mê",
+    "en_name": "Pain into Passion",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Ở Mặt A, tướng True Damage nhận 1% Tốc Độ Đánh và 10 Máu cho mỗi 30 Hào Nhoáng thu thập được. Ở Mặt B, nhận 3 Vàng sau khi thua giao tranh.\n\nNhận 1 Kennen, 1 Qiyana và 1 Senna.",
+    "associatedTraits": [
+      "DA_TrueDamage19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Pain_into_Passion"
+  },
+  {
+    "apiName": "DA_19_TrueDamagePrismaticTour",
+    "name": "True Damage Nhạc Hội Muôn Màu",
+    "en_name": "True Damage Prismatic Tour",
+    "rarity": "Prismatic",
+    "rounds": [
+      "4-2"
+    ],
+    "desc": "Nhận Nhiệm Vụ Kim Cương True Damage, 3 tướng True Damage, 3 trang bị thành phần và 2 vàng.\n\nĐạt đúng chuỗi thắng và thua với 5 tướng True Damage được kích hoạt!",
+    "associatedTraits": [
+      "DA_TrueDamage19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.PrismaticTour.TrueDamage"
+    ],
+    "icon": "T_AugmentIcon_True_Damage_Prismatic_Tour"
+  },
+  {
+    "apiName": "DA_Classical19_CombatAugment",
+    "name": "Lưu Danh Nhà Hát",
+    "en_name": "Immortalized in Theater",
+    "rarity": "Gold",
+    "rounds": [
+      "2-1",
+      "3-2",
+      "4-2"
+    ],
+    "desc": "3 đồng minh đầu tiên bị hạ gục trong mỗi giao tranh sẽ hóa thành tượng. Khi các bức tượng bị phá hủy, chúng Mê Hoặc kẻ địch liền kề trong 4 giây. Nhận 1 Katarina và 1 Renata Glasc.",
+    "associatedTraits": [
+      "DA_Virtuosos19"
+    ],
+    "tags": [
+      "Augment.Category.Trait"
+    ],
+    "icon": "T_AugmentIcon_Forever_Immortalized_in_Theater"
+  },
+  {
+    "apiName": "DA_19_VirtuososCirclet",
+    "name": "Vòng Tròn Cổ Điển",
+    "en_name": "Classical Circlet",
+    "rarity": "Prismatic",
+    "rounds": [
+      "3-2",
+      "4-2"
+    ],
+    "desc": "Nhận 1 Ấn Cổ Điển, 1 Nước Mắt Nữ Thần và 1 Renata 2 sao.",
+    "associatedTraits": [
+      "DA_Virtuosos19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.VirtuososCirclet"
+    ],
+    "icon": "T_AugmentIcon_classical_crown"
+  },
+  {
+    "apiName": "DA_19_VirtuososCrown",
+    "name": "Vương Miện Cổ Điển",
+    "en_name": "Classical Crown",
+    "rarity": "Prismatic",
+    "rounds": [
+      "2-1"
+    ],
+    "desc": "Nhận 1 Ấn Cổ Điển, 1 Thú Tượng Thạch Giáp và 1 Nasus.",
+    "associatedTraits": [
+      "DA_Virtuosos19"
+    ],
+    "tags": [
+      "Augment.Category.Trait",
+      "Augment.Variant.VirtuososCrown"
+    ],
+    "icon": "T_AugmentIcon_classical_crown"
+  }
+]

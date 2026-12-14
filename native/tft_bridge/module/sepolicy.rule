@@ -1,0 +1,8 @@
+allow su untrusted_app unix_stream_socket { connectto read write getattr getopt }
+allow su untrusted_app_29 unix_stream_socket { connectto read write getattr getopt }
+allow su untrusted_app_30 unix_stream_socket { connectto read write getattr getopt }
+allow su untrusted_app_32 unix_stream_socket { connectto read write getattr getopt }
+allow untrusted_app su unix_stream_socket { read write getattr }
+allow untrusted_app_29 su unix_stream_socket { read write getattr }
+allow untrusted_app_30 su unix_stream_socket { read write getattr }
+allow untrusted_app_32 su unix_stream_socket { read write getattr }

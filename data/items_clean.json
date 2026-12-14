@@ -1,0 +1,3643 @@
+[
+  {
+    "apiName": "DA_ChaliceOfPower",
+    "name": "Cốc Sức Mạnh",
+    "en_name": "Chalice of Power",
+    "category": "support",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "150 Health",
+    "desc": "Ban 25% Sức Mạnh Phép Thuật và 1 Hồi Năng Lượng cho chủ sở hữu và đồng minh trong phạm vi 2 ô cùng hàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Support",
+      "Item.Equippable.CantReforge"
+    ],
+    "upgrade": null,
+    "icon": "T_ChaliceOfPower"
+  },
+  {
+    "apiName": "DA_RanduinsOmen",
+    "name": "Khiên Băng Randuin",
+    "en_name": "Randuin's Omen",
+    "category": "support",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "150 Health",
+    "desc": "Trao 33 Giáp và Kháng Phép cho chủ sở hữu và các đồng minh trong phạm vi 1 ô.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Support",
+      "Item.Equippable.CantReforge"
+    ],
+    "upgrade": null,
+    "icon": "T_RanduinsOmen"
+  },
+  {
+    "apiName": "DA_ZekesHerald",
+    "name": "Tụ Bão Zeke",
+    "en_name": "Zeke's Herald",
+    "category": "support",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "150 Health",
+    "desc": "Tăng 33% Tốc Độ Đánh cho chủ sở hữu và các đồng minh trong phạm vi 2 ô trên cùng hàng.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Support",
+      "Item.Equippable.CantReforge"
+    ],
+    "upgrade": null,
+    "icon": "T_Zekes_Herald"
+  },
+  {
+    "apiName": "DA_ZZRotPortal",
+    "name": "Thông Đạo Zz'rot",
+    "en_name": "Zz'Rot Portal",
+    "category": "support",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "150 Health",
+    "desc": "Triệu hồi 1 Bọ Hư Không. Sức mạnh của nó tăng theo Giai Đoạn.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Support",
+      "Item.Equippable.CantReforge"
+    ],
+    "upgrade": null,
+    "icon": "T_ZZrotPortal"
+  },
+  {
+    "apiName": "DA_AdaptiveHelm",
+    "name": "Mũ Thích Nghi",
+    "en_name": "Adaptive Helm",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_TearOfTheGoddess",
+      "DA_Component_NegatronCloak"
+    ],
+    "composition_names": [
+      "Nước Mắt Nữ Thần",
+      "Áo Choàng Bạc"
+    ],
+    "statLine": "20 MR 3 ManaRegen",
+    "desc": "Nhận thêm 15% Năng Lượng từ mọi nguồn. Chủ sở hữu nhận thêm hiệu ứng tùy theo Vai Trò:\n\nĐỡ Đòn và Đấu Sĩ: Nhận 80 Giáp và Kháng Phép.\n\nCác Vai Trò khác: Nhận 10% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Category.Tank",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": "DA_AdaptiveHelm_Radiant",
+    "icon": "T_AdaptiveHelm"
+  },
+  {
+    "apiName": "DA_AdaptiveHelm_Radiant",
+    "name": "Mũ Thích Nghi Ánh Sáng",
+    "en_name": "Radiant Adaptive Helm",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "40 MR 6 ManaRegen",
+    "desc": "Nhận thêm 30% Năng Lượng từ mọi nguồn. Chủ sở hữu nhận thêm hiệu ứng tùy theo Vai Trò:\n\nĐỡ Đòn và Đấu Sĩ: Nhận 80 Giáp và Kháng Phép.\n\nCác Vai Trò khác: Nhận 35% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Category.Tank",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": null,
+    "icon": "T_AdaptiveHelm"
+  },
+  {
+    "apiName": "DA_ArchangelsStaff",
+    "name": "Quyền Trượng Thiên Thần",
+    "en_name": "Archangel's Staff",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_NeedlesslyLargeRod",
+      "DA_Component_TearOfTheGoddess"
+    ],
+    "composition_names": [
+      "Gậy Quá Khổ",
+      "Nước Mắt Nữ Thần"
+    ],
+    "statLine": "30% AP 1 ManaRegen",
+    "desc": "Nhận 20% Sức Mạnh Phép Thuật mỗi 5 giây trong giao tranh.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Stacking",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": "DA_ArchangelsStaffRadiant",
+    "icon": "T_ArchangelsStaff"
+  },
+  {
+    "apiName": "DA_ArchangelsStaffRadiant",
+    "name": "Quyền Trượng Thiên Thần Ánh Sáng",
+    "en_name": "Radiant Archangel's Staff",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "60% AP 2 ManaRegen",
+    "desc": "Nhận 40% Sức Mạnh Phép Thuật mỗi 5 giây trong giao tranh.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Item.Stacking",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": null,
+    "icon": "T_ArchangelsStaff"
+  },
+  {
+    "apiName": "DA_Artifact_AegisOfDawn",
+    "name": "Khiên Hừng Đông",
+    "en_name": "Aegis of Dawn",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "400 Health 50 Armor",
+    "desc": "Mỗi 2.5 giây, đánh cắp 3 Giáp từ các kẻ địch trong phạm vi 1 ô và hồi máu bằng Giáp của chủ sở hữu.\n\nNếu Khiên Hoàng Hôn cũng được trang bị, thay vào đó kích hoạt hiệu ứng của trang bị này mỗi 1.25 giây.\n\nLượng hồi phục tăng lên dựa trên Giai Đoạn.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_AegisOfDawn"
+  },
+  {
+    "apiName": "DA_Artifact_AegisOfDusk",
+    "name": "Khiên Hoàng Hôn",
+    "en_name": "Aegis of Dusk",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "400 Health 70 MR",
+    "desc": "Cứ mỗi 2.5 giây, đánh cắp 3 Kháng Phép từ kẻ địch trong phạm vi 1 ô và gây lượng sát thương phép bằng 18% Kháng Phép của chủ sở hữu.\n\nNếu đang trang bị Khiên Hừng Đông, hiệu ứng của trang bị này sẽ kích hoạt mỗi 1.25 giây.\n\nSát thương tăng theo Giai Đoạn.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_AegisOfDusk"
+  },
+  {
+    "apiName": "DA_Artifact_BlightingJewel",
+    "name": "Đá Hắc Hóa",
+    "en_name": "Blighting Jewel",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "20% AP 2 ManaRegen",
+    "desc": "Gây sát thương phép sẽ giảm Kháng Phép của mục tiêu đi 3. Nếu Kháng Phép của mục tiêu là 0, thay vào đó, tăng 2 Năng Lượng cho chủ sở hữu.\n\nHiệu ứng sát thương theo thời gian chỉ có thể kích hoạt trên mỗi kẻ địch 1 lần mỗi 0.5 giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_BlightingJewel"
+  },
+  {
+    "apiName": "DA_Artifact_CappaJuice",
+    "name": "Nước Cappa",
+    "en_name": "Cappa Juice",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "25% AD 25% AP 25% AS",
+    "desc": "Chủ sở hữu đội thêm 1 Mũ mỗi lần tham gia hạ gục. Chủ sở hữu nhận 1% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật với mỗi Mũ. Nếu hy sinh sẽ mất 20% tổng số Mũ.\n\nSố Mũ hiện tại:",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact",
+      "Item.Equippable.Item.Stacking"
+    ],
+    "upgrade": null,
+    "icon": "T_Item_Artifact_CappaJuice"
+  },
+  {
+    "apiName": "DA_Artifact_Dawncore",
+    "name": "Lõi Bình Minh",
+    "en_name": "Dawncore",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "20% AD 20% AP 1 ManaRegen",
+    "desc": "Kỹ Năng của chủ sở hữu tiêu hao ít hơn 10 Năng Lượng để thi triển. Các lần thi triển tiếp theo khiến Kỹ Năng tiêu hao ít hơn 5%, xuống tối thiểu 15.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_Dawncore"
+  },
+  {
+    "apiName": "DA_Artifact_DeathsDefiance",
+    "name": "Vũ Khúc Tử Thần",
+    "en_name": "Death's Defiance",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "25% AD 40 Armor 15% AS 25% Omnivamp",
+    "desc": "50% lượng sát thương chủ sở hữu nhận vào sẽ được gây ra theo dạng sát thương theo thời gian trong 4 giây.\n\nDuy nhất - chỉ 1 mỗi tướng",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_DeathsDefiance"
+  },
+  {
+    "apiName": "DA_Artifact_EternalPact",
+    "name": "Khế Ước Vĩnh Hằng",
+    "en_name": "Eternal Pact",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "35% AP 1 ManaRegen",
+    "desc": "Mỗi lần giao tranh, liên kết với tướng đồng minh có Máu Tối Đa cao nhất. Nếu tướng đó bị hạ gục, nhận 10 Hồi Năng Lượng và 40% Sức Mạnh Phép Thuật.\n\nKhi đồng minh dùng kỹ năng, nhận 10 Năng Lượng. Mỗi 6 giây, tạo lá chắn cho đồng minh bằng 200% Sức Mạnh Phép Thuật của chủ sở hữu.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_EternalPact"
+  },
+  {
+    "apiName": "DA_Artifact_Fishbones",
+    "name": "Pháo Xương Cá",
+    "en_name": "Fishbones",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "35% AD 25% AS",
+    "desc": "Đòn đánh của chủ sở hữu sẽ nhắm tới những kẻ địch ngẫu nhiên. Tăng +2 Tầm Đánh.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_Fishbones"
+  },
+  {
+    "apiName": "DA_Artifact_ForbiddenIdol",
+    "name": "Dị Vật Tai Ương",
+    "en_name": "Forbidden Idol",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "500 Health 2 Manaregen",
+    "desc": "40% giá trị lá chắn sẽ được chuyển sang Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact",
+      "Item.Equippable.Item.Identifier.ForbiddenIdol"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_ForbiddenIdol"
+  },
+  {
+    "apiName": "DA_Artifact_GamblersBlade",
+    "name": "Kiếm Của Tay Bạc",
+    "en_name": "Gambler's Blade",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "55% AS",
+    "desc": "Cho 1% Tốc Độ Đánh cộng thêm với mỗi vàng đang sở hữu (tối đa 30 vàng).\n\nMỗi đòn đánh có 6% tỉ lệ rơi ra 1 vàng.\n\nVàng đã tạo ra trong trận này: \n\nDuy nhất - chỉ 1 mỗi tướng",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact",
+      "Item.Equippable.Item.GoldGenerating"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_GamblersBlade"
+  },
+  {
+    "apiName": "DA_Artifact_GoldCollector",
+    "name": "Đại Bác Hải Tặc",
+    "en_name": "Gold Collector",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "35% AD 20% CritChance",
+    "desc": "Các Đòn Đánh và Kỹ Năng sẽ hành quyết kẻ địch còn dưới 12% Máu tối đa. Khi hành quyết tướng, có 33% xác suất rơi ra 1 vàng.\n\nVàng đã thu được: \n\n[Duy nhất - chỉ 1 mỗi tướng]",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact",
+      "Item.Equippable.Item.GoldGenerating"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_GoldCollector"
+  },
+  {
+    "apiName": "DA_Artifact_HellfireHatchet",
+    "name": "Rìu Hỏa Ngục",
+    "en_name": "Hellfire Hatchet",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "400 Health 20% Omnivamp",
+    "desc": "Các đòn đánh gây thêm sát thương vật lý bằng 3% Máu tối đa của chủ sở hữu. Với mỗi 1% Máu đã mất, nhận 1.5% Tốc Độ Đánh.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_HellfireHatchet"
+  },
+  {
+    "apiName": "DA_Artifact_HorizonFocus",
+    "name": "Kính Nhắm Ma Pháp",
+    "en_name": "Horizon Focus",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "250 Health 20 Armor 20 MR 2 Manaregen",
+    "desc": "Làm choáng kẻ địch sẽ triệu hồi sấm sét tấn công chúng, gây sát thương phép bằng 30% Máu tối đa của chúng.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_HorizonFocus"
+  },
+  {
+    "apiName": "DA_Artifact_Hullcrusher",
+    "name": "Thần Búa Tiến Công",
+    "en_name": "Hullcrusher",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "60 Armor 60 MR",
+    "desc": "Bắt đầu giao tranh: Nếu không có đồng minh liền kề, được tăng 500 Máu, 15% Sức Mạnh Công Kích và 15% Sức Mạnh Phép Thuật.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_Hullcrusher"
+  },
+  {
+    "apiName": "DA_Artifact_InfinityForce",
+    "name": "Tam Luyện Kiếm",
+    "en_name": "Infinity Force",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "300 Health 30% AD 30% AP 30 Armor 30 MR 30% AS",
+    "desc": "Tăng MỌI CHỈ SỐ!",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_InfinityForce"
+  },
+  {
+    "apiName": "DA_Artifact_LichBane",
+    "name": "Kiếm Tai Ương",
+    "en_name": "Lich Bane",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "55% AP 10% AS",
+    "desc": "Đòn đánh đầu tiên của chủ sở hữu sau mỗi lần thi triển Kỹ Năng sẽ gây thêm sát thương phép.\n\nSát thương tăng lên theo Giai Đoạn.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_LichBane"
+  },
+  {
+    "apiName": "DA_Artifact_LightshieldCrest",
+    "name": "Huy Hiệu Thánh Khiên",
+    "en_name": "Lightshield Crest",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "55 Armor 55 MR",
+    "desc": "Mỗi 3 giây, tạo Lá Chắn cho đồng minh có phần trăm Máu thấp nhất, giá trị lá chắn bằng 70% tổng Giáp và Kháng Phép của chủ sở hữu trong 5 giây.\n\nKhi bị hạ gục, trao Lá Chắn này cho tất cả đồng minh.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_LightshieldCrest"
+  },
+  {
+    "apiName": "DA_Artifact_LudensTempest",
+    "name": "Bão Tố Luden",
+    "en_name": "Luden's Tempest",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "55% AD 55% AP",
+    "desc": "100% sát thương kết liễu vượt trội + 130 sẽ được gây thành sát thương phép lên 2 kẻ địch gần mục tiêu nhất.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_LudensTempest"
+  },
+  {
+    "apiName": "DA_Artifact_Manazane",
+    "name": "Thánh Kiếm Manazane",
+    "en_name": "Manazane",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "15% AD 15% AP 1 ManaRegen",
+    "desc": "Sau khi thi triển lần đầu trong giao tranh, hồi lại 110 Năng Lượng trong vòng 5 giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_Manazane"
+  },
+  {
+    "apiName": "DA_Artifact_Mittens",
+    "name": "Găng Đấu Sĩ",
+    "en_name": "Mittens",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "65% AS 15% DamageAmp",
+    "desc": "Thu nhỏ chủ sở hữu, tăng tốc độ di chuyển và miễn nhiễm với Làm Chậm, Thiêu Đốt và Vết Thương Sâu.\n\nLàm Chậm: Giảm Tốc Độ Đánh.\nThiêu Đốt: Gây sát thương chuẩn mỗi giây dựa trên phần trăm Máu tối đa của mục tiêu.\nVết Thương Sâu: Giảm hồi máu nhận được.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_Mittens"
+  },
+  {
+    "apiName": "DA_Artifact_MogulsMail",
+    "name": "Giáp Đại Hãn",
+    "en_name": "Mogul's Mail",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "300 Health",
+    "desc": "Tăng 1 Giáp, 1 Kháng Phép và 3 Máu khi nhận sát thương, cộng dồn tối đa 35 lần.\n\nKhi đạt cộng dồn tối đa, nhận 1 vàng và tiếp tục nhận 1 vàng mỗi 11 giây.\n\nSố vàng đã tạo ra trong trận này: \n\n[Duy nhất - chỉ 1 mỗi tướng]",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact",
+      "Item.Equippable.Item.Stacking",
+      "Item.Equippable.Item.GoldGenerating"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_MogulsMail"
+  },
+  {
+    "apiName": "DA_Artifact_NavoriFlickerblade",
+    "name": "Đao Chớp",
+    "en_name": "Flickerblades",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "10% AP 20% AS",
+    "desc": "Đòn đánh cho 4% Tốc Độ Đánh cộng dồn. Mỗi 3 đòn đánh cũng sẽ cho 2% Sức Mạnh Công Kích và 2% Sức Mạnh Phép Thuật.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact",
+      "Item.Equippable.Item.Stacking"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_NavoriFlickerblade"
+  },
+  {
+    "apiName": "DA_Artifact_RapidFireCannon",
+    "name": "Đại Bác Liên Thanh",
+    "en_name": "Rapid Firecannon",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "55% AS 5% DamageAmp",
+    "desc": "Tăng +1 Tầm Đánh, tăng thêm 1 mỗi khi chủ sở hữu hạ gục 1 kẻ địch.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_RapidFireCannon"
+  },
+  {
+    "apiName": "DA_Artifact_SeekersArmguard",
+    "name": "Giáp Tay Seeker",
+    "en_name": "Seeker's Armguard",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "25% AP 10 Armor 10 MR 20% Omnivamp",
+    "desc": "Tham gia hạ gục sẽ tăng 20 Sức Mạnh Phép Thuật, Giáp và Kháng Phép cho chủ sở hữu.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact",
+      "Item.Equippable.Item.Stacking"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_SeekersArmguard"
+  },
+  {
+    "apiName": "DA_Artifact_SilvermereDawn",
+    "name": "Chùy Bạch Ngân",
+    "en_name": "Silvermere Dawn",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "150% AD 30 Armor 30 MR 30% Omnivamp",
+    "desc": "Trao miễn nhiễm Làm Choáng và đòn đánh của chủ sở hữu sẽ Làm Choáng kẻ địch trong 0.8 giây.\n\nTốc Độ Đánh của chủ sở hữu được đặt cố định là 0.5.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_SilvermereDawn"
+  },
+  {
+    "apiName": "DA_Artifact_SnipersFocus",
+    "name": "Kính Nhắm Thiện Xạ",
+    "en_name": "Sniper's Focus",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "20% AD 20% AP 20% AS 3 ManaRegen",
+    "desc": "Nhận 40% Khuếch Đại Sát Thương lên các mục tiêu cách xa từ 4 ô trở lên.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_SnipersFocus"
+  },
+  {
+    "apiName": "DA_Artifact_StatikkShiv",
+    "name": "Dao Điện Statikk",
+    "en_name": "Statikk Shiv",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "25% AP 40% AS",
+    "desc": "Mỗi đòn đánh thứ 3 gây thêm sát thương phép bằng 15 + 35% Sức Mạnh Phép Thuật của chủ sở hữu lên 6 kẻ địch.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_StatikkShiv"
+  },
+  {
+    "apiName": "DA_Item_Artifact_TalismanOfAscension",
+    "name": "Bùa Thăng Hoa",
+    "en_name": "Talisman of Ascension",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "450 Health 20% AD 20% AP",
+    "desc": "Sau 22 giây, tăng 100% Máu tối đa, 12 Hồi Năng Lượng, và 120% Khuếch Đại Sát Thương cho đến hết giao tranh.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_TalismanOfAscension"
+  },
+  {
+    "apiName": "DA_Artifact_TheIndomitable",
+    "name": "Bất Khuất",
+    "en_name": "The Indomitable",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "500 Health 20 Armor 20 MR",
+    "desc": "Tốc Độ Di Chuyển của chủ sở hữu bị giảm mạnh.\n\nNhận 15% Máu tối đa, trở nên không thể cản phá và kéo mục tiêu hiện tại vào tầm đánh cận chiến.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_TheIndomitable"
+  },
+  {
+    "apiName": "DA_Artifact_TitanicHydra",
+    "name": "Rìu Đại Mãng Xà",
+    "en_name": "Titanic Hydra",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "300 Health 20% AD 20% AS",
+    "desc": "Đòn đánh gây sát thương vật lý cộng thêm bằng 2% Máu tối đa + 4% Sức Mạnh Công Kích của chủ sở hữu lên mục tiêu và những kẻ địch liền kề.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_TitanicHydra"
+  },
+  {
+    "apiName": "DA_Artifact_VoidGauntlet",
+    "name": "Găng Hư Không",
+    "en_name": "Void Gauntlet",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "300 Health 0.9 Dura",
+    "desc": "Tích trữ 30% Máu tối đa và thêm 2.5% mỗi giây. Khi hy sinh, giải phóng sát thương phép tương đương lượng Máu đã tích trữ cho các kẻ địch trong phạm vi 4 ô.\n\nDuy nhất - chỉ 1 mỗi tướng",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_VoidGauntlet"
+  },
+  {
+    "apiName": "DA_Artifact_WitsEnd",
+    "name": "Đao Tím",
+    "en_name": "Wit's End",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "300 Health 20 Armor 20 MR 25% AS",
+    "desc": "Đòn đánh gây thêm sát thương phép.\nHồi máu cho chủ sở hữu bằng 25% tổng lượng sát thương phép đã gây ra.\n\nSát thương tăng dựa theo Giai Đoạn.",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_WitsEnd"
+  },
+  {
+    "apiName": "DA_Artifact_ZhonyasParadox",
+    "name": "Lưỡng Cực Zhonya",
+    "en_name": "Zhonya's Paradox",
+    "category": "artifact",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "25% AP 25 Armor 25 MR",
+    "desc": "Một lần mỗi giao tranh, khi còn 40% Máu, trở nên bất tử, không thể cản phá và không thể chỉ định trong 3 giây.\n\nDuy nhất - chỉ 1 mỗi tướng",
+    "associatedTraits": [],
+    "tags": [
+      "Artifact",
+      "Item.Equippable.Item.Artifact"
+    ],
+    "upgrade": null,
+    "icon": "T_Artifact_ZhonyasParadox"
+  },
+  {
+    "apiName": "DA_Bloodthirster",
+    "name": "Huyết Kiếm",
+    "en_name": "Bloodthirster",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_BFSword",
+      "DA_Component_NegatronCloak"
+    ],
+    "composition_names": [
+      "Kiếm B.F.",
+      "Áo Choàng Bạc"
+    ],
+    "statLine": "15% AD 15% AP 20 MR 20% Omnivamp",
+    "desc": "Một lần mỗi giao tranh khi còn 50% Máu, nhận Lá Chắn bằng 25% Máu tối đa. Sau khi hiệu ứng này được kích hoạt, nhận 15% Hút Máu Toàn Phần cho đến hết giao tranh.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": "DA_BloodthirsterRadiant",
+    "icon": "T_Bloodthirster"
+  },
+  {
+    "apiName": "DA_BloodthirsterRadiant",
+    "name": "Huyết Kiếm Ánh Sáng",
+    "en_name": "Radiant Bloodthirster",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "30% AD 30% AP 40 MR 40% Omnivamp",
+    "desc": "Một lần mỗi giao tranh khi còn 50% Máu, nhận Lá Chắn bằng 50% Máu tối đa. Sau khi hiệu ứng này được kích hoạt, nhận 30% Hút Máu Toàn Phần cho đến hết giao tranh.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_Bloodthirster"
+  },
+  {
+    "apiName": "DA_BlueBuff",
+    "name": "Bùa Xanh",
+    "en_name": "Blue Buff",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_TearOfTheGoddess",
+      "DA_Component_TearOfTheGoddess"
+    ],
+    "composition_names": [
+      "Nước Mắt Nữ Thần",
+      "Nước Mắt Nữ Thần"
+    ],
+    "statLine": "15% AD 15% AP 6 ManaRegen",
+    "desc": "Bắt đầu giao tranh: Nhận 10 Năng Lượng.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": "DA_BlueBuffRadiant",
+    "icon": "T_BlueBuff"
+  },
+  {
+    "apiName": "DA_BlueBuffRadiant",
+    "name": "Bùa Xanh Ánh Sáng",
+    "en_name": "Radiant Blue Buff",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "40% AD 40% AP 12 ManaRegen",
+    "desc": "Bắt đầu giao tranh: Nhận 20 Năng Lượng.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": null,
+    "icon": "T_BlueBuff"
+  },
+  {
+    "apiName": "DA_BrambleVest",
+    "name": "Áo Choàng Gai",
+    "en_name": "Bramble Vest",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_ChainVest",
+      "DA_Component_ChainVest"
+    ],
+    "composition_names": [
+      "Giáp Lưới",
+      "Giáp Lưới"
+    ],
+    "statLine": "50 Armor",
+    "desc": "Nhận 6% Máu tối đa.\n\nGiảm 0.95 sát thương nhận vào từ đòn đánh. Khi bị trúng đòn đánh bất kỳ, gây 100 sát thương phép lên tất cả kẻ địch liền kề.\n\nHồi chiêu: 2 giây",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": "DA_BrambleVestRadiant",
+    "icon": "T_BrambleVest"
+  },
+  {
+    "apiName": "DA_BrambleVestRadiant",
+    "name": "Áo Choàng Gai Ánh Sáng",
+    "en_name": "Radiant Bramble Vest",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "100 Armor",
+    "desc": "Nhận 12% Máu tối đa.\n\nGiảm 0.9 sát thương nhận vào từ đòn đánh. Khi bị trúng đòn đánh bất kỳ, gây 200 sát thương phép lên tất cả kẻ địch liền kề.\n\nHồi chiêu: 2 giây",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": null,
+    "icon": "T_BrambleVest"
+  },
+  {
+    "apiName": "DA_Component_BFSword",
+    "name": "Kiếm B.F.",
+    "en_name": "B.F. Sword",
+    "category": "component",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "10% AD",
+    "desc": "+10% Sức Mạnh Công Kích",
+    "associatedTraits": [],
+    "tags": [
+      "Component",
+      "Item.Equippable.Item.Component"
+    ],
+    "upgrade": null,
+    "icon": "T_Component_BFSword"
+  },
+  {
+    "apiName": "DA_Component_ChainVest",
+    "name": "Giáp Lưới",
+    "en_name": "Chain Vest",
+    "category": "component",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "20 Armor",
+    "desc": "+20 Giáp",
+    "associatedTraits": [],
+    "tags": [
+      "Component",
+      "Item.Equippable.Item.Component"
+    ],
+    "upgrade": null,
+    "icon": "T_Component_ChainVest"
+  },
+  {
+    "apiName": "DA_Component_FryingPan",
+    "name": "Chảo Vàng",
+    "en_name": "Frying Pan",
+    "category": "component",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "...còn lý do nào khác để nó ở đây nữa?",
+    "associatedTraits": [],
+    "tags": [
+      "Component",
+      "Item.Equippable.Item.Component.SpatOrPan",
+      "Item.Equippable.Item.Component"
+    ],
+    "upgrade": null,
+    "icon": "T_Component_FryingPan"
+  },
+  {
+    "apiName": "DA_Component_GiantsBelt",
+    "name": "Đai Khổng Lồ",
+    "en_name": "Giant's Belt",
+    "category": "component",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "150 Health",
+    "desc": "+150 Máu",
+    "associatedTraits": [],
+    "tags": [
+      "Component",
+      "Item.Equippable.Item.Component"
+    ],
+    "upgrade": null,
+    "icon": "T_Component_GiantsBelt"
+  },
+  {
+    "apiName": "DA_Component_NeedlesslyLargeRod",
+    "name": "Gậy Quá Khổ",
+    "en_name": "Needlessly Large Rod",
+    "category": "component",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "10% AP",
+    "desc": "+10% Sức Mạnh Phép Thuật",
+    "associatedTraits": [],
+    "tags": [
+      "Component",
+      "Item.Equippable.Item.Component"
+    ],
+    "upgrade": null,
+    "icon": "T_Component_NeedlesslyLargeRod"
+  },
+  {
+    "apiName": "DA_Component_NegatronCloak",
+    "name": "Áo Choàng Bạc",
+    "en_name": "Negatron Cloak",
+    "category": "component",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "20 MR",
+    "desc": "+20 Kháng Phép",
+    "associatedTraits": [],
+    "tags": [
+      "Component",
+      "Item.Equippable.Item.Component"
+    ],
+    "upgrade": null,
+    "icon": "T_Component_NegatronCloak"
+  },
+  {
+    "apiName": "DA_Component_RecurveBow",
+    "name": "Cung Gỗ",
+    "en_name": "Recurve Bow",
+    "category": "component",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "10% AS",
+    "desc": "+10% Tốc Độ Đánh",
+    "associatedTraits": [],
+    "tags": [
+      "Component",
+      "Item.Equippable.Item.Component"
+    ],
+    "upgrade": null,
+    "icon": "T_Component_RecurveBow"
+  },
+  {
+    "apiName": "DA_Component_SparringGloves",
+    "name": "Găng Đấu Tập",
+    "en_name": "Sparring Gloves",
+    "category": "component",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "20% CritChance",
+    "desc": "+20% Tỉ Lệ Chí Mạng",
+    "associatedTraits": [],
+    "tags": [
+      "Component",
+      "Item.Equippable.Item.Component"
+    ],
+    "upgrade": null,
+    "icon": "T_Component_SparringGloves"
+  },
+  {
+    "apiName": "DA_Component_Spatula",
+    "name": "Xẻng Vàng",
+    "en_name": "Spatula",
+    "category": "component",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Nó phải có tác dụng gì đó...",
+    "associatedTraits": [],
+    "tags": [
+      "Component",
+      "Item.Equippable.Item.Component.SpatOrPan",
+      "Item.Equippable.Item.Component"
+    ],
+    "upgrade": null,
+    "icon": "T_Component_Spatula"
+  },
+  {
+    "apiName": "DA_Component_TearOfTheGoddess",
+    "name": "Nước Mắt Nữ Thần",
+    "en_name": "Tear Of The Goddess",
+    "category": "component",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "1 ManaRegen",
+    "desc": "+1 Hồi Năng Lượng",
+    "associatedTraits": [],
+    "tags": [
+      "Component",
+      "Item.Equippable.Item.Component",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": null,
+    "icon": "T_Component_TearOfTheGoddess"
+  },
+  {
+    "apiName": "DA_Crownguard",
+    "name": "Vương Miện Hoàng Gia",
+    "en_name": "Crownguard",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_NeedlesslyLargeRod",
+      "DA_Component_ChainVest"
+    ],
+    "composition_names": [
+      "Gậy Quá Khổ",
+      "Giáp Lưới"
+    ],
+    "statLine": "100 Health 10% AP 20 Armor",
+    "desc": "Bắt đầu giao tranh: Nhận Lá Chắn bằng 20% Máu tối đa trong 8 giây.\n\nMọi hiệu ứng hồi máu và lá chắn lên chủ sở hữu được tăng thêm 25%.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": "DA_CrownguardRadiant",
+    "icon": "T_Crownguard"
+  },
+  {
+    "apiName": "DA_CrownguardRadiant",
+    "name": "Vương Miện Hoàng Gia Kim Cương",
+    "en_name": "Prismatic Crownguard",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "200 Health 10% AP 20 Armor",
+    "desc": "Bắt đầu giao tranh: Nhận Lá Chắn bằng 30% Máu tối đa trong 8 giây.\n\nMọi hiệu ứng hồi máu và lá chắn lên chủ sở hữu được tăng thêm 50%.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": null,
+    "icon": "T_Crownguard"
+  },
+  {
+    "apiName": "DA_Deathblade",
+    "name": "Kiếm Tử Thần",
+    "en_name": "Deathblade",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_BFSword",
+      "DA_Component_BFSword"
+    ],
+    "composition_names": [
+      "Kiếm B.F.",
+      "Kiếm B.F."
+    ],
+    "statLine": "60% AD",
+    "desc": "Nhận thêm 15% Sức Mạnh Công Kích từ mọi nguồn.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": "DA_DeathbladeRadiant",
+    "icon": "T_Deathblade"
+  },
+  {
+    "apiName": "DA_DeathbladeRadiant",
+    "name": "Kiếm Tử Thần Ánh Sáng",
+    "en_name": "Radiant Deathblade",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "100% AD",
+    "desc": "Nhận thêm 30% Sức Mạnh Công Kích từ mọi nguồn.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_Deathblade"
+  },
+  {
+    "apiName": "DA_DragonsClaw",
+    "name": "Vuốt Rồng",
+    "en_name": "Dragon's Claw",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_NegatronCloak",
+      "DA_Component_NegatronCloak"
+    ],
+    "composition_names": [
+      "Áo Choàng Bạc",
+      "Áo Choàng Bạc"
+    ],
+    "statLine": "60 MR",
+    "desc": "Nhận 6% Máu tối đa. Mỗi 2 giây, hồi 2.5% Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": "DA_DragonsClawRadiant",
+    "icon": "T_DragonsClaw"
+  },
+  {
+    "apiName": "DA_DragonsClawRadiant",
+    "name": "Vuốt Rồng Ánh Sáng",
+    "en_name": "Radiant Dragon's Claw",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "120 MR",
+    "desc": "Nhận 28% Máu tối đa.\n\nMỗi 2 giây, hồi 5% Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": null,
+    "icon": "T_DragonsClaw"
+  },
+  {
+    "apiName": "DA_EdgeOfNight",
+    "name": "Áo Choàng Bóng Tối",
+    "en_name": "Edge of Night",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_BFSword",
+      "DA_Component_ChainVest"
+    ],
+    "composition_names": [
+      "Kiếm B.F.",
+      "Giáp Lưới"
+    ],
+    "statLine": "10% AD 10% AP 20 Armor 15% AS",
+    "desc": "Khi còn 40% Máu, trở nên không thể bị nhắm tới trong thoáng chốc, loại bỏ các hiệu ứng bất lợi và hồi lại 15% Máu đã mất.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": "DA_EdgeOfNightRadiant",
+    "icon": "T_EdgeOfNight"
+  },
+  {
+    "apiName": "DA_EdgeOfNightRadiant",
+    "name": "Áo Choàng Bóng Tối Ánh Sáng",
+    "en_name": "Radiant Edge of Night",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "30% AD 30% AP 40 Armor 30% AS",
+    "desc": "Khi còn 40% Máu, trở nên không thể bị nhắm tới trong thoáng chốc, loại bỏ mọi hiệu ứng bất lợi và hồi lại toàn bộ Máu đã mất.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_EdgeOfNight"
+  },
+  {
+    "apiName": "DA_Evenshroud",
+    "name": "Giáp Vai Nguyệt Thần",
+    "en_name": "Evenshroud",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_NegatronCloak",
+      "DA_Component_GiantsBelt"
+    ],
+    "composition_names": [
+      "Áo Choàng Bạc",
+      "Đai Khổng Lồ"
+    ],
+    "statLine": "20 MR 250 Health",
+    "desc": "Phân Tách 30% kẻ địch trong vòng 2 ô. Nhận 15 Giáp và Kháng Phép trong 15 giây đầu tiên của giao tranh.\n\nPhân Tách: Giảm Giáp",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": "DA_EvenshroudRadiant",
+    "icon": "T_Evenshroud"
+  },
+  {
+    "apiName": "DA_EvenshroudRadiant",
+    "name": "Giáp Vai Nguyệt Thần Ánh Sáng",
+    "en_name": "Radiant Evenshroud",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "500 Health 40 MR",
+    "desc": "Phân Tách 30% kẻ địch trong phạm vi 3 ô. Nhận 50 Giáp và Kháng Phép trong 20 giây đầu tiên của giao tranh.\n\nPhân Tách: Giảm Giáp",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": null,
+    "icon": "T_Evenshroud"
+  },
+  {
+    "apiName": "DA_GargoyleStoneplate",
+    "name": "Thú Tượng Thạch Giáp",
+    "en_name": "Gargoyle Stoneplate",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_ChainVest",
+      "DA_Component_NegatronCloak"
+    ],
+    "composition_names": [
+      "Giáp Lưới",
+      "Áo Choàng Bạc"
+    ],
+    "statLine": "100 Health 25 Armor 25 MR",
+    "desc": "Tăng 10 Giáp và 10 Kháng Phép với mỗi kẻ địch đang nhắm vào chủ sở hữu.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": "DA_GargoyleStoneplate_Radiant",
+    "icon": "T_GargoyleStoneplate"
+  },
+  {
+    "apiName": "DA_GargoyleStoneplate_Radiant",
+    "name": "Thú Tượng Thạch Giáp Ánh Sáng",
+    "en_name": "Radiant Gargoyle Stoneplate",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "400 Health 50 Armor 50 MR",
+    "desc": "Tăng 20 Giáp và 20 Kháng Phép với mỗi kẻ địch đang nhắm vào chủ sở hữu.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": null,
+    "icon": "T_GargoyleStoneplate"
+  },
+  {
+    "apiName": "DA_GiantSlayer",
+    "name": "Diệt Khổng Lồ",
+    "en_name": "Giant Slayer",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_RecurveBow",
+      "DA_Component_BFSword"
+    ],
+    "composition_names": [
+      "Cung Gỗ",
+      "Kiếm B.F."
+    ],
+    "statLine": "15% AD 15% AP 15% AS 15% DamageAmp",
+    "desc": "Nhận thêm 15% Khuếch Đại Sát Thương khi đánh Tướng Đỡ Đòn.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": "DA_GiantSlayer_Radiant",
+    "icon": "T_GiantSlayer"
+  },
+  {
+    "apiName": "DA_GiantSlayer_Radiant",
+    "name": "Diệt Khổng Lồ Ánh Sáng",
+    "en_name": "Radiant Giant Slayer",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "30% AD 30% AP 30% AS 30% DamageAmp",
+    "desc": "Nhận thêm 30% Khuếch Đại Sát Thương khi đánh Tướng Đỡ Đòn.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_GiantSlayer"
+  },
+  {
+    "apiName": "DA_GuinsoosRageblade",
+    "name": "Cuồng Đao Guinsoo",
+    "en_name": "Guinsoo's Rageblade",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_RecurveBow",
+      "DA_Component_NeedlesslyLargeRod"
+    ],
+    "composition_names": [
+      "Cung Gỗ",
+      "Gậy Quá Khổ"
+    ],
+    "statLine": "10% AP 10% AS",
+    "desc": "Nhận 7% Tốc Độ Đánh cộng dồn mỗi giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Stacking",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": "DA_GuinsoosRagebladeRadiant",
+    "icon": "T_GuinsoosRageblade"
+  },
+  {
+    "apiName": "DA_GuinsoosRagebladeRadiant",
+    "name": "Cuồng Đao Guinsoo Ánh Sáng",
+    "en_name": "Radiant Guinsoo's Rageblade",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "20% AP 25% AS",
+    "desc": "Nhận 16% Tốc Độ Đánh cộng dồn mỗi giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Item.Stacking",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_GuinsoosRageblade"
+  },
+  {
+    "apiName": "DA_HandOfJustice",
+    "name": "Bàn Tay Công Lý",
+    "en_name": "Hand Of Justice",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_TearOfTheGoddess",
+      "DA_Component_SparringGloves"
+    ],
+    "composition_names": [
+      "Nước Mắt Nữ Thần",
+      "Găng Đấu Tập"
+    ],
+    "statLine": "20% critchance 1 manaregen",
+    "desc": "Nhận 2 hiệu ứng:\n• 18% Sức Mạnh Công Kích và 18% Sức Mạnh Phép Thuật.\n• 12% Hút Máu Toàn Phần.\n\nKhi còn trên 50% máu, nhận gấp đôi lượng Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Khi còn dưới 50% Máu, nhận gấp đôi lượng Hút Máu Toàn Phần.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": "DA_HandOfJusticeRadiant",
+    "icon": "T_HandOfJustice"
+  },
+  {
+    "apiName": "DA_HandOfJusticeRadiant",
+    "name": "Bàn Tay Công Lý Ánh Sáng",
+    "en_name": "Radiant Hand of Justice",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "40% critchance 2 manaregen",
+    "desc": "Nhận 2 hiệu ứng:\n• 35% Sức Mạnh Công Kích và 35% Sức Mạnh Phép Thuật.\n• 25% Hút Máu Toàn Phần.\n\nKhi còn trên 50% máu, nhận gấp đôi lượng Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Khi còn dưới 50% Máu, nhận gấp đôi lượng Hút Máu Toàn Phần.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": null,
+    "icon": "T_HandOfJustice"
+  },
+  {
+    "apiName": "DA_HextechGunblade",
+    "name": "Kiếm Súng Hextech",
+    "en_name": "Hextech Gunblade",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_BFSword",
+      "DA_Component_NeedlesslyLargeRod"
+    ],
+    "composition_names": [
+      "Kiếm B.F.",
+      "Gậy Quá Khổ"
+    ],
+    "statLine": "20% AD 20% AP 15% Omnivamp 1 ManaRegen",
+    "desc": "Hồi máu cho đồng minh thấp Máu nhất bằng 20% lượng sát thương gây ra.\n\nHồi Máu Đồng Minh:",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": "DA_HextechGunbladeRadiant",
+    "icon": "T_HextechGunblade"
+  },
+  {
+    "apiName": "DA_HextechGunbladeRadiant",
+    "name": "Kiếm Súng Hextech Ánh Sáng",
+    "en_name": "Radiant Hextech Gunblade",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "40% AD 40% AP 30% Omnivamp 2 ManaRegen",
+    "desc": "Hồi máu cho đồng minh thấp Máu nhất bằng 40% lượng sát thương gây ra.\n\nHồi Máu Đồng Minh:",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": null,
+    "icon": "T_HextechGunblade"
+  },
+  {
+    "apiName": "DA_InfinityEdge",
+    "name": "Vô Cực Kiếm",
+    "en_name": "Infinity Edge",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_BFSword",
+      "DA_Component_SparringGloves"
+    ],
+    "composition_names": [
+      "Kiếm B.F.",
+      "Găng Đấu Tập"
+    ],
+    "statLine": "35% AD 35% CritChance",
+    "desc": "Nhận Chuẩn Xác.\n\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": "DA_InfinityEdgeRadiant",
+    "icon": "T_InfinityEdge"
+  },
+  {
+    "apiName": "DA_InfinityEdgeRadiant",
+    "name": "Vô Cực Kiếm Ánh Sáng",
+    "en_name": "Radiant Infinity Edge",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "75% AD 75% CritChance",
+    "desc": "Nhận Chuẩn Xác.\n\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_InfinityEdge"
+  },
+  {
+    "apiName": "DA_IonicSpark",
+    "name": "Nỏ Sét",
+    "en_name": "Ionic Spark",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_NeedlesslyLargeRod",
+      "DA_Component_NegatronCloak"
+    ],
+    "composition_names": [
+      "Gậy Quá Khổ",
+      "Áo Choàng Bạc"
+    ],
+    "statLine": "350 Health 15% AP 35 MR",
+    "desc": "Cào Xé 30% kẻ địch trong vòng 2 ô. Khi kẻ địch sử dụng Kỹ Năng, gây sát thương phép tương đương 150% Năng Lượng đã tiêu hao.\n\nCào Xé: Giảm Kháng Phép",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": "DA_IonicSparkRadiant",
+    "icon": "T_IonicSpark"
+  },
+  {
+    "apiName": "DA_IonicSparkRadiant",
+    "name": "Nỏ Sét Ánh Sáng",
+    "en_name": "Radiant Ionic Spark",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "700 Health 30% AP 70 MR",
+    "desc": "30% Cào Xé những kẻ địch trong phạm vi 2 ô. Khi kẻ địch sử dụng Kỹ Năng, gây sát thương phép tương đương 300% Năng Lượng đã tiêu hao.\n\nCào Xé: Giảm Kháng Phép",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": null,
+    "icon": "T_IonicSpark"
+  },
+  {
+    "apiName": "DA_JeweledGauntlet",
+    "name": "Găng Bảo Thạch",
+    "en_name": "Jeweled Gauntlet",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_SparringGloves",
+      "DA_Component_NeedlesslyLargeRod"
+    ],
+    "composition_names": [
+      "Găng Đấu Tập",
+      "Gậy Quá Khổ"
+    ],
+    "statLine": "35% AP 35% CritChance",
+    "desc": "Nhận Chuẩn Xác.\n\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": "DA_JeweledGauntletRadiant",
+    "icon": "T_JeweledGauntlet"
+  },
+  {
+    "apiName": "DA_JeweledGauntletRadiant",
+    "name": "Găng Bảo Thạch Ánh Sáng",
+    "en_name": "Radiant Jeweled Gauntlet",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "75% AP 75% CritChance",
+    "desc": "Nhận Chuẩn Xác.\n\nChuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": null,
+    "icon": "T_JeweledGauntlet"
+  },
+  {
+    "apiName": "DA_KrakensFury",
+    "name": "Thịnh Nộ Thủy Quái",
+    "en_name": "Kraken's Fury",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_RecurveBow",
+      "DA_Component_NegatronCloak"
+    ],
+    "composition_names": [
+      "Cung Gỗ",
+      "Áo Choàng Bạc"
+    ],
+    "statLine": "10% AD 20 MR 10% AS",
+    "desc": "Đòn đánh cho 3.5% Sức Mạnh Công Kích cộng dồn, tối đa 15 đòn đánh. Sau 15 đòn đánh, nhận 15% Tốc Độ Đánh.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Stacking",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": "DA_KrakensFury_Radiant",
+    "icon": "T_KrakensFury"
+  },
+  {
+    "apiName": "DA_KrakensFury_Radiant",
+    "name": "Thịnh Nộ Thủy Quái Ánh Sáng",
+    "en_name": "Radiant Kraken's Fury",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "20% AD 40 MR 20% AS",
+    "desc": "Đòn đánh cho 7% Sức Mạnh Công Kích cộng dồn, tối đa 15 đòn đánh. Sau 15 đòn đánh, nhận 30% Tốc Độ Đánh.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Item.Stacking",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_KrakensFury"
+  },
+  {
+    "apiName": "DA_LastWhisper",
+    "name": "Cung Xanh",
+    "en_name": "Last Whisper",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_RecurveBow",
+      "DA_Component_SparringGloves"
+    ],
+    "composition_names": [
+      "Cung Gỗ",
+      "Găng Đấu Tập"
+    ],
+    "statLine": "15% AD 20% AS 20% Critchance",
+    "desc": "Sát thương Kỹ Năng và Đòn Đánh sẽ gây 30% Phân Tách lên mục tiêu trong 3 giây. Hiệu ứng này không cộng dồn.\n\nPhân Tách: Giảm Giáp",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": "DA_LastWhisperRadiant",
+    "icon": "T_LastWhisper"
+  },
+  {
+    "apiName": "DA_LastWhisperRadiant",
+    "name": "Cung Xanh Ánh Sáng",
+    "en_name": "Radiant Last Whisper",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "45% AD 40% AS 40% Critchance",
+    "desc": "Đòn Đánh và sát thương Kỹ Năng gây Phân Tách 30% lên mục tiêu cho đến hết giao tranh. Hiệu ứng này không cộng dồn.\n\nPhân Tách: Giảm Giáp",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_LastWhisper"
+  },
+  {
+    "apiName": "DA_LuckyItemChest",
+    "name": "Rương Trang Bị May Mắn",
+    "en_name": "Lucky Item Chest",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Sử dụng lên 1 tướng để mở kho vũ khí trang bị đặc biệt phù hợp với tướng đó.\n\nNhững trang bị này được đề xuất dựa trên bộ trang bị khuyến nghị của tướng.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "T_LuckyItemChest"
+  },
+  {
+    "apiName": "DA_RadiantLuckyItemChest",
+    "name": "Rương Trang Bị Ánh Sáng May Mắn",
+    "en_name": "Radiant Lucky Item Chest",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Sử dụng lên 1 tướng để mở kho vũ khí trang bị đặc biệt phù hợp với tướng đó.\n\nNhững trang bị này được đề xuất dựa trên bộ trang bị khuyến nghị của tướng.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Consumable.Radiant"
+    ],
+    "upgrade": null,
+    "icon": "T_LuckyItemChest"
+  },
+  {
+    "apiName": "DA_MasterworkUpgrade",
+    "name": "Nâng Cấp Tuyệt Phẩm",
+    "en_name": "Masterwork Upgrade",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Sử dụng lên 1 tướng để lựa chọn phiên bản Ánh Sáng của trang bị hoàn chỉnh có thể chế tạo cho tướng đó. Nâng cấp trang bị mà bạn chọn lên dạng Ánh Sáng rồi tháo ra.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "T_MasterworkUpgrade"
+  },
+  {
+    "apiName": "DA_Morellonomicon",
+    "name": "Quỷ Thư Morello",
+    "en_name": "Morellonomicon",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_GiantsBelt",
+      "DA_Component_NeedlesslyLargeRod"
+    ],
+    "composition_names": [
+      "Đai Khổng Lồ",
+      "Gậy Quá Khổ"
+    ],
+    "statLine": "150 Health 20% AP 1 Manaregen",
+    "desc": "Đòn Đánh và Kỹ Năng gây Thiêu Đốt 1% và Vết Thương Sâu 33% lên kẻ địch trong 10 giây.\n\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu.\nVết Thương Sâu: Giảm hồi máu nhận được.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Item.Burn"
+    ],
+    "upgrade": "DA_MorellonomiconRadiant",
+    "icon": "T_Morellonomicon"
+  },
+  {
+    "apiName": "DA_MorellonomiconRadiant",
+    "name": "Quỷ Thư Morello Ánh Sáng",
+    "en_name": "Radiant Morellonomicon",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "300 Health 35% AP 2 Manaregen",
+    "desc": "Đòn Đánh và Kỹ Năng gây Thiêu Đốt 2% và Vết Thương Sâu 33% lên kẻ địch trong 10 giây.\n\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu.\nVết Thương Sâu: Giảm hồi máu nhận được.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Item.Burn"
+    ],
+    "upgrade": null,
+    "icon": "T_Morellonomicon"
+  },
+  {
+    "apiName": "DA_NashorsTooth",
+    "name": "Nanh Nashor",
+    "en_name": "Nashor's Tooth",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_RecurveBow",
+      "DA_Component_GiantsBelt"
+    ],
+    "composition_names": [
+      "Cung Gỗ",
+      "Đai Khổng Lồ"
+    ],
+    "statLine": "150 Health 15% AP 10% AS 20% Critchance",
+    "desc": "Các đòn đánh giúp hồi lại 2 Năng Lượng, tăng thành 4 nếu là đòn chí mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": "DA_NashorsToothRadiant",
+    "icon": "T_NashorsTooth"
+  },
+  {
+    "apiName": "DA_NashorsToothRadiant",
+    "name": "Nanh Nashor Ánh Sáng",
+    "en_name": "Radiant Nashor's Tooth",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "300 Health 30% AP 20% AS 40% Critchance",
+    "desc": "Các đòn đánh giúp hồi lại 4 Năng Lượng, tăng thành 6 nếu là đòn chí mạng.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": null,
+    "icon": "T_NashorsTooth"
+  },
+  {
+    "apiName": "DA_ProtectorsVow",
+    "name": "Lời Thề Hộ Vệ",
+    "en_name": "Protector's Vow",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_ChainVest",
+      "DA_Component_TearOfTheGoddess"
+    ],
+    "composition_names": [
+      "Giáp Lưới",
+      "Nước Mắt Nữ Thần"
+    ],
+    "statLine": "25 Armor 25 MR 1 Manaregen",
+    "desc": "Bắt đầu giao tranh: Nhận 20 Năng Lượng.\n\nKhi còn 40% Máu, nhận 15 Năng Lượng và một Lá Chắn tương đương 20% Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Tank",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": "DA_ProtectorsVowRadiant",
+    "icon": "T_ProtectorsVow"
+  },
+  {
+    "apiName": "DA_ProtectorsVowRadiant",
+    "name": "Lời Thề Hộ Vệ Ánh Sáng",
+    "en_name": "Radiant Protector's Vow",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "50 Armor 50 MR 2 Manaregen",
+    "desc": "Bắt đầu giao tranh: Nhận 40 Năng Lượng.\n\nKhi còn 40% Máu, nhận 30 Năng Lượng và một Lá Chắn tương đương 50% Máu tối đa",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Tank",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": null,
+    "icon": "T_ProtectorsVow"
+  },
+  {
+    "apiName": "DA_Quicksilver",
+    "name": "Áo Choàng Thủy Ngân",
+    "en_name": "Quicksilver",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_NegatronCloak",
+      "DA_Component_SparringGloves"
+    ],
+    "composition_names": [
+      "Áo Choàng Bạc",
+      "Găng Đấu Tập"
+    ],
+    "statLine": "20 MR 15% AS 20% CritChance",
+    "desc": "Trở nên Không Thể Cản Phá trong 18 giây đầu giao tranh.\n\nNhận 3% Tốc Độ Đánh cộng dồn mỗi giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": "DA_QuicksilverRadiant",
+    "icon": "T_Quicksilver"
+  },
+  {
+    "apiName": "DA_QuicksilverRadiant",
+    "name": "Áo Choàng Thủy Ngân Ánh Sáng",
+    "en_name": "Radiant Quicksilver",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "40 MR 40% AS 40% CritChance",
+    "desc": "Nhận hiệu ứng Không Thể Cản Phá trong 45 giây đầu giao tranh.\n\nNhận 6% Tốc Độ Đánh cộng dồn mỗi giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_Quicksilver"
+  },
+  {
+    "apiName": "DA_RabadonsDeathcap",
+    "name": "Mũ Phù Thủy Rabadon",
+    "en_name": "Rabadon's Deathcap",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_NeedlesslyLargeRod",
+      "DA_Component_NeedlesslyLargeRod"
+    ],
+    "composition_names": [
+      "Gậy Quá Khổ",
+      "Gậy Quá Khổ"
+    ],
+    "statLine": "60% AP",
+    "desc": "Nhận thêm 15% Sức Mạnh Phép Thuật từ mọi nguồn.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": "DA_RabadonsDeathcap_Radiant",
+    "icon": "T_RabadonsDeathcap"
+  },
+  {
+    "apiName": "DA_RabadonsDeathcap_Radiant",
+    "name": "Mũ Phù Thủy Rabadon Ánh Sáng",
+    "en_name": "Radiant Rabadon's Deathcap",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "115% AP",
+    "desc": "Nhận thêm 30% Sức Mạnh Phép Thuật từ mọi nguồn.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": null,
+    "icon": "T_RabadonsDeathcap"
+  },
+  {
+    "apiName": "DA_RedBuff",
+    "name": "Bùa Đỏ",
+    "en_name": "Red Buff",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_RecurveBow",
+      "DA_Component_RecurveBow"
+    ],
+    "composition_names": [
+      "Cung Gỗ",
+      "Cung Gỗ"
+    ],
+    "statLine": "45% AS 3% DamageAmp",
+    "desc": "Đòn Đánh và Kỹ Năng gây Thiêu Đốt 1% và Vết Thương Sâu 33% lên kẻ địch trong 5 giây.\n\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu\nVết Thương Sâu: Giảm hồi máu nhận được",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack",
+      "Item.Equippable.Item.Burn"
+    ],
+    "upgrade": "DA_RedBuffRadiant",
+    "icon": "T_RedBuff"
+  },
+  {
+    "apiName": "DA_RedBuffRadiant",
+    "name": "Bùa Đỏ Ánh Sáng",
+    "en_name": "Radiant Red Buff",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "80% AS 6% DamageAmp",
+    "desc": "Đòn Đánh và Kỹ Năng gây Thiêu Đốt 2% và Vết Thương Sâu 33% lên kẻ địch trong 5 giây.\n\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu\nVết Thương Sâu: Giảm hồi máu nhận được",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack",
+      "Item.Equippable.Item.Burn"
+    ],
+    "upgrade": null,
+    "icon": "T_RedBuff"
+  },
+  {
+    "apiName": "DA_ScissorSalvager",
+    "name": "Máy Tái Chế",
+    "en_name": "Salvager",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Sử dụng lên một tướng để gỡ tất cả trang bị và tách chúng thành các trang bị thành phần.\n \nKhông thể tháo rời các trang bị Linh Thú và Ấn.\nKhông thể sử dụng lên tướng khi đang giao tranh.\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Consumable",
+      "Item.Equippable.Item.Salvager"
+    ],
+    "upgrade": null,
+    "icon": "T_ScissorSalvager"
+  },
+  {
+    "apiName": "DA_SpearOfShojin",
+    "name": "Ngọn Giáo Shojin",
+    "en_name": "Spear of Shojin",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_TearOfTheGoddess",
+      "DA_Component_BFSword"
+    ],
+    "composition_names": [
+      "Nước Mắt Nữ Thần",
+      "Kiếm B.F."
+    ],
+    "statLine": "18% AD 18% AP 1 ManaRegen",
+    "desc": "Các đòn đánh giúp hồi lại 5 Năng Lượng.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": "DA_SpearOfShojinRadiant",
+    "icon": "T_SpearOfShojin"
+  },
+  {
+    "apiName": "DA_SpearOfShojinRadiant",
+    "name": "Ngọn Giáo Shojin Ánh Sáng",
+    "en_name": "Radiant Spear of Shojin",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "35% AD 35% AP 2 ManaRegen",
+    "desc": "Các đòn đánh giúp hồi lại 10 Năng Lượng.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": null,
+    "icon": "T_SpearOfShojin"
+  },
+  {
+    "apiName": "DA_SpiritVisage",
+    "name": "Giáp Tâm Linh",
+    "en_name": "Spirit Visage",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_GiantsBelt",
+      "DA_Component_TearOfTheGoddess"
+    ],
+    "composition_names": [
+      "Đai Khổng Lồ",
+      "Nước Mắt Nữ Thần"
+    ],
+    "statLine": "300 Health 0.9 Dura 2 ManaRegen",
+    "desc": "Hồi lại 2% Máu đã mất mỗi giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.SpiritVisage",
+      "Item.Equippable.Category.Tank",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": "DA_SpiritVisage_Radiant",
+    "icon": "T_SpiritVisage"
+  },
+  {
+    "apiName": "DA_SpiritVisage_Radiant",
+    "name": "Giáp Tâm Linh Ánh Sáng",
+    "en_name": "Radiant Spirit Visage",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "700 Health 0.82 Dura 4 ManaRegen",
+    "desc": "Hồi lại 4% Máu đã mất mỗi giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Item.SpiritVisage",
+      "Item.Equippable.Category.Tank",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": null,
+    "icon": "T_SpiritVisage"
+  },
+  {
+    "apiName": "DA_SteadfastHeart",
+    "name": "Trái Tim Kiên Định",
+    "en_name": "Steadfast Heart",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_ChainVest",
+      "DA_Component_SparringGloves"
+    ],
+    "composition_names": [
+      "Giáp Lưới",
+      "Găng Đấu Tập"
+    ],
+    "statLine": "250 Health 20 Armor 20% CritChance",
+    "desc": "Nhận 5% Chống Chịu. Khi còn hơn 50% Máu, thay vào đó nhận 15% Chống Chịu.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.SteadfastHeart",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": "DA_SteadfastHeartRadiant",
+    "icon": "T_SteadfastHeart"
+  },
+  {
+    "apiName": "DA_SteadfastHeartRadiant",
+    "name": "Trái Tim Kiên Định Ánh Sáng",
+    "en_name": "Radiant Steadfast Heart",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "500 Health 40 Armor 40% CritChance",
+    "desc": "Nhận 10% Chống Chịu. Khi còn hơn 50% Máu, thay vào đó nhận 30% Chống Chịu.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.SteadfastHeart",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": null,
+    "icon": "T_SteadfastHeart"
+  },
+  {
+    "apiName": "DA_SteraksGage",
+    "name": "Móng Vuốt Sterak",
+    "en_name": "Sterak's Gage",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_BFSword",
+      "DA_Component_GiantsBelt"
+    ],
+    "composition_names": [
+      "Kiếm B.F.",
+      "Đai Khổng Lồ"
+    ],
+    "statLine": "300 Health 45% AD",
+    "desc": "Khi còn 60% Máu, nhận Lá Chắn bằng 40% Máu tối đa của chủ sở hữu, giảm dần trong vòng 4 giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": "DA_SteraksGageRadiant",
+    "icon": "T_SteraksGage"
+  },
+  {
+    "apiName": "DA_SteraksGageRadiant",
+    "name": "Móng Vuốt Sterak Ánh Sáng",
+    "en_name": "Radiant Sterak's Gage",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "600 Health 90% AD",
+    "desc": "Khi còn 60% Máu, nhận Lá Chắn bằng 80% Máu tối đa của chủ sở hữu, giảm dần trong vòng 6 giây.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_SteraksGage"
+  },
+  {
+    "apiName": "DA_StrikersFlail",
+    "name": "Chùy Đoản Côn",
+    "en_name": "Striker's Flail",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_GiantsBelt",
+      "DA_Component_SparringGloves"
+    ],
+    "composition_names": [
+      "Đai Khổng Lồ",
+      "Găng Đấu Tập"
+    ],
+    "statLine": "150 Health 10% AS 20% CritChance 10% DamageAmp",
+    "desc": "Đòn Chí Mạng sẽ cho 5% Khuếch Đại Sát Thương trong 5 giây, cộng dồn tối đa 4 lần.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Attack",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": "DA_StrikersFlailRadiant",
+    "icon": "T_StrikersFlail"
+  },
+  {
+    "apiName": "DA_StrikersFlailRadiant",
+    "name": "Chùy Đoản Côn Ánh Sáng",
+    "en_name": "Radiant Striker's Flail",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "300 Health 20% AS 40% CritChance 20% DamageAmp",
+    "desc": "Đòn Chí Mạng sẽ cho 10% Khuếch Đại Sát Thương trong 5 giây, cộng dồn tối đa 4 lần.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Attack",
+      "Item.Equippable.Category.Magic"
+    ],
+    "upgrade": null,
+    "icon": "T_StrikersFlail"
+  },
+  {
+    "apiName": "DA_SunfireCape_Radiant",
+    "name": "Áo Choàng Lửa Ánh Sáng",
+    "en_name": "Radiant Sunfire Cape",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "300 Health 40 Armor",
+    "desc": "Nhận 16% Máu tối đa.\n\nMỗi 2 giây, gây Thiêu Đốt 2% và Vết Thương Sâu 33% lên 1 kẻ địch trong vòng 2 ô trong 10 giây.\n\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu.\nVết Thương Sâu: Giảm hồi máu.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Tank",
+      "Item.Equippable.Item.Burn"
+    ],
+    "upgrade": null,
+    "icon": "T_SunfireCape"
+  },
+  {
+    "apiName": "DA_SunfireCape",
+    "name": "Áo Choàng Lửa",
+    "en_name": "Sunfire Cape",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_ChainVest",
+      "DA_Component_GiantsBelt"
+    ],
+    "composition_names": [
+      "Giáp Lưới",
+      "Đai Khổng Lồ"
+    ],
+    "statLine": "150 Health 20 Armor",
+    "desc": "Nhận 8% Máu tối đa.\n\nMỗi 2 giây, gây Thiêu Đốt 1% và Vết Thương Sâu 33% lên 1 kẻ địch trong vòng 2 ô trong 10 giây.\n\nThiêu Đốt: Gây sát thương chuẩn mỗi giây theo Máu tối đa của mục tiêu.\nVết Thương Sâu: Giảm hồi máu.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Tank",
+      "Item.Equippable.Item.Burn"
+    ],
+    "upgrade": "DA_SunfireCape_Radiant",
+    "icon": "T_SunfireCape"
+  },
+  {
+    "apiName": "DA_TacticiansCape",
+    "name": "Áo Choàng Chiến Thuật",
+    "en_name": "Tactician's Cape",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_Spatula",
+      "DA_Component_FryingPan"
+    ],
+    "composition_names": [
+      "Xẻng Vàng",
+      "Chảo Vàng"
+    ],
+    "statLine": "",
+    "desc": "Đội của bạn được +1 số lượng tướng tối đa.\n\n10% cơ hội rớt ra 1 vàng sau khi giao tranh 10 giây.\n\n...và một chút may mắn.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Tacticians"
+    ],
+    "upgrade": null,
+    "icon": "T_TacticiansCape"
+  },
+  {
+    "apiName": "DA_TacticiansCrown",
+    "name": "Vương Miện Chiến Thuật",
+    "en_name": "Tacticians Crown",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_Spatula",
+      "DA_Component_Spatula"
+    ],
+    "composition_names": [
+      "Xẻng Vàng",
+      "Xẻng Vàng"
+    ],
+    "statLine": "",
+    "desc": "Đội của bạn được +1 số lượng tướng tối đa.\n\n10% cơ hội rớt ra 1 vàng khi chiến thắng giao tranh.\n\n...trái tim của một anh hùng...\"",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Tacticians"
+    ],
+    "upgrade": null,
+    "icon": "T_TacticiansCrown"
+  },
+  {
+    "apiName": "DA_TacticiansShield",
+    "name": "Lá Chắn Chiến Thuật",
+    "en_name": "Tacticians Shield",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_FryingPan",
+      "DA_Component_FryingPan"
+    ],
+    "composition_names": [
+      "Chảo Vàng",
+      "Chảo Vàng"
+    ],
+    "statLine": "",
+    "desc": "Đội của bạn được +1 số lượng tướng tối đa.\n\n10% cơ hội rớt ra 1 vàng khi chủ sở hữu tử trận.\n\nChứa đầy tri thức của một Hiền Triết...",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Tacticians"
+    ],
+    "upgrade": null,
+    "icon": "T_TacticiansShield"
+  },
+  {
+    "apiName": "DA_ThiefsGloves",
+    "name": "Găng Đạo Tặc",
+    "en_name": "Thief's Gloves",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_SparringGloves",
+      "DA_Component_SparringGloves"
+    ],
+    "composition_names": [
+      "Găng Đấu Tập",
+      "Găng Đấu Tập"
+    ],
+    "statLine": "150 Health 20% Critchance",
+    "desc": "Mỗi vòng đấu: Mang 2 trang bị ngẫu nhiên\n\n[Tốn 3 ô trang bị.]",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.ThiefsGloves"
+    ],
+    "upgrade": "DA_ThiefsGlovesRadiant",
+    "icon": "T_ThiefsGloves"
+  },
+  {
+    "apiName": "DA_ThiefsGlovesRadiant",
+    "name": "Găng Đạo Tặc Ánh Sáng",
+    "en_name": "Radiant Thief's Gloves",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "150 Health 20% Critchance",
+    "desc": "Mỗi vòng đấu: Mang 2 trang bị Ánh Sáng ngẫu nhiên\n\n[Tốn 3 ô trang bị.]",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Item.ThiefsGloves"
+    ],
+    "upgrade": null,
+    "icon": "T_ThiefsGloves"
+  },
+  {
+    "apiName": "DA_TitansResolve",
+    "name": "Quyền Năng Khổng Lồ",
+    "en_name": "Titan's Resolve",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_RecurveBow",
+      "DA_Component_ChainVest"
+    ],
+    "composition_names": [
+      "Cung Gỗ",
+      "Giáp Lưới"
+    ],
+    "statLine": "20 Armor 10% AS",
+    "desc": "Nhận 2% SMCK và SMPT khi tấn công hoặc nhận sát thương, cộng dồn tối đa 25 lần.\n\nỞ cộng dồn tối đa, nhận 15% Máu tối đa và trở nên Không Thể Cản Phá.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Stacking",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": "DA_TitansResolve_Radiant",
+    "icon": "T_TitansResolve"
+  },
+  {
+    "apiName": "DA_TitansResolve_Radiant",
+    "name": "Quyền Năng Khổng Lồ Ánh Sáng",
+    "en_name": "Radiant Titan's Resolve",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "40 Armor 20% AS",
+    "desc": "Nhận 4% SMCK và SMPT khi tấn công hoặc nhận sát thương, cộng dồn tối đa 25 lần.\n\nỞ cộng dồn tối đa, nhận 30% Máu tối đa và trở nên Không Thể Cản Phá.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Item.Stacking",
+      "Item.Equippable.Category.Attack"
+    ],
+    "upgrade": null,
+    "icon": "T_TitansResolve"
+  },
+  {
+    "apiName": "DA_VoidStaff",
+    "name": "Trượng Hư Vô",
+    "en_name": "Void Staff",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_RecurveBow",
+      "DA_Component_TearOfTheGoddess"
+    ],
+    "composition_names": [
+      "Cung Gỗ",
+      "Nước Mắt Nữ Thần"
+    ],
+    "statLine": "35% AP 15% AS 1 ManaRegen",
+    "desc": "Sát thương Kỹ Năng và Đòn Đánh sẽ gây 30% Cào Xé lên mục tiêu trong 5 giây. Hiệu ứng này không cộng dồn.\n\nCào Xé: Giảm Kháng Phép",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": "DA_VoidStaffRadiant",
+    "icon": "T_VoidStaff"
+  },
+  {
+    "apiName": "DA_VoidStaffRadiant",
+    "name": "Trượng Hư Vô Ánh Sáng",
+    "en_name": "Radiant Void Staff",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "75% AP 30% AS 2 ManaRegen",
+    "desc": "Sát thương từ Đòn Đánh và Kỹ Năng sẽ gây Cào Xé 30% lên mục tiêu cho đến hết giao tranh. Hiệu ứng này không cộng dồn.\n\nCào Xé: Giảm Kháng Phép",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Magic",
+      "Item.Equippable.Provides.Resource.Mana"
+    ],
+    "upgrade": null,
+    "icon": "T_VoidStaff"
+  },
+  {
+    "apiName": "DA_WarmogsArmor",
+    "name": "Giáp Máu Warmog",
+    "en_name": "Warmog's Armor",
+    "category": "craftable",
+    "unique": false,
+    "composition": [
+      "DA_Component_GiantsBelt",
+      "DA_Component_GiantsBelt"
+    ],
+    "composition_names": [
+      "Đai Khổng Lồ",
+      "Đai Khổng Lồ"
+    ],
+    "statLine": "550 Health",
+    "desc": "Nhận 18% Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": "DA_WarmogsArmorRadiant",
+    "icon": "T_WarmogsArmor"
+  },
+  {
+    "apiName": "DA_WarmogsArmorRadiant",
+    "name": "Giáp Máu Warmog Ánh Sáng",
+    "en_name": "Radiant Warmog's Armor",
+    "category": "radiant",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "1300 Health",
+    "desc": "Nhận 36% Máu tối đa.",
+    "associatedTraits": [],
+    "tags": [
+      "Radiant",
+      "Item.Equippable.Item.Radiant",
+      "Item.Equippable.Category.Tank"
+    ],
+    "upgrade": null,
+    "icon": "T_WarmogsArmor"
+  },
+  {
+    "apiName": "DA_Bard19_UniqueItem",
+    "name": "Tù Và Lữ Khách Của Bard",
+    "en_name": "Bard's Horn of the Traveler",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Đổi Kỹ Năng của Bard thành kỹ năng triệu hồi tinh linh chuông mà bạn có thể bán để nhận XP. Kỹ Năng này tốn thêm 130 Năng Lượng để thi triển.\n\nChỉ Bard mới có thể giữ trang bị này. Đưa Bard về hàng chờ để gỡ bỏ trang bị! Tạm thời ngừng hoạt động trong các vòng đấu với quái và sau khi thi triển trong giai đoạn bù giờ.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Set19.BardUnique",
+      "Item.Equippable.CantReforge",
+      "Item.Equippable.SlamminExclude"
+    ],
+    "upgrade": null,
+    "icon": "T_Bard19_UniqueItemIcon"
+  },
+  {
+    "apiName": "TFT19_MundoUnique_Contract",
+    "name": "Hợp Đồng Thu Âm Của Dr. Mundo",
+    "en_name": "Dr. Mundo's Record Contract",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Sử dụng lên một tướng để ký hợp đồng cho họ làm Nghệ Sĩ Thu Âm. Họ nhận 5% Khuếch Đại Sát Thương và điểm hạ gục của họ trao cho Dr. Mundo Máu vĩnh viễn.\n\nKhông thể sử dụng lên tướng đang trong giao tranh.\nĐưa tướng về hàng chờ hoặc bán tướng để hủy hợp đồng!",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Consumable",
+      "Item.Equippable.CantBeCombined",
+      "Item.Equippable.CantReforge"
+    ],
+    "upgrade": null,
+    "icon": "T_DrMundoUnique_ContractIcon"
+  },
+  {
+    "apiName": "DA_Arcanist19_Emblem",
+    "name": "Ấn Pháp Sư",
+    "en_name": "Arcanist Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_FryingPan",
+      "DA_Component_NeedlesslyLargeRod"
+    ],
+    "composition_names": [
+      "Chảo Vàng",
+      "Gậy Quá Khổ"
+    ],
+    "statLine": "25% AP",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Pháp Sư.\n\nNhận 10 Năng Lượng khi hạ gục kẻ địch.",
+    "associatedTraits": [
+      "DA_Arcanist19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem"
+    ],
+    "upgrade": null,
+    "icon": "T_Arcanist19_Emblem"
+  },
+  {
+    "apiName": "DA_Bodyguard19_Emblem",
+    "name": "Ấn Vệ Sĩ",
+    "en_name": "Bodyguard Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_FryingPan",
+      "DA_Component_ChainVest"
+    ],
+    "composition_names": [
+      "Chảo Vàng",
+      "Giáp Lưới"
+    ],
+    "statLine": "30 Armor 30 MR",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Vệ Sĩ.\n\nNhận Sức Mạnh Công Kích bằng 20% tổng Giáp và Sức Mạnh Phép Thuật bằng 20% tổng Kháng Phép.",
+    "associatedTraits": [
+      "DA_Bodyguard19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem",
+      "Item.Equippable.WeStickTogetherBanned"
+    ],
+    "upgrade": null,
+    "icon": "T_Bodyguard_Emblem"
+  },
+  {
+    "apiName": "DA_Choreographer19_Emblem",
+    "name": "Ấn Biên Đạo",
+    "en_name": "Choreographer Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "200 Health 1 ManaRegen",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Biên Đạo và thêm hiệu ứng dựa trên việc họ được xếp ở 2 hàng trước hay 2 hàng sau.\n\nTrước: Tăng 25% lượng hồi máu và lá chắn.\n\nSau: Nhận 20% Tốc Độ Đánh và thêm tốc độ di chuyển.\n\nĐộc Nhất - không thể chế tạo.",
+    "associatedTraits": [
+      "DA_Choreographer19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Emblem.Elusive"
+    ],
+    "upgrade": null,
+    "icon": "T_Choreographer19_Emblem"
+  },
+  {
+    "apiName": "DA_DemonVision19_Emblem",
+    "name": "Ấn Rock",
+    "en_name": "Rock Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_Spatula",
+      "DA_Component_SparringGloves"
+    ],
+    "composition_names": [
+      "Xẻng Vàng",
+      "Găng Đấu Tập"
+    ],
+    "statLine": "250 Health 15% AS 20% CritChance",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Rock.",
+    "associatedTraits": [
+      "DA_DemonVision19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem"
+    ],
+    "upgrade": null,
+    "icon": "T_DemonVision19_Emblem"
+  },
+  {
+    "apiName": "DA_Frontman19_Emblem",
+    "name": "Ấn Hát Chính",
+    "en_name": "Frontman Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_FryingPan",
+      "DA_Component_GiantsBelt"
+    ],
+    "composition_names": [
+      "Chảo Vàng",
+      "Đai Khổng Lồ"
+    ],
+    "statLine": "200 Health",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Hát Chính.\n\nMỗi 5 giây, đòn đánh tiếp theo gây sát thương phép bằng 12% Máu tối đa của chủ sở hữu.",
+    "associatedTraits": [
+      "DA_Frontman19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem",
+      "Item.Equippable.WeStickTogetherBanned"
+    ],
+    "upgrade": null,
+    "icon": "T_Frontman19_Emblem"
+  },
+  {
+    "apiName": "DA_GlitterBomb19_Emblem",
+    "name": "Ấn Hyperpop",
+    "en_name": "Hyperpop Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "250 Health 20% AS",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Hyperpop.\n\nĐộc Nhất - không thể chế tạo.",
+    "associatedTraits": [
+      "DA_GlitterBomb19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Emblem.Elusive"
+    ],
+    "upgrade": null,
+    "icon": "T_Hyperpop19_Emblem"
+  },
+  {
+    "apiName": "DA_Heartsteel19_Emblem",
+    "name": "Ấn Heartsteel",
+    "en_name": "Heartsteel Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_Spatula",
+      "DA_Component_ChainVest"
+    ],
+    "composition_names": [
+      "Xẻng Vàng",
+      "Giáp Lưới"
+    ],
+    "statLine": "20 Armor 20 MR 15% AD 15% AP",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Heartsteel.\n\nHiệu Ứng Bias: Nhận thêm 125% mọi hiệu ứng thưởng của Heartsteel.",
+    "associatedTraits": [
+      "DA_Heartsteel19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem",
+      "Item.Equippable.Item.Set19.HeartsteelEmblem"
+    ],
+    "upgrade": null,
+    "icon": "T_Heartsteel19_Emblem"
+  },
+  {
+    "apiName": "DA_Heartsteel19_PrismaticQuestItem",
+    "name": "Nhiệm Vụ Kim Cương Heartsteel",
+    "en_name": "Heartsteel Prismatic Quest",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Giúp các thành viên Heartsteel chuẩn bị cho màn tái xuất tiếp theo!",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Set19.PrismaticQuestItem",
+      "Item.Equippable.RemovedOnBench"
+    ],
+    "upgrade": null,
+    "icon": "T_Heartsteel19_Emblem"
+  },
+  {
+    "apiName": "TFT19_Heartsteel19_Selector1",
+    "name": "Bộ Chọn Bias #1",
+    "en_name": "Bias Selector #1",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Dùng lên một tướng Heartsteel để chọn tướng đó làm Bias và cường hóa Kỹ Năng của tướng đó.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.CantBeCombined",
+      "Item.Equippable.CantReforge",
+      "Item.Equippable.Reusable"
+    ],
+    "upgrade": null,
+    "icon": "T_Heartsteel19_Selector1"
+  },
+  {
+    "apiName": "TFT19_Heartsteel19_Selector2",
+    "name": "Bộ Chọn Bias #2",
+    "en_name": "Bias Selector #2",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Dùng lên một thành viên Heartsteel khác để cường hóa Kỹ Năng của tướng đó.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.CantBeCombined",
+      "Item.Equippable.CantReforge",
+      "Item.Equippable.Reusable"
+    ],
+    "upgrade": null,
+    "icon": "T_Heartsteel19_Selector2"
+  },
+  {
+    "apiName": "DA_Heavenscale19_DangerousItem",
+    "name": "Cuộn Quái Thú",
+    "en_name": "Scroll of The Beast",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "20% AD 20% AP 15% Omnivamp 3 ManaRegen",
+    "desc": "Ngay lập tức nhận lượng XP bằng 20% Máu Người Chơi của bạn ( XP). Quái Thú Nuốt Chửng Mọi Bài Hát sẽ rình rập bạn trong phần còn lại của trận đấu. Nếu bạn thua 2 giao tranh người chơi liên tiếp, Quái Thú sẽ nuốt chửng BẠN!\n\nKhi bạn thắng giao tranh người chơi, nhận 4 XP, tăng lên 200 ở Cấp 10. Đạt Cấp 11 bằng cách nhận 999 XP để khai sáng Quái Thú và nhận lấy sức mạnh Thiên Cung.\n\nChỉ tướng Cổ Phong mới có thể trang bị vật phẩm này.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Set19.Heavenscale.DangerousItem",
+      "Item.Equippable.CantReforge"
+    ],
+    "upgrade": null,
+    "icon": "T_Guofeng19_BeastScroll_ItemIcon"
+  },
+  {
+    "apiName": "DA_Heavenscale19_HeavenlyPrayer",
+    "name": "Cuộn Thỉnh Nguyện Thiên Giới",
+    "en_name": "Scroll of Heavenly Prayer",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Mỗi vòng: mang 1 trang bị đề xuất ngẫu nhiên.\n\nChỉ tướng Cổ Phong mới có thể trang bị vật phẩm này.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Set19.Heavenscale.SafeItem",
+      "Item.Equippable.CantReforge"
+    ],
+    "upgrade": null,
+    "icon": "T_Guofeng19_HeavenlyScroll_ItemIcon"
+  },
+  {
+    "apiName": "DA_Hitmaker19_Emblem",
+    "name": "Ấn Hitmaker",
+    "en_name": "Hitmaker Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_FryingPan",
+      "DA_Component_BFSword"
+    ],
+    "composition_names": [
+      "Chảo Vàng",
+      "Kiếm B.F."
+    ],
+    "statLine": "25% AD",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Hitmaker.\n\nTrở thành 1 Tai To Mặt Lớn nữa.",
+    "associatedTraits": [
+      "DA_Hitmaker19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem"
+    ],
+    "upgrade": null,
+    "icon": "T_Hitmaker19_Emblem"
+  },
+  {
+    "apiName": "DA_IllBeats19_Emblem",
+    "name": "Ấn IllBeats",
+    "en_name": "IllBeats Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_Spatula",
+      "DA_Component_GiantsBelt"
+    ],
+    "composition_names": [
+      "Xẻng Vàng",
+      "Đai Khổng Lồ"
+    ],
+    "statLine": "300 Health 20% AS",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Illbeats.",
+    "associatedTraits": [
+      "DA_Illbeats19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem"
+    ],
+    "upgrade": null,
+    "icon": "T_IllBeats19_Emblem"
+  },
+  {
+    "apiName": "DA_IonicSpark19_Emblem",
+    "name": "Ấn Ionic Spark",
+    "en_name": "Ionic Spark Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_Spatula",
+      "DA_Component_NegatronCloak"
+    ],
+    "composition_names": [
+      "Xẻng Vàng",
+      "Áo Choàng Bạc"
+    ],
+    "statLine": "20 Armor 20 MR 20% AS",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Ionic Spark.",
+    "associatedTraits": [
+      "DA_IonicSpark19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem",
+      "Item.Equippable.Item.Set19.IonicSparkEmblem"
+    ],
+    "upgrade": null,
+    "icon": "T_IonicSpark19_Emblem"
+  },
+  {
+    "apiName": "DA_IonicSpark19_PrismaticQuestItem",
+    "name": "Nhiệm Vụ Kim Cương Ionic Spark",
+    "en_name": "Ionic Spark Prismatic Quest",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Hãy trở thành fan số 1 của Ionic Spark!",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Set19.PrismaticQuestItem",
+      "Item.Equippable.RemovedOnBench"
+    ],
+    "upgrade": null,
+    "icon": "T_IonicSpark19_PrismaticQuest_Icon"
+  },
+  {
+    "apiName": "DA_Jazz19_Emblem",
+    "name": "Ấn Jazz",
+    "en_name": "Jazz Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "100 Health 10% AS",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Jazz.\n\nĐộc Nhất - không thể chế tạo.",
+    "associatedTraits": [
+      "DA_Jazz19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Emblem.Elusive"
+    ],
+    "upgrade": null,
+    "icon": "T_Jazz19_Emblem"
+  },
+  {
+    "apiName": "DA_Juggernaut19_Emblem",
+    "name": "Ấn Dũng Sĩ",
+    "en_name": "Juggernaut Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "250 Health",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Dũng Sĩ và trở nên không thể cản phá. \n\nHọ cũng nhận 5% Khuếch Đại Sát Thương với mỗi 1.000 Máu tối đa.\n\nĐộc Nhất - không thể chế tạo.",
+    "associatedTraits": [
+      "DA_Juggernaut19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Emblem.Elusive",
+      "Item.Equippable.WeStickTogetherBanned"
+    ],
+    "upgrade": null,
+    "icon": "T_Juggernaut19_Emblem"
+  },
+  {
+    "apiName": "DA_KDA19_Emblem",
+    "name": "Ấn K/DA",
+    "en_name": "K/DA Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_Spatula",
+      "DA_Component_NeedlesslyLargeRod"
+    ],
+    "composition_names": [
+      "Xẻng Vàng",
+      "Gậy Quá Khổ"
+    ],
+    "statLine": "100 Health 10% AD 10% AP",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ K/DA.",
+    "associatedTraits": [
+      "DA_KDA19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem",
+      "Item.Equippable.Item.Set19.KDAEmblem"
+    ],
+    "upgrade": null,
+    "icon": "T_KDA19_Emblem"
+  },
+  {
+    "apiName": "DA_KDA19_PrismaticQuestItem",
+    "name": "Nhiệm Vụ Kim Cương KDA",
+    "en_name": "KDA Prismatic Quest",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Đạt 21 cấp sao K/DA!",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Set19.PrismaticQuestItem",
+      "Item.Equippable.RemovedOnBench"
+    ],
+    "upgrade": null,
+    "icon": "T_KDA19_Emblem"
+  },
+  {
+    "apiName": "DA_Manager19_Emblem",
+    "name": "Ấn Quản Lý",
+    "en_name": "Manager Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "250 Health 2 Mana",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Quản Lý.\n\nKhi thi triển, trao cho đồng minh ở Ô Hào Quang 20% lượng Năng Lượng tiêu hao.\n\nĐộc Nhất - không thể chế tạo.",
+    "associatedTraits": [
+      "DA_Manager19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Emblem.Elusive"
+    ],
+    "upgrade": null,
+    "icon": "T_Manager19_Emblem"
+  },
+  {
+    "apiName": "DA_Mosher19_Emblem",
+    "name": "Ấn Đồ Tể",
+    "en_name": "Slayer Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_FryingPan",
+      "DA_Component_NegatronCloak"
+    ],
+    "composition_names": [
+      "Chảo Vàng",
+      "Áo Choàng Bạc"
+    ],
+    "statLine": "20 Armor 20 MR 15% AS",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Đồ Tể.\n\nGây thêm tối đa 40% sát thương lên kẻ địch dựa trên lượng Máu đã mất của chúng.",
+    "associatedTraits": [
+      "DA_Mosher19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem"
+    ],
+    "upgrade": null,
+    "icon": "T_Slayer19_Emblem"
+  },
+  {
+    "apiName": "DA_Oceansong19_Emblem",
+    "name": "Ấn Beach Pop",
+    "en_name": "Beach Pop Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_Spatula",
+      "DA_Component_TearOfTheGoddess"
+    ],
+    "composition_names": [
+      "Xẻng Vàng",
+      "Nước Mắt Nữ Thần"
+    ],
+    "statLine": "250 Health 2 ManaRegen",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Beach Pop.",
+    "associatedTraits": [
+      "DA_OceanSong19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem"
+    ],
+    "upgrade": null,
+    "icon": "T_Oceansong19_Emblem"
+  },
+  {
+    "apiName": "DA_Pentakill19_Emblem",
+    "name": "Ấn Pentakill",
+    "en_name": "Pentakill Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_Spatula",
+      "DA_Component_BFSword"
+    ],
+    "composition_names": [
+      "Xẻng Vàng",
+      "Kiếm B.F."
+    ],
+    "statLine": "250 Health 15% AD 15% AP",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Pentakill.",
+    "associatedTraits": [
+      "DA_Pentakill19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem",
+      "Item.Equippable.Item.Set19.PentakillEmblem"
+    ],
+    "upgrade": null,
+    "icon": "T_Pentakill_Emblem"
+  },
+  {
+    "apiName": "DA_Pentakill19_PrismaticQuestItem",
+    "name": "Nhiệm Vụ Kim Cương Pentakill",
+    "en_name": "Pentakill Prismatic Quest",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Đạt một Pentakill!",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Set19.PrismaticQuestItem",
+      "Item.Equippable.RemovedOnBench"
+    ],
+    "upgrade": null,
+    "icon": "T_TraitIcon_19_Pentakill"
+  },
+  {
+    "apiName": "TFT_Emblem_CHANGEME",
+    "name": "Ấn Phi Thường",
+    "en_name": "Prodigy Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_FryingPan",
+      "DA_Component_TearOfTheGoddess"
+    ],
+    "composition_names": [
+      "Chảo Vàng",
+      "Nước Mắt Nữ Thần"
+    ],
+    "statLine": "150 Health 1 ManaRegen",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Phi Thường.\n\nKhi thi triển kỹ năng, nhận 1% Máu tối đa với mỗi 10 Năng Lượng đã tiêu hao.",
+    "associatedTraits": [
+      "DA_Prodigy19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem"
+    ],
+    "upgrade": null,
+    "icon": "T_Prodigy19_Emblem"
+  },
+  {
+    "apiName": "DA_Renegade19_Emblem",
+    "name": "Ấn Ngoại Đạo",
+    "en_name": "Renegade Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_FryingPan",
+      "DA_Component_SparringGloves"
+    ],
+    "composition_names": [
+      "Chảo Vàng",
+      "Găng Đấu Tập"
+    ],
+    "statLine": "20% CritChance",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Ngoại Đạo.\n\nĐòn Chí Mạng có 50% tỉ lệ gây 40% Sát Thương Chí Mạng cộng thêm.",
+    "associatedTraits": [
+      "DA_Renegade19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem"
+    ],
+    "upgrade": null,
+    "icon": "T_Renegade_Emblem"
+  },
+  {
+    "apiName": "DA_Swiftstriker19_Emblem",
+    "name": "Ấn Tốc Kích",
+    "en_name": "Swiftstriker Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_FryingPan",
+      "DA_Component_RecurveBow"
+    ],
+    "composition_names": [
+      "Chảo Vàng",
+      "Cung Gỗ"
+    ],
+    "statLine": "20% AS",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Tốc Kích.\n\nĐòn đánh gây sát thương chuẩn cộng thêm.\n\nSát thương tăng theo Giai Đoạn.",
+    "associatedTraits": [
+      "DA_Swiftstriker19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem"
+    ],
+    "upgrade": null,
+    "icon": "T_Swiftstriker19_Emblem"
+  },
+  {
+    "apiName": "DA_TrueDamage19_Emblem",
+    "name": "Ấn True Damage",
+    "en_name": "True Damage Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "150 Health 10% AD 10% AP",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ True Damage.\n\nĐộc Nhất - không thể chế tạo.",
+    "associatedTraits": [
+      "DA_TrueDamage19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Emblem.Elusive",
+      "Item.Equippable.Item.Set19.TrueDamageEmblem"
+    ],
+    "upgrade": null,
+    "icon": "T_TrueDamage19_Emblem"
+  },
+  {
+    "apiName": "DA_TrueDamage19_PrismaticQuestItem",
+    "name": "Nhiệm Vụ Kim Cương True Damage",
+    "en_name": "True Damage Prismatic Quest",
+    "category": "other",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Viết 1 bản remix True Damage!",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Equippable.Item.Set19.PrismaticQuestItem",
+      "Item.Equippable.RemovedOnBench"
+    ],
+    "upgrade": null,
+    "icon": "T_TraitIcon_19_Truedamage"
+  },
+  {
+    "apiName": "DA_Virtuosos19_Emblem",
+    "name": "Ấn Cổ Điển",
+    "en_name": "Classical Emblem",
+    "category": "emblem",
+    "unique": false,
+    "composition": [
+      "DA_Component_Spatula",
+      "DA_Component_RecurveBow"
+    ],
+    "composition_names": [
+      "Xẻng Vàng",
+      "Cung Gỗ"
+    ],
+    "statLine": "20 Armor 20 MR 20% AS",
+    "desc": "Chủ sở hữu nhận thêm tộc/hệ Cổ Điển. Kẻ địch trúng Kỹ Năng của tướng này sẽ bị Mê Hoặc trong 3 giây.\n\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển.",
+    "associatedTraits": [
+      "DA_Virtuosos19"
+    ],
+    "tags": [
+      "Emblem",
+      "Item.Equippable.Item.Craftable",
+      "Item.Equippable.Item.Emblem"
+    ],
+    "upgrade": null,
+    "icon": "T_Virtuosos19_Emblem"
+  },
+  {
+    "apiName": "DA_Consumable_ChampionDuplicator",
+    "name": "Máy Sao Chép Tướng",
+    "en_name": "Champion Duplicator",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Use on a champion to create a 1-star copy on your bench.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_Consumable_ChampionDuplicator.png"
+  },
+  {
+    "apiName": "DA_Consumable_GoldenItemRemover",
+    "name": "Nam Châm Hoàng Kim",
+    "en_name": "Golden Item Remover",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Reusable Item Remover: unequip all items on a champion.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_Consumable_GoldenItemRemover.png"
+  },
+  {
+    "apiName": "DA_Consumable_ItemRemover",
+    "name": "Nam Châm Ma Thuật",
+    "en_name": "Item Remover",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Use on a champion to unequip all items onto your item bench.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_Consumable_ItemRemover.png"
+  },
+  {
+    "apiName": "DA_Consumable_LesserChampionDuplicator",
+    "name": "Máy Sao Chép Tướng Cỡ Nhỏ",
+    "en_name": "Lesser Champion Duplicator",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Use on a 3-cost or lower champion to create a 1-star copy on your bench.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_Consumable_LesserChampionDuplicator.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_GreaterEncore",
+    "name": "Encore",
+    "en_name": "Greater Encore",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark consumable bonus.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_GreaterEncore.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_LargeAPConsumable",
+    "name": "Ô Mix Lớn",
+    "en_name": "Large Mix-O",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark AP consumable.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_LargeAPConsumable.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_LargeASConsumable",
+    "name": "Chip Cá Mập Lớn",
+    "en_name": "Large Shark Chip",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark AS consumable.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_LargeASConsumable.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_LargeCritConsumable",
+    "name": "Túi Mù Purritos Lớn",
+    "en_name": "Large Purritos Bag",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark Crit consumable.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_LargeCritConsumable.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_LargeHPConsumable",
+    "name": "Cần Tây XÉ SỢI Lớn",
+    "en_name": "Large Shredded Celery",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark Health consumable.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_LargeHPConsumable.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_LesserEncore",
+    "name": "Encore Nhỏ",
+    "en_name": "Lesser Encore",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark consumable bonus.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_LesserEncore.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_SmallADConsumable",
+    "name": "Bùa Bất Khuất",
+    "en_name": "Indomitable Charm",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark AD consumable.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_SmallADConsumable.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_SmallAPConsumable",
+    "name": "Bùa Cuồng Nhiệt",
+    "en_name": "Fervor Charm",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark AP consumable.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_SmallAPConsumable.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_SmallASConsumable",
+    "name": "Bùa Sung Mãn",
+    "en_name": "Abundance Charm",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark AS consumable.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_SmallASConsumable.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_SmallCritConsumable",
+    "name": "Bùa May Mắn",
+    "en_name": "Lucky Charm",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark Crit consumable.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_SmallCritConsumable.png"
+  },
+  {
+    "apiName": "DA_IonicSpark19_SmallHPConsumable",
+    "name": "Bùa Hân Hoan",
+    "en_name": "Jubilant Charm",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Ionic Spark Health consumable.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_IonicSpark19_SmallHPConsumable.png"
+  },
+  {
+    "apiName": "DA_Reforger",
+    "name": "Búa Rèn",
+    "en_name": "Reforger",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Use on a champion to unequip and reforge all items into random items of the same tier.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "DA_Reforger.png"
+  },
+  {
+    "apiName": "TFT_Consumable_ChampionDuplicator_I",
+    "name": "Máy Sao Chép Tướng Tí Hon",
+    "en_name": "Tiny Champion Duplicator",
+    "category": "consumable",
+    "unique": false,
+    "composition": [],
+    "composition_names": [],
+    "statLine": "",
+    "desc": "Use on a 1-cost or 2-cost champion to create a 1-star copy on your bench.",
+    "associatedTraits": [],
+    "tags": [
+      "Item.Consumable"
+    ],
+    "upgrade": null,
+    "icon": "TFT_Consumable_ChampionDuplicator_I.png"
+  }
+]

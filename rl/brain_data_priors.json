@@ -1,0 +1,4233 @@
+{
+  "version": 1,
+  "comps_mapped": 22,
+  "real_matches_total": 107,
+  "lobby_winner_pts_total": 106,
+  "comp_data_priors": {
+    "beach_pop_arcanist_ap": {
+      "cluster_id": "430009",
+      "meta_avg": 4.588,
+      "meta_count": 19322,
+      "latest_trend_avg": 4.606,
+      "lv8_base_avg": 6.193,
+      "lv9_ceiling_avg": 3.663,
+      "difficulty": -0.077,
+      "ceiling_bonus": 0.84,
+      "trend_bonus": -0.269,
+      "real_n": 13,
+      "real_avg": 4.077,
+      "real_bayes_avg": 4.194,
+      "real_top4_rate": 0.615,
+      "real_top1_count": 0,
+      "real_bonus": 1.986,
+      "lobby_win_pts": 2,
+      "lobby_bonus": 1.2,
+      "total_prior_bonus": 3.757
+    },
+    "rock_trickshot_ad": {
+      "cluster_id": "430002",
+      "meta_avg": 4.341,
+      "meta_count": 92227,
+      "latest_trend_avg": 4.353,
+      "lv8_base_avg": 6.053,
+      "lv9_ceiling_avg": 3.538,
+      "difficulty": 0.042,
+      "ceiling_bonus": 1.404,
+      "trend_bonus": -0.189,
+      "real_n": 2,
+      "real_avg": 4.5,
+      "real_bayes_avg": 4.5,
+      "real_top4_rate": 0.5,
+      "real_top1_count": 0,
+      "real_bonus": 0.0,
+      "lobby_win_pts": 2,
+      "lobby_bonus": 1.2,
+      "total_prior_bonus": 2.415
+    },
+    "pentakill_juggernaut_bruiser": {
+      "cluster_id": "430025",
+      "meta_avg": 4.497,
+      "meta_count": 22899,
+      "latest_trend_avg": 4.447,
+      "lv8_base_avg": 5.965,
+      "lv9_ceiling_avg": 3.039,
+      "difficulty": -0.186,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": 0.76,
+      "real_n": 8,
+      "real_avg": 4.625,
+      "real_bayes_avg": 4.577,
+      "real_top4_rate": 0.5,
+      "real_top1_count": 0,
+      "real_bonus": -0.5,
+      "lobby_win_pts": 11,
+      "lobby_bonus": 3.0,
+      "total_prior_bonus": 6.76
+    },
+    "heartsteel_legendary_flex": {
+      "cluster_id": "430048",
+      "meta_avg": 5.103,
+      "meta_count": 13382,
+      "latest_trend_avg": 5.067,
+      "lv8_base_avg": 6.256,
+      "lv9_ceiling_avg": 3.626,
+      "difficulty": -0.203,
+      "ceiling_bonus": 1.007,
+      "trend_bonus": 0.536,
+      "real_n": 1,
+      "real_avg": 4.0,
+      "real_bayes_avg": 4.417,
+      "real_top4_rate": 1.0,
+      "real_top1_count": 0,
+      "real_bonus": 0.542,
+      "lobby_win_pts": 16,
+      "lobby_bonus": 3.0,
+      "total_prior_bonus": 5.085
+    },
+    "kda_choreographer_ahri": {
+      "cluster_id": "430001",
+      "meta_avg": 4.435,
+      "meta_count": 106303,
+      "latest_trend_avg": 4.472,
+      "lv8_base_avg": 5.775,
+      "lv9_ceiling_avg": 2.405,
+      "difficulty": -0.001,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": -0.565,
+      "real_n": 17,
+      "real_avg": 4.471,
+      "real_bayes_avg": 4.477,
+      "real_top4_rate": 0.588,
+      "real_top1_count": 2,
+      "real_bonus": 1.748,
+      "lobby_win_pts": 7,
+      "lobby_bonus": 3.0,
+      "total_prior_bonus": 7.683
+    },
+    "ionic_spark_jinx_carry": {
+      "cluster_id": "430028",
+      "meta_avg": 4.593,
+      "meta_count": 27523,
+      "latest_trend_avg": 4.559,
+      "lv8_base_avg": 6.222,
+      "lv9_ceiling_avg": 3.552,
+      "difficulty": -0.173,
+      "ceiling_bonus": 1.342,
+      "trend_bonus": 0.504,
+      "real_n": 5,
+      "real_avg": 5.6,
+      "real_bayes_avg": 5.05,
+      "real_top4_rate": 0.4,
+      "real_top1_count": 0,
+      "real_bonus": -3.575,
+      "lobby_win_pts": 11,
+      "lobby_bonus": 3.0,
+      "total_prior_bonus": 1.27
+    },
+    "true_damage_akali_yasuo": {
+      "cluster_id": "430052",
+      "meta_avg": 4.791,
+      "meta_count": 15595,
+      "latest_trend_avg": 4.807,
+      "lv8_base_avg": 4.279,
+      "lv9_ceiling_avg": 2.174,
+      "difficulty": -0.038,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": -0.24,
+      "real_n": 6,
+      "real_avg": 4.5,
+      "real_bayes_avg": 4.5,
+      "real_top4_rate": 0.333,
+      "real_top1_count": 0,
+      "real_bonus": 0.0,
+      "lobby_win_pts": 6,
+      "lobby_bonus": 3.0,
+      "total_prior_bonus": 6.26
+    },
+    "classical_jhin_vladimir": {
+      "cluster_id": "430000",
+      "meta_avg": 4.332,
+      "meta_count": 106547,
+      "latest_trend_avg": 4.327,
+      "lv8_base_avg": 6.026,
+      "lv9_ceiling_avg": 2.589,
+      "difficulty": -0.093,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": 0.08,
+      "real_n": 3,
+      "real_avg": 5.333,
+      "real_bayes_avg": 4.812,
+      "real_top4_rate": 0.333,
+      "real_top1_count": 0,
+      "real_bonus": -2.031,
+      "lobby_win_pts": 9,
+      "lobby_bonus": 3.0,
+      "total_prior_bonus": 4.549
+    },
+    "gufeng_xayah_leesin": {
+      "cluster_id": "430022",
+      "meta_avg": 4.553,
+      "meta_count": 20102,
+      "latest_trend_avg": 4.511,
+      "lv8_base_avg": 6.253,
+      "lv9_ceiling_avg": 3.491,
+      "difficulty": -0.078,
+      "ceiling_bonus": 1.617,
+      "trend_bonus": 0.638,
+      "real_n": 3,
+      "real_avg": 3.0,
+      "real_bayes_avg": 3.938,
+      "real_top4_rate": 1.0,
+      "real_top1_count": 0,
+      "real_bonus": 3.656,
+      "lobby_win_pts": 4,
+      "lobby_bonus": 2.4,
+      "total_prior_bonus": 8.311
+    },
+    "illbeats_draven_yuumi": {
+      "cluster_id": "430005",
+      "meta_avg": 4.418,
+      "meta_count": 16729,
+      "latest_trend_avg": 4.467,
+      "lv8_base_avg": 6.073,
+      "lv9_ceiling_avg": 3.396,
+      "difficulty": -0.037,
+      "ceiling_bonus": 2.043,
+      "trend_bonus": -0.739,
+      "real_n": 2,
+      "real_avg": 3.5,
+      "real_bayes_avg": 4.214,
+      "real_top4_rate": 1.0,
+      "real_top1_count": 0,
+      "real_bonus": 1.857,
+      "lobby_win_pts": 4,
+      "lobby_bonus": 2.4,
+      "total_prior_bonus": 5.561
+    },
+    "hyperpop_teemo_tristana": {
+      "cluster_id": "430012",
+      "meta_avg": 4.41,
+      "meta_count": 40647,
+      "latest_trend_avg": 4.431,
+      "lv8_base_avg": 4.662,
+      "lv9_ceiling_avg": 1.592,
+      "difficulty": -0.153,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": -0.317,
+      "real_n": 6,
+      "real_avg": 5.833,
+      "real_bayes_avg": 5.227,
+      "real_top4_rate": 0.167,
+      "real_top1_count": 0,
+      "real_bonus": -4.727,
+      "lobby_win_pts": 15,
+      "lobby_bonus": 3.0,
+      "total_prior_bonus": 1.456
+    },
+    "jazz_smeech_bard_reroll": {
+      "cluster_id": "430053",
+      "meta_avg": 4.66,
+      "meta_count": 69356,
+      "latest_trend_avg": 4.698,
+      "lv8_base_avg": 6.648,
+      "lv9_ceiling_avg": 3.575,
+      "difficulty": 0.079,
+      "ceiling_bonus": 1.237,
+      "trend_bonus": -0.564,
+      "real_n": 0,
+      "real_avg": null,
+      "real_bayes_avg": null,
+      "real_top4_rate": null,
+      "real_top1_count": 0,
+      "real_bonus": 0.0,
+      "lobby_win_pts": 2,
+      "lobby_bonus": 1.2,
+      "total_prior_bonus": 1.874
+    },
+    "boyband_rakan_choreographer": {
+      "cluster_id": "430050",
+      "meta_avg": 5.232,
+      "meta_count": 2510,
+      "latest_trend_avg": 5.213,
+      "lv8_base_avg": 6.159,
+      "lv9_ceiling_avg": 3.09,
+      "difficulty": 0.008,
+      "ceiling_bonus": 3.421,
+      "trend_bonus": 0.29,
+      "real_n": 0,
+      "real_avg": null,
+      "real_bayes_avg": null,
+      "real_top4_rate": null,
+      "real_top1_count": 0,
+      "real_bonus": 0.0,
+      "lobby_win_pts": 0,
+      "lobby_bonus": 0.0,
+      "total_prior_bonus": 3.711
+    },
+    "producer_sona_collab_flex": {
+      "cluster_id": "430022",
+      "meta_avg": 4.553,
+      "meta_count": 20102,
+      "latest_trend_avg": 4.511,
+      "lv8_base_avg": 6.253,
+      "lv9_ceiling_avg": 3.491,
+      "difficulty": -0.078,
+      "ceiling_bonus": 1.617,
+      "trend_bonus": 0.638,
+      "real_n": 1,
+      "real_avg": 7.0,
+      "real_bayes_avg": 4.917,
+      "real_top4_rate": 0.0,
+      "real_top1_count": 0,
+      "real_bonus": -2.708,
+      "lobby_win_pts": 0,
+      "lobby_bonus": 0.0,
+      "total_prior_bonus": -0.453
+    },
+    "8bit_hitmaker_missfortune": {
+      "cluster_id": "430040",
+      "meta_avg": 4.741,
+      "meta_count": 10742,
+      "latest_trend_avg": 4.708,
+      "lv8_base_avg": 5.971,
+      "lv9_ceiling_avg": 3.508,
+      "difficulty": -0.086,
+      "ceiling_bonus": 1.539,
+      "trend_bonus": 0.484,
+      "real_n": 1,
+      "real_avg": 3.0,
+      "real_bayes_avg": 4.25,
+      "real_top4_rate": 1.0,
+      "real_top1_count": 0,
+      "real_bonus": 1.625,
+      "lobby_win_pts": 0,
+      "lobby_bonus": 0.0,
+      "total_prior_bonus": 3.647
+    },
+    "edm_juggernaut_vi_jax": {
+      "cluster_id": "430053",
+      "meta_avg": 4.66,
+      "meta_count": 69356,
+      "latest_trend_avg": 4.698,
+      "lv8_base_avg": 6.648,
+      "lv9_ceiling_avg": 3.575,
+      "difficulty": 0.079,
+      "ceiling_bonus": 1.237,
+      "trend_bonus": -0.564,
+      "real_n": 0,
+      "real_avg": null,
+      "real_bayes_avg": null,
+      "real_top4_rate": null,
+      "real_top1_count": 0,
+      "real_bonus": 0.0,
+      "lobby_win_pts": 0,
+      "lobby_bonus": 0.0,
+      "total_prior_bonus": 0.674
+    },
+    "slayer_yone_yasuo_carry": {
+      "cluster_id": "430004",
+      "meta_avg": 4.422,
+      "meta_count": 16828,
+      "latest_trend_avg": 4.392,
+      "lv8_base_avg": 3.032,
+      "lv9_ceiling_avg": 1.844,
+      "difficulty": -0.11,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": 0.444,
+      "real_n": 14,
+      "real_avg": 3.429,
+      "real_bayes_avg": 3.711,
+      "real_top4_rate": 0.714,
+      "real_top1_count": 1,
+      "real_bonus": 5.932,
+      "lobby_win_pts": 2,
+      "lobby_bonus": 1.2,
+      "total_prior_bonus": 9.5
+    },
+    "swiftstriker_kayle_jazz": {
+      "cluster_id": "430008",
+      "meta_avg": 4.265,
+      "meta_count": 62462,
+      "latest_trend_avg": 4.265,
+      "lv8_base_avg": 5.7,
+      "lv9_ceiling_avg": 3.042,
+      "difficulty": 0.017,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": 0.0,
+      "real_n": 1,
+      "real_avg": 6.0,
+      "real_bayes_avg": 4.75,
+      "real_top4_rate": 0.0,
+      "real_top1_count": 0,
+      "real_bonus": -1.625,
+      "lobby_win_pts": 0,
+      "lobby_bonus": 0.0,
+      "total_prior_bonus": 1.875
+    },
+    "juggernaut_ashe_beachpop": {
+      "cluster_id": "430015",
+      "meta_avg": 4.271,
+      "meta_count": 21667,
+      "latest_trend_avg": 4.254,
+      "lv8_base_avg": 3.345,
+      "lv9_ceiling_avg": 2.081,
+      "difficulty": -0.101,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": 0.245,
+      "real_n": 5,
+      "real_avg": 6.8,
+      "real_bayes_avg": 5.65,
+      "real_top4_rate": 0.2,
+      "real_top1_count": 0,
+      "real_bonus": -6.0,
+      "lobby_win_pts": 3,
+      "lobby_bonus": 1.8,
+      "total_prior_bonus": -0.455
+    },
+    "bodyguard_jax_reroll": {
+      "cluster_id": "430010",
+      "meta_avg": 4.273,
+      "meta_count": 48747,
+      "latest_trend_avg": 4.227,
+      "lv8_base_avg": 3.307,
+      "lv9_ceiling_avg": 1.42,
+      "difficulty": 0.033,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": 0.693,
+      "real_n": 6,
+      "real_avg": 4.5,
+      "real_bayes_avg": 4.5,
+      "real_top4_rate": 0.5,
+      "real_top1_count": 0,
+      "real_bonus": 0.0,
+      "lobby_win_pts": 6,
+      "lobby_bonus": 3.0,
+      "total_prior_bonus": 7.193
+    },
+    "renegade_qiyana_reroll": {
+      "cluster_id": "430037",
+      "meta_avg": 4.367,
+      "meta_count": 45126,
+      "latest_trend_avg": 4.357,
+      "lv8_base_avg": 3.438,
+      "lv9_ceiling_avg": 1.793,
+      "difficulty": 0.038,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": 0.14,
+      "real_n": 10,
+      "real_avg": 4.0,
+      "real_bayes_avg": 4.167,
+      "real_top4_rate": 0.7,
+      "real_top1_count": 0,
+      "real_bonus": 2.167,
+      "lobby_win_pts": 2,
+      "lobby_bonus": 1.2,
+      "total_prior_bonus": 7.007
+    },
+    "renegade_aurora_alistar": {
+      "cluster_id": "430044",
+      "meta_avg": 4.393,
+      "meta_count": 52272,
+      "latest_trend_avg": 4.39,
+      "lv8_base_avg": 5.505,
+      "lv9_ceiling_avg": 2.666,
+      "difficulty": 0.158,
+      "ceiling_bonus": 3.5,
+      "trend_bonus": 0.051,
+      "real_n": 3,
+      "real_avg": 4.667,
+      "real_bayes_avg": 4.562,
+      "real_top4_rate": 0.667,
+      "real_top1_count": 0,
+      "real_bonus": -0.406,
+      "lobby_win_pts": 4,
+      "lobby_bonus": 2.4,
+      "total_prior_bonus": 5.545
+    }
+  },
+  "comp_flex_variants": {
+    "beach_pop_arcanist_ap": {
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 111,
+        "avg8": null,
+        "avg9": 2.441,
+        "delta8": 0.0,
+        "delta9": 1.57,
+        "p8": 0.0,
+        "p9": 0.0217,
+        "best_delta": 1.57,
+        "emblem_rate": 0.423
+      },
+      "Pyke": {
+        "unit": "Pyke",
+        "cost": 5,
+        "count": 5172,
+        "avg8": 6.308,
+        "avg9": 4.009,
+        "delta8": -0.114,
+        "delta9": 0.002,
+        "p8": 0.4402,
+        "p9": 0.6742,
+        "best_delta": 0.002,
+        "emblem_rate": 0.75
+      },
+      "Aurora": {
+        "unit": "Aurora",
+        "cost": 4,
+        "count": 235,
+        "avg8": null,
+        "avg9": 3.69,
+        "delta8": 0.0,
+        "delta9": 0.321,
+        "p8": 0.009,
+        "p9": 0.039,
+        "best_delta": 0.321,
+        "emblem_rate": 0.0
+      },
+      "Yorick": {
+        "unit": "Yorick",
+        "cost": 4,
+        "count": 229,
+        "avg8": 5.907,
+        "avg9": null,
+        "delta8": 0.287,
+        "delta9": 0.0,
+        "p8": 0.0494,
+        "p9": 0.007,
+        "best_delta": 0.287,
+        "emblem_rate": 0.0
+      }
+    },
+    "rock_trickshot_ad": {
+      "Yorick": {
+        "unit": "Yorick",
+        "cost": 4,
+        "count": 67688,
+        "avg8": 6.038,
+        "avg9": 3.717,
+        "delta8": 0.014,
+        "delta9": 0.004,
+        "p8": 0.9773,
+        "p9": 0.9831,
+        "best_delta": 0.014,
+        "emblem_rate": 0.859
+      },
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 1662,
+        "avg8": null,
+        "avg9": 2.987,
+        "delta8": 0.0,
+        "delta9": 0.734,
+        "p8": 0.0,
+        "p9": 0.0399,
+        "best_delta": 0.734,
+        "emblem_rate": 0.897
+      },
+      "Vi": {
+        "unit": "Vi",
+        "cost": 5,
+        "count": 866,
+        "avg8": null,
+        "avg9": 3.169,
+        "delta8": 0.0,
+        "delta9": 0.552,
+        "p8": 0.0,
+        "p9": 0.0208,
+        "best_delta": 0.552,
+        "emblem_rate": 0.307
+      }
+    },
+    "pentakill_juggernaut_bruiser": {
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 258,
+        "avg8": null,
+        "avg9": 2.527,
+        "delta8": 0.0,
+        "delta9": 1.227,
+        "p8": 0.0,
+        "p9": 0.048,
+        "best_delta": 1.227,
+        "emblem_rate": 0.0
+      },
+      "Locke": {
+        "unit": "Locke",
+        "cost": 4,
+        "count": 7389,
+        "avg8": 5.887,
+        "avg9": 3.78,
+        "delta8": 0.078,
+        "delta9": -0.026,
+        "p8": 0.6861,
+        "p9": 0.6896,
+        "best_delta": 0.078,
+        "emblem_rate": 0.487
+      },
+      "Nunu & Willump": {
+        "unit": "Nunu & Willump",
+        "cost": 5,
+        "count": 638,
+        "avg8": null,
+        "avg9": 3.345,
+        "delta8": 0.0,
+        "delta9": 0.409,
+        "p8": 0.0076,
+        "p9": 0.111,
+        "best_delta": 0.409,
+        "emblem_rate": 0.781
+      },
+      "Nidalee": {
+        "unit": "Nidalee",
+        "cost": 5,
+        "count": 620,
+        "avg8": null,
+        "avg9": 3.487,
+        "delta8": 0.0,
+        "delta9": 0.268,
+        "p8": 0.0048,
+        "p9": 0.1104,
+        "best_delta": 0.268,
+        "emblem_rate": 0.574
+      },
+      "Vayne": {
+        "unit": "Vayne",
+        "cost": 4,
+        "count": 168,
+        "avg8": 5.779,
+        "avg9": 4.275,
+        "delta8": 0.186,
+        "delta9": -0.52,
+        "p8": 0.0144,
+        "p9": 0.0169,
+        "best_delta": 0.186,
+        "emblem_rate": 0.0
+      }
+    },
+    "heartsteel_legendary_flex": {
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 100,
+        "avg8": null,
+        "avg9": 3.16,
+        "delta8": 0.0,
+        "delta9": 1.049,
+        "p8": 0.0,
+        "p9": 0.0298,
+        "best_delta": 1.049,
+        "emblem_rate": 0.0
+      },
+      "Nunu & Willump": {
+        "unit": "Nunu & Willump",
+        "cost": 5,
+        "count": 487,
+        "avg8": 5.582,
+        "avg9": 3.626,
+        "delta8": 0.674,
+        "delta9": 0.583,
+        "p8": 0.0215,
+        "p9": 0.1252,
+        "best_delta": 0.674,
+        "emblem_rate": 0.0
+      },
+      "Shyvana": {
+        "unit": "Shyvana",
+        "cost": 4,
+        "count": 280,
+        "avg8": 5.914,
+        "avg9": 4.128,
+        "delta8": 0.342,
+        "delta9": 0.081,
+        "p8": 0.0373,
+        "p9": 0.0489,
+        "best_delta": 0.342,
+        "emblem_rate": 0.0
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 155,
+        "avg8": null,
+        "avg9": 4.103,
+        "delta8": 0.0,
+        "delta9": 0.106,
+        "p8": 0.0,
+        "p9": 0.0462,
+        "best_delta": 0.106,
+        "emblem_rate": 0.0
+      }
+    },
+    "kda_choreographer_ahri": {
+      "Garen": {
+        "unit": "Garen",
+        "cost": 4,
+        "count": 70075,
+        "avg8": 5.771,
+        "avg9": 3.341,
+        "delta8": 0.003,
+        "delta9": -0.001,
+        "p8": 0.995,
+        "p9": 0.9999,
+        "best_delta": 0.003,
+        "emblem_rate": 0.8
+      },
+      "Alune": {
+        "unit": "Alune",
+        "cost": 4,
+        "count": 70266,
+        "avg8": 5.775,
+        "avg9": 3.34,
+        "delta8": 0.0,
+        "delta9": -0.0,
+        "p8": 1.0,
+        "p9": 1.0,
+        "best_delta": 0.0,
+        "emblem_rate": 0.8
+      },
+      "Yone": {
+        "unit": "Yone",
+        "cost": 4,
+        "count": 64463,
+        "avg8": 5.773,
+        "avg9": 3.369,
+        "delta8": 0.002,
+        "delta9": -0.029,
+        "p8": 0.9237,
+        "p9": 0.9101,
+        "best_delta": 0.002,
+        "emblem_rate": 0.845
+      },
+      "Aphelios": {
+        "unit": "Aphelios",
+        "cost": 5,
+        "count": 2199,
+        "avg8": 5.737,
+        "avg9": 3.229,
+        "delta8": 0.037,
+        "delta9": 0.11,
+        "p8": 0.0195,
+        "p9": 0.045,
+        "best_delta": 0.11,
+        "emblem_rate": 0.095
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 1673,
+        "avg8": 5.678,
+        "avg9": 3.636,
+        "delta8": 0.097,
+        "delta9": -0.297,
+        "p8": 0.004,
+        "p9": 0.0468,
+        "best_delta": 0.097,
+        "emblem_rate": 0.716
+      }
+    },
+    "ionic_spark_jinx_carry": {
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 121,
+        "avg8": null,
+        "avg9": 2.479,
+        "delta8": 0.0,
+        "delta9": 1.645,
+        "p8": 0.0,
+        "p9": 0.0211,
+        "best_delta": 1.645,
+        "emblem_rate": 0.0
+      },
+      "Mel": {
+        "unit": "Mel",
+        "cost": 4,
+        "count": 287,
+        "avg8": 5.373,
+        "avg9": 4.062,
+        "delta8": 0.85,
+        "delta9": 0.062,
+        "p8": 0.0325,
+        "p9": 0.0309,
+        "best_delta": 0.85,
+        "emblem_rate": 0.098
+      },
+      "Leona": {
+        "unit": "Leona",
+        "cost": 4,
+        "count": 4554,
+        "avg8": 6.172,
+        "avg9": 4.132,
+        "delta8": 0.051,
+        "delta9": -0.008,
+        "p8": 0.3698,
+        "p9": 0.5759,
+        "best_delta": 0.051,
+        "emblem_rate": 0.0
+      },
+      "Xayah": {
+        "unit": "Xayah",
+        "cost": 4,
+        "count": 635,
+        "avg8": 5.865,
+        "avg9": 4.344,
+        "delta8": 0.357,
+        "delta9": -0.22,
+        "p8": 0.1335,
+        "p9": 0.0319,
+        "best_delta": 0.357,
+        "emblem_rate": 0.044
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 639,
+        "avg8": null,
+        "avg9": 3.906,
+        "delta8": 0.0,
+        "delta9": 0.218,
+        "p8": 0.0,
+        "p9": 0.1114,
+        "best_delta": 0.218,
+        "emblem_rate": 0.0
+      }
+    },
+    "true_damage_akali_yasuo": {
+      "Miss Fortune": {
+        "unit": "Miss Fortune",
+        "cost": 5,
+        "count": 756,
+        "avg8": 4.238,
+        "avg9": 2.242,
+        "delta8": 0.04,
+        "delta9": 0.097,
+        "p8": 0.2044,
+        "p9": 0.2874,
+        "best_delta": 0.097,
+        "emblem_rate": 0.0
+      },
+      "Xayah": {
+        "unit": "Xayah",
+        "cost": 4,
+        "count": 1155,
+        "avg8": 4.288,
+        "avg9": 2.369,
+        "delta8": -0.009,
+        "delta9": -0.03,
+        "p8": 0.3936,
+        "p9": 0.2318,
+        "best_delta": -0.009,
+        "emblem_rate": 0.575
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 147,
+        "avg8": null,
+        "avg9": 2.218,
+        "delta8": 0.0,
+        "delta9": 0.121,
+        "p8": 0.0,
+        "p9": 0.1571,
+        "best_delta": 0.121,
+        "emblem_rate": 0.0
+      }
+    },
+    "classical_jhin_vladimir": {
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 1346,
+        "avg8": 4.149,
+        "avg9": 2.806,
+        "delta8": 1.878,
+        "delta9": 0.667,
+        "p8": 0.0029,
+        "p9": 0.0286,
+        "best_delta": 1.878,
+        "emblem_rate": 0.763
+      },
+      "Mel": {
+        "unit": "Mel",
+        "cost": 4,
+        "count": 73584,
+        "avg8": 5.996,
+        "avg9": 3.474,
+        "delta8": 0.031,
+        "delta9": -0.001,
+        "p8": 0.9462,
+        "p9": 0.9833,
+        "best_delta": 0.031,
+        "emblem_rate": 0.902
+      },
+      "Smeech": {
+        "unit": "Smeech",
+        "cost": 7,
+        "count": 33003,
+        "avg8": null,
+        "avg9": 3.09,
+        "delta8": 0.0,
+        "delta9": 0.383,
+        "p8": 0.0,
+        "p9": 0.7541,
+        "best_delta": 0.383,
+        "emblem_rate": 0.987
+      }
+    },
+    "gufeng_xayah_leesin": {
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 193,
+        "avg8": null,
+        "avg9": 2.518,
+        "delta8": 0.0,
+        "delta9": 1.297,
+        "p8": 0.0,
+        "p9": 0.0352,
+        "best_delta": 1.297,
+        "emblem_rate": 0.0
+      },
+      "Jinx": {
+        "unit": "Jinx",
+        "cost": 4,
+        "count": 516,
+        "avg8": 6.185,
+        "avg9": 4.114,
+        "delta8": 0.068,
+        "delta9": -0.298,
+        "p8": 0.1518,
+        "p9": 0.0368,
+        "best_delta": 0.068,
+        "emblem_rate": 0.091
+      }
+    },
+    "illbeats_draven_yuumi": {
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 145,
+        "avg8": null,
+        "avg9": 2.924,
+        "delta8": 0.0,
+        "delta9": 0.938,
+        "p8": 0.0,
+        "p9": 0.0235,
+        "best_delta": 0.938,
+        "emblem_rate": 0.0
+      },
+      "Twisted Fate": {
+        "unit": "Twisted Fate",
+        "cost": 5,
+        "count": 6767,
+        "avg8": 5.847,
+        "avg9": 3.779,
+        "delta8": 0.226,
+        "delta9": 0.083,
+        "p8": 0.4643,
+        "p9": 0.8238,
+        "best_delta": 0.226,
+        "emblem_rate": 0.667
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 454,
+        "avg8": null,
+        "avg9": 3.65,
+        "delta8": 0.0,
+        "delta9": 0.212,
+        "p8": 0.0,
+        "p9": 0.0737,
+        "best_delta": 0.212,
+        "emblem_rate": 0.0
+      }
+    },
+    "hyperpop_teemo_tristana": {
+      "Garen": {
+        "unit": "Garen",
+        "cost": 4,
+        "count": 15258,
+        "avg8": 4.52,
+        "avg9": 2.284,
+        "delta8": 0.143,
+        "delta9": 0.007,
+        "p8": 0.6944,
+        "p9": 0.8271,
+        "best_delta": 0.143,
+        "emblem_rate": 0.024
+      },
+      "Nidalee": {
+        "unit": "Nidalee",
+        "cost": 5,
+        "count": 4959,
+        "avg8": 4.538,
+        "avg9": 2.142,
+        "delta8": 0.124,
+        "delta9": 0.15,
+        "p8": 0.0614,
+        "p9": 0.4575,
+        "best_delta": 0.15,
+        "emblem_rate": 0.106
+      },
+      "Mel": {
+        "unit": "Mel",
+        "cost": 4,
+        "count": 297,
+        "avg8": 4.443,
+        "avg9": 2.353,
+        "delta8": 0.219,
+        "delta9": -0.062,
+        "p8": 0.0073,
+        "p9": 0.0232,
+        "best_delta": 0.219,
+        "emblem_rate": 0.0
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 1582,
+        "avg8": 4.734,
+        "avg9": 2.201,
+        "delta8": -0.072,
+        "delta9": 0.09,
+        "p8": 0.0269,
+        "p9": 0.1376,
+        "best_delta": 0.09,
+        "emblem_rate": 0.0
+      }
+    },
+    "jazz_smeech_bard_reroll": {
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 462,
+        "avg8": null,
+        "avg9": 2.188,
+        "delta8": 0.0,
+        "delta9": 2.781,
+        "p8": 0.0,
+        "p9": 0.0227,
+        "best_delta": 2.781,
+        "emblem_rate": 0.058
+      },
+      "Nunu & Willump": {
+        "unit": "Nunu & Willump",
+        "cost": 5,
+        "count": 18264,
+        "avg8": 6.307,
+        "avg9": 4.925,
+        "delta8": 0.341,
+        "delta9": 0.044,
+        "p8": 0.5535,
+        "p9": 0.8923,
+        "best_delta": 0.341,
+        "emblem_rate": 0.631
+      },
+      "Leona": {
+        "unit": "Leona",
+        "cost": 4,
+        "count": 18979,
+        "avg8": 6.496,
+        "avg9": 4.96,
+        "delta8": 0.152,
+        "delta9": 0.009,
+        "p8": 0.7107,
+        "p9": 0.9262,
+        "best_delta": 0.152,
+        "emblem_rate": 0.622
+      },
+      "Vi": {
+        "unit": "Vi",
+        "cost": 5,
+        "count": 18678,
+        "avg8": 6.496,
+        "avg9": 4.961,
+        "delta8": 0.152,
+        "delta9": 0.008,
+        "p8": 0.7107,
+        "p9": 0.9114,
+        "best_delta": 0.152,
+        "emblem_rate": 0.622
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 5831,
+        "avg8": null,
+        "avg9": 5.001,
+        "delta8": 0.0,
+        "delta9": -0.032,
+        "p8": 0.0,
+        "p9": 0.2863,
+        "best_delta": 0.0,
+        "emblem_rate": 0.737
+      }
+    },
+    "boyband_rakan_choreographer": {
+      "Mel": {
+        "unit": "Mel",
+        "cost": 4,
+        "count": 176,
+        "avg8": null,
+        "avg9": 3.364,
+        "delta8": 0.0,
+        "delta9": 0.583,
+        "p8": 0.0,
+        "p9": 0.5192,
+        "best_delta": 0.583,
+        "emblem_rate": 0.824
+      },
+      "Yorick": {
+        "unit": "Yorick",
+        "cost": 4,
+        "count": 176,
+        "avg8": null,
+        "avg9": 3.364,
+        "delta8": 0.0,
+        "delta9": 0.583,
+        "p8": 0.0,
+        "p9": 0.5192,
+        "best_delta": 0.583,
+        "emblem_rate": 0.824
+      }
+    },
+    "producer_sona_collab_flex": {
+      "Leona": {
+        "unit": "Leona",
+        "cost": 4,
+        "count": 5953,
+        "avg8": 6.163,
+        "avg9": 3.656,
+        "delta8": 0.09,
+        "delta9": 0.159,
+        "p8": 0.7084,
+        "p9": 0.8179,
+        "best_delta": 0.159,
+        "emblem_rate": 0.478
+      },
+      "Xayah": {
+        "unit": "Xayah",
+        "cost": 4,
+        "count": 5953,
+        "avg8": 6.163,
+        "avg9": 3.656,
+        "delta8": 0.09,
+        "delta9": 0.159,
+        "p8": 0.7084,
+        "p9": 0.8179,
+        "best_delta": 0.159,
+        "emblem_rate": 0.478
+      },
+      "Miss Fortune": {
+        "unit": "Miss Fortune",
+        "cost": 5,
+        "count": 4694,
+        "avg8": 6.137,
+        "avg9": 3.582,
+        "delta8": 0.116,
+        "delta9": 0.234,
+        "p8": 0.3395,
+        "p9": 0.7275,
+        "best_delta": 0.234,
+        "emblem_rate": 0.597
+      },
+      "Jinx": {
+        "unit": "Jinx",
+        "cost": 4,
+        "count": 516,
+        "avg8": 6.185,
+        "avg9": 4.114,
+        "delta8": 0.068,
+        "delta9": -0.298,
+        "p8": 0.1518,
+        "p9": 0.0368,
+        "best_delta": 0.068,
+        "emblem_rate": 0.091
+      }
+    },
+    "8bit_hitmaker_missfortune": {
+      "Jhin": {
+        "unit": "Jhin",
+        "cost": 4,
+        "count": 129,
+        "avg8": 5.4,
+        "avg9": null,
+        "delta8": 0.571,
+        "delta9": 0.0,
+        "p8": 0.0937,
+        "p9": 0.028,
+        "best_delta": 0.571,
+        "emblem_rate": 0.0
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 501,
+        "avg8": 6.274,
+        "avg9": 3.59,
+        "delta8": -0.303,
+        "delta9": 0.147,
+        "p8": 0.1405,
+        "p9": 0.2631,
+        "best_delta": 0.147,
+        "emblem_rate": 0.405
+      },
+      "Yuumi": {
+        "unit": "Yuumi",
+        "cost": 4,
+        "count": 632,
+        "avg8": 6.121,
+        "avg9": 3.755,
+        "delta8": -0.15,
+        "delta9": -0.018,
+        "p8": 0.2664,
+        "p9": 0.2703,
+        "best_delta": -0.018,
+        "emblem_rate": 0.321
+      },
+      "Smeech": {
+        "unit": "Smeech",
+        "cost": 7,
+        "count": 203,
+        "avg8": null,
+        "avg9": 3.768,
+        "delta8": 0.0,
+        "delta9": -0.032,
+        "p8": 0.0,
+        "p9": 0.1459,
+        "best_delta": 0.0,
+        "emblem_rate": 1.0
+      }
+    },
+    "edm_juggernaut_vi_jax": {
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 462,
+        "avg8": null,
+        "avg9": 2.188,
+        "delta8": 0.0,
+        "delta9": 2.781,
+        "p8": 0.0,
+        "p9": 0.0227,
+        "best_delta": 2.781,
+        "emblem_rate": 0.058
+      },
+      "Nunu & Willump": {
+        "unit": "Nunu & Willump",
+        "cost": 5,
+        "count": 18264,
+        "avg8": 6.307,
+        "avg9": 4.925,
+        "delta8": 0.341,
+        "delta9": 0.044,
+        "p8": 0.5535,
+        "p9": 0.8923,
+        "best_delta": 0.341,
+        "emblem_rate": 0.631
+      },
+      "Yone": {
+        "unit": "Yone",
+        "cost": 4,
+        "count": 115,
+        "avg8": null,
+        "avg9": 3.957,
+        "delta8": 0.0,
+        "delta9": 1.013,
+        "p8": 0.0,
+        "p9": 0.0056,
+        "best_delta": 1.013,
+        "emblem_rate": 0.661
+      },
+      "Smeech": {
+        "unit": "Smeech",
+        "cost": 7,
+        "count": 6156,
+        "avg8": null,
+        "avg9": 4.436,
+        "delta8": 0.0,
+        "delta9": 0.533,
+        "p8": 0.0,
+        "p9": 0.3022,
+        "best_delta": 0.533,
+        "emblem_rate": 0.813
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 5831,
+        "avg8": null,
+        "avg9": 5.001,
+        "delta8": 0.0,
+        "delta9": -0.032,
+        "p8": 0.0,
+        "p9": 0.2863,
+        "best_delta": 0.0,
+        "emblem_rate": 0.737
+      }
+    },
+    "slayer_yone_yasuo_carry": {
+      "Garen": {
+        "unit": "Garen",
+        "cost": 4,
+        "count": 3750,
+        "avg8": 2.977,
+        "avg9": 1.947,
+        "delta8": 0.055,
+        "delta9": 0.044,
+        "p8": 0.6232,
+        "p9": 0.6404,
+        "best_delta": 0.055,
+        "emblem_rate": 0.113
+      },
+      "Nidalee": {
+        "unit": "Nidalee",
+        "cost": 5,
+        "count": 830,
+        "avg8": 2.83,
+        "avg9": 1.88,
+        "delta8": 0.202,
+        "delta9": 0.112,
+        "p8": 0.0996,
+        "p9": 0.3553,
+        "best_delta": 0.202,
+        "emblem_rate": 0.54
+      },
+      "Ahri": {
+        "unit": "Ahri",
+        "cost": 4,
+        "count": 293,
+        "avg8": 2.804,
+        "avg9": 2.083,
+        "delta8": 0.228,
+        "delta9": -0.092,
+        "p8": 0.0411,
+        "p9": 0.0921,
+        "best_delta": 0.228,
+        "emblem_rate": 0.0
+      },
+      "Aphelios": {
+        "unit": "Aphelios",
+        "cost": 5,
+        "count": 631,
+        "avg8": 2.972,
+        "avg9": 1.944,
+        "delta8": 0.06,
+        "delta9": 0.047,
+        "p8": 0.0925,
+        "p9": 0.1765,
+        "best_delta": 0.06,
+        "emblem_rate": 0.0
+      }
+    },
+    "swiftstriker_kayle_jazz": {
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 1357,
+        "avg8": null,
+        "avg9": 2.868,
+        "delta8": 0.0,
+        "delta9": 0.768,
+        "p8": 0.0017,
+        "p9": 0.0512,
+        "best_delta": 0.768,
+        "emblem_rate": 0.929
+      },
+      "Zeri": {
+        "unit": "Zeri",
+        "cost": 5,
+        "count": 1726,
+        "avg8": 5.96,
+        "avg9": 3.496,
+        "delta8": -0.26,
+        "delta9": 0.14,
+        "p8": 0.0062,
+        "p9": 0.062,
+        "best_delta": 0.14,
+        "emblem_rate": 0.963
+      }
+    },
+    "juggernaut_ashe_beachpop": {
+      "Taliyah": {
+        "unit": "Taliyah",
+        "cost": 5,
+        "count": 1154,
+        "avg8": 3.139,
+        "avg9": 2.154,
+        "delta8": 0.206,
+        "delta9": 0.082,
+        "p8": 0.0291,
+        "p9": 0.4651,
+        "best_delta": 0.206,
+        "emblem_rate": 0.432
+      },
+      "Nidalee": {
+        "unit": "Nidalee",
+        "cost": 5,
+        "count": 325,
+        "avg8": 3.094,
+        "avg9": 2.278,
+        "delta8": 0.251,
+        "delta9": -0.041,
+        "p8": 0.027,
+        "p9": 0.0698,
+        "best_delta": 0.251,
+        "emblem_rate": 0.0
+      },
+      "Vi": {
+        "unit": "Vi",
+        "cost": 5,
+        "count": 787,
+        "avg8": 3.278,
+        "avg9": 2.106,
+        "delta8": 0.067,
+        "delta9": 0.131,
+        "p8": 0.0595,
+        "p9": 0.1882,
+        "best_delta": 0.131,
+        "emblem_rate": 0.116
+      },
+      "Garen": {
+        "unit": "Garen",
+        "cost": 4,
+        "count": 598,
+        "avg8": 3.167,
+        "avg9": 2.37,
+        "delta8": 0.178,
+        "delta9": -0.133,
+        "p8": 0.0743,
+        "p9": 0.0485,
+        "best_delta": 0.178,
+        "emblem_rate": 0.0
+      },
+      "Ahri": {
+        "unit": "Ahri",
+        "cost": 4,
+        "count": 132,
+        "avg8": 3.258,
+        "avg9": null,
+        "delta8": 0.087,
+        "delta9": 0.0,
+        "p8": 0.0139,
+        "p9": 0.0189,
+        "best_delta": 0.087,
+        "emblem_rate": 0.0
+      }
+    },
+    "bodyguard_jax_reroll": {
+      "Zeri": {
+        "unit": "Zeri",
+        "cost": 5,
+        "count": 3959,
+        "avg8": 3.418,
+        "avg9": 1.57,
+        "delta8": -0.112,
+        "delta9": 0.086,
+        "p8": 0.0888,
+        "p9": 0.509,
+        "best_delta": 0.086,
+        "emblem_rate": 0.4
+      },
+      "Nunu & Willump": {
+        "unit": "Nunu & Willump",
+        "cost": 5,
+        "count": 122,
+        "avg8": null,
+        "avg9": 1.412,
+        "delta8": 0.0,
+        "delta9": 0.245,
+        "p8": 0.0037,
+        "p9": 0.0141,
+        "best_delta": 0.245,
+        "emblem_rate": 0.311
+      }
+    },
+    "renegade_qiyana_reroll": {
+      "Akali": {
+        "unit": "Akali",
+        "cost": 5,
+        "count": 1718,
+        "avg8": 2.502,
+        "avg9": 1.926,
+        "delta8": 0.936,
+        "delta9": 0.156,
+        "p8": 0.0905,
+        "p9": 0.2408,
+        "best_delta": 0.936,
+        "emblem_rate": 0.341
+      },
+      "Aurora": {
+        "unit": "Aurora",
+        "cost": 4,
+        "count": 10960,
+        "avg8": 3.469,
+        "avg9": 2.11,
+        "delta8": -0.031,
+        "delta9": -0.028,
+        "p8": 0.7982,
+        "p9": 0.8189,
+        "best_delta": -0.028,
+        "emblem_rate": 0.705
+      },
+      "Leona": {
+        "unit": "Leona",
+        "cost": 4,
+        "count": 1187,
+        "avg8": 2.79,
+        "avg9": 1.824,
+        "delta8": 0.648,
+        "delta9": 0.258,
+        "p8": 0.0806,
+        "p9": 0.1077,
+        "best_delta": 0.648,
+        "emblem_rate": 0.712
+      },
+      "Pyke": {
+        "unit": "Pyke",
+        "cost": 5,
+        "count": 2250,
+        "avg8": 3.54,
+        "avg9": 2.009,
+        "delta8": -0.102,
+        "delta9": 0.073,
+        "p8": 0.064,
+        "p9": 0.4922,
+        "best_delta": 0.073,
+        "emblem_rate": 0.652
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 192,
+        "avg8": null,
+        "avg9": 2.02,
+        "delta8": 0.0,
+        "delta9": 0.062,
+        "p8": 0.0038,
+        "p9": 0.0473,
+        "best_delta": 0.062,
+        "emblem_rate": 0.0
+      }
+    },
+    "renegade_aurora_alistar": {
+      "Smeech": {
+        "unit": "Smeech",
+        "cost": 7,
+        "count": 500,
+        "avg8": null,
+        "avg9": 2.294,
+        "delta8": 0.0,
+        "delta9": 0.776,
+        "p8": 0.0,
+        "p9": 0.0259,
+        "best_delta": 0.776,
+        "emblem_rate": 0.728
+      },
+      "Rakan": {
+        "unit": "Rakan",
+        "cost": 7,
+        "count": 1042,
+        "avg8": null,
+        "avg9": 2.325,
+        "delta8": 0.0,
+        "delta9": 0.745,
+        "p8": 0.0011,
+        "p9": 0.0527,
+        "best_delta": 0.745,
+        "emblem_rate": 0.0
+      },
+      "Rell": {
+        "unit": "Rell",
+        "cost": 5,
+        "count": 7653,
+        "avg8": 6.455,
+        "avg9": 3.0,
+        "delta8": -0.95,
+        "delta9": 0.07,
+        "p8": 0.0164,
+        "p9": 0.3774,
+        "best_delta": 0.07,
+        "emblem_rate": 0.86
+      },
+      "Nunu & Willump": {
+        "unit": "Nunu & Willump",
+        "cost": 5,
+        "count": 561,
+        "avg8": null,
+        "avg9": 2.92,
+        "delta8": 0.0,
+        "delta9": 0.15,
+        "p8": 0.0,
+        "p9": 0.0291,
+        "best_delta": 0.15,
+        "emblem_rate": 0.0
+      }
+    }
+  },
+  "comp_carousel_items": {
+    "beach_pop_arcanist_ap": {
+      "Beach Pop Emblem": {
+        "item": "Beach Pop Emblem",
+        "avg": 4.406,
+        "shrunk_avg": 4.416,
+        "delta": 0.054,
+        "count": 1150,
+        "bonus": 0.76
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.545,
+        "shrunk_avg": 4.515,
+        "delta": -0.045,
+        "count": 299,
+        "bonus": -0.632
+      },
+      "Blue Buff": {
+        "item": "Blue Buff",
+        "avg": 4.201,
+        "shrunk_avg": 4.326,
+        "delta": 0.144,
+        "count": 229,
+        "bonus": 2.01
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.846,
+        "shrunk_avg": 4.67,
+        "delta": -0.201,
+        "count": 228,
+        "bonus": -2.809
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.839,
+        "shrunk_avg": 4.663,
+        "delta": -0.193,
+        "count": 218,
+        "bonus": -2.698
+      },
+      "Jeweled Gauntlet": {
+        "item": "Jeweled Gauntlet",
+        "avg": 4.639,
+        "shrunk_avg": 4.555,
+        "delta": -0.086,
+        "count": 205,
+        "bonus": -1.199
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.513,
+        "shrunk_avg": 4.489,
+        "delta": -0.019,
+        "count": 158,
+        "bonus": -0.265
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.533,
+        "shrunk_avg": 4.497,
+        "delta": -0.027,
+        "count": 152,
+        "bonus": -0.381
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 4.846,
+        "shrunk_avg": 4.622,
+        "delta": -0.152,
+        "count": 136,
+        "bonus": -2.129
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.463,
+        "shrunk_avg": 4.467,
+        "delta": 0.003,
+        "count": 134,
+        "bonus": 0.04
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.384,
+        "shrunk_avg": 4.437,
+        "delta": 0.033,
+        "count": 125,
+        "bonus": 0.462
+      }
+    },
+    "rock_trickshot_ad": {
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.129,
+        "shrunk_avg": 4.131,
+        "delta": 0.035,
+        "count": 3792,
+        "bonus": 0.488
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.128,
+        "shrunk_avg": 4.132,
+        "delta": 0.033,
+        "count": 1512,
+        "bonus": 0.467
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.208,
+        "shrunk_avg": 4.203,
+        "delta": -0.038,
+        "count": 1410,
+        "bonus": -0.529
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.147,
+        "shrunk_avg": 4.149,
+        "delta": 0.016,
+        "count": 1386,
+        "bonus": 0.222
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.26,
+        "shrunk_avg": 4.246,
+        "delta": -0.08,
+        "count": 1106,
+        "bonus": -1.127
+      },
+      "Gambler's Blade": {
+        "item": "Gambler's Blade",
+        "avg": 3.622,
+        "shrunk_avg": 3.707,
+        "delta": 0.458,
+        "count": 1078,
+        "bonus": 6.412
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 4.14,
+        "shrunk_avg": 4.144,
+        "delta": 0.021,
+        "count": 958,
+        "bonus": 0.295
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 4.107,
+        "shrunk_avg": 4.118,
+        "delta": 0.048,
+        "count": 887,
+        "bonus": 0.666
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.224,
+        "shrunk_avg": 4.213,
+        "delta": -0.047,
+        "count": 834,
+        "bonus": -0.664
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.229,
+        "shrunk_avg": 4.215,
+        "delta": -0.05,
+        "count": 712,
+        "bonus": -0.694
+      },
+      "Last Whisper": {
+        "item": "Last Whisper",
+        "avg": 4.091,
+        "shrunk_avg": 4.109,
+        "delta": 0.057,
+        "count": 646,
+        "bonus": 0.792
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.383,
+        "shrunk_avg": 4.33,
+        "delta": -0.164,
+        "count": 616,
+        "bonus": -2.301
+      },
+      "Gold Collector": {
+        "item": "Gold Collector",
+        "avg": 4.019,
+        "shrunk_avg": 4.055,
+        "delta": 0.11,
+        "count": 596,
+        "bonus": 1.539
+      },
+      "Kraken's Fury": {
+        "item": "Kraken's Fury",
+        "avg": 4.09,
+        "shrunk_avg": 4.109,
+        "delta": 0.056,
+        "count": 580,
+        "bonus": 0.788
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.132,
+        "shrunk_avg": 4.141,
+        "delta": 0.025,
+        "count": 554,
+        "bonus": 0.345
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.342,
+        "shrunk_avg": 4.282,
+        "delta": -0.117,
+        "count": 392,
+        "bonus": -1.636
+      },
+      "Juggernaut Emblem": {
+        "item": "Juggernaut Emblem",
+        "avg": 4.321,
+        "shrunk_avg": 4.268,
+        "delta": -0.102,
+        "count": 383,
+        "bonus": -1.432
+      },
+      "Sterak's Gage": {
+        "item": "Sterak's Gage",
+        "avg": 4.046,
+        "shrunk_avg": 4.087,
+        "delta": 0.078,
+        "count": 373,
+        "bonus": 1.091
+      },
+      "Hand Of Justice": {
+        "item": "Hand Of Justice",
+        "avg": 4.186,
+        "shrunk_avg": 4.178,
+        "delta": -0.013,
+        "count": 311,
+        "bonus": -0.18
+      },
+      "Protector's Vow": {
+        "item": "Protector's Vow",
+        "avg": 4.015,
+        "shrunk_avg": 4.079,
+        "delta": 0.086,
+        "count": 270,
+        "bonus": 1.211
+      },
+      "Sunfire Cape": {
+        "item": "Sunfire Cape",
+        "avg": 3.876,
+        "shrunk_avg": 4.002,
+        "delta": 0.163,
+        "count": 258,
+        "bonus": 2.282
+      },
+      "Rock Emblem": {
+        "item": "Rock Emblem",
+        "avg": 4.536,
+        "shrunk_avg": 4.361,
+        "delta": -0.196,
+        "count": 224,
+        "bonus": -2.739
+      },
+      "Deathblade": {
+        "item": "Deathblade",
+        "avg": 4.28,
+        "shrunk_avg": 4.221,
+        "delta": -0.056,
+        "count": 189,
+        "bonus": -0.783
+      },
+      "Renegade Emblem": {
+        "item": "Renegade Emblem",
+        "avg": 4.626,
+        "shrunk_avg": 4.385,
+        "delta": -0.22,
+        "count": 182,
+        "bonus": -3.075
+      },
+      "Crownguard": {
+        "item": "Crownguard",
+        "avg": 4.697,
+        "shrunk_avg": 4.414,
+        "delta": -0.248,
+        "count": 175,
+        "bonus": -3.474
+      },
+      "Evenshroud": {
+        "item": "Evenshroud",
+        "avg": 4.012,
+        "shrunk_avg": 4.096,
+        "delta": 0.069,
+        "count": 165,
+        "bonus": 0.97
+      },
+      "Titanic Hydra": {
+        "item": "Titanic Hydra",
+        "avg": 3.728,
+        "shrunk_avg": 3.972,
+        "delta": 0.193,
+        "count": 158,
+        "bonus": 2.704
+      },
+      "Thief's Gloves": {
+        "item": "Thief's Gloves",
+        "avg": 4.461,
+        "shrunk_avg": 4.288,
+        "delta": -0.122,
+        "count": 141,
+        "bonus": -1.711
+      },
+      "Steadfast Heart": {
+        "item": "Steadfast Heart",
+        "avg": 4.302,
+        "shrunk_avg": 4.219,
+        "delta": -0.054,
+        "count": 129,
+        "bonus": -0.752
+      }
+    },
+    "pentakill_juggernaut_bruiser": {
+      "Pentakill Emblem": {
+        "item": "Pentakill Emblem",
+        "avg": 4.129,
+        "shrunk_avg": 4.156,
+        "delta": 0.113,
+        "count": 824,
+        "bonus": 1.588
+      },
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.298,
+        "shrunk_avg": 4.289,
+        "delta": -0.02,
+        "count": 456,
+        "bonus": -0.278
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.435,
+        "shrunk_avg": 4.365,
+        "delta": -0.095,
+        "count": 271,
+        "bonus": -1.336
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.2,
+        "shrunk_avg": 4.234,
+        "delta": 0.035,
+        "count": 205,
+        "bonus": 0.493
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.446,
+        "shrunk_avg": 4.358,
+        "delta": -0.088,
+        "count": 202,
+        "bonus": -1.238
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.187,
+        "shrunk_avg": 4.236,
+        "delta": 0.033,
+        "count": 134,
+        "bonus": 0.466
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.325,
+        "shrunk_avg": 4.291,
+        "delta": -0.022,
+        "count": 126,
+        "bonus": -0.302
+      }
+    },
+    "heartsteel_legendary_flex": {
+      "Heartsteel Emblem": {
+        "item": "Heartsteel Emblem",
+        "avg": 4.84,
+        "shrunk_avg": 4.88,
+        "delta": 0.058,
+        "count": 294,
+        "bonus": 0.817
+      },
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.894,
+        "shrunk_avg": 4.919,
+        "delta": 0.019,
+        "count": 151,
+        "bonus": 0.266
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.93,
+        "shrunk_avg": 4.935,
+        "delta": 0.003,
+        "count": 129,
+        "bonus": 0.044
+      }
+    },
+    "kda_choreographer_ahri": {
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.314,
+        "shrunk_avg": 4.314,
+        "delta": -0.003,
+        "count": 2095,
+        "bonus": -0.045
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.213,
+        "shrunk_avg": 4.222,
+        "delta": 0.089,
+        "count": 2003,
+        "bonus": 1.239
+      },
+      "Jeweled Gauntlet": {
+        "item": "Jeweled Gauntlet",
+        "avg": 4.197,
+        "shrunk_avg": 4.208,
+        "delta": 0.102,
+        "count": 1797,
+        "bonus": 1.431
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.338,
+        "shrunk_avg": 4.335,
+        "delta": -0.025,
+        "count": 1560,
+        "bonus": -0.347
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.288,
+        "shrunk_avg": 4.291,
+        "delta": 0.019,
+        "count": 1142,
+        "bonus": 0.268
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.328,
+        "shrunk_avg": 4.325,
+        "delta": -0.014,
+        "count": 1050,
+        "bonus": -0.2
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.397,
+        "shrunk_avg": 4.381,
+        "delta": -0.07,
+        "count": 890,
+        "bonus": -0.984
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.407,
+        "shrunk_avg": 4.385,
+        "delta": -0.075,
+        "count": 711,
+        "bonus": -1.048
+      },
+      "Choreographer Emblem": {
+        "item": "Choreographer Emblem",
+        "avg": 4.023,
+        "shrunk_avg": 4.087,
+        "delta": 0.223,
+        "count": 696,
+        "bonus": 3.127
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.413,
+        "shrunk_avg": 4.39,
+        "delta": -0.079,
+        "count": 693,
+        "bonus": -1.11
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 4.373,
+        "shrunk_avg": 4.358,
+        "delta": -0.047,
+        "count": 625,
+        "bonus": -0.66
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.426,
+        "shrunk_avg": 4.395,
+        "delta": -0.085,
+        "count": 564,
+        "bonus": -1.188
+      },
+      "Morellonomicon": {
+        "item": "Morellonomicon",
+        "avg": 4.165,
+        "shrunk_avg": 4.204,
+        "delta": 0.106,
+        "count": 535,
+        "bonus": 1.488
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.309,
+        "shrunk_avg": 4.309,
+        "delta": 0.001,
+        "count": 531,
+        "bonus": 0.017
+      },
+      "Sterak's Gage": {
+        "item": "Sterak's Gage",
+        "avg": 4.356,
+        "shrunk_avg": 4.342,
+        "delta": -0.032,
+        "count": 478,
+        "bonus": -0.445
+      },
+      "Archangel's Staff": {
+        "item": "Archangel's Staff",
+        "avg": 4.311,
+        "shrunk_avg": 4.311,
+        "delta": -0.0,
+        "count": 444,
+        "bonus": -0.002
+      },
+      "Manager Emblem": {
+        "item": "Manager Emblem",
+        "avg": 4.237,
+        "shrunk_avg": 4.263,
+        "delta": 0.048,
+        "count": 375,
+        "bonus": 0.669
+      },
+      "Void Staff": {
+        "item": "Void Staff",
+        "avg": 4.28,
+        "shrunk_avg": 4.292,
+        "delta": 0.019,
+        "count": 328,
+        "bonus": 0.261
+      },
+      "Blue Buff": {
+        "item": "Blue Buff",
+        "avg": 4.396,
+        "shrunk_avg": 4.359,
+        "delta": -0.049,
+        "count": 265,
+        "bonus": -0.683
+      },
+      "Rabadon's Deathcap": {
+        "item": "Rabadon's Deathcap",
+        "avg": 4.536,
+        "shrunk_avg": 4.433,
+        "delta": -0.122,
+        "count": 237,
+        "bonus": -1.711
+      },
+      "Adaptive Helm": {
+        "item": "Adaptive Helm",
+        "avg": 4.349,
+        "shrunk_avg": 4.331,
+        "delta": -0.021,
+        "count": 232,
+        "bonus": -0.29
+      },
+      "Heartsteel Emblem": {
+        "item": "Heartsteel Emblem",
+        "avg": 4.473,
+        "shrunk_avg": 4.395,
+        "delta": -0.085,
+        "count": 220,
+        "bonus": -1.189
+      },
+      "Crownguard": {
+        "item": "Crownguard",
+        "avg": 4.352,
+        "shrunk_avg": 4.332,
+        "delta": -0.021,
+        "count": 219,
+        "bonus": -0.3
+      },
+      "Protector's Vow": {
+        "item": "Protector's Vow",
+        "avg": 4.219,
+        "shrunk_avg": 4.263,
+        "delta": 0.048,
+        "count": 215,
+        "bonus": 0.667
+      },
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.681,
+        "shrunk_avg": 4.487,
+        "delta": -0.177,
+        "count": 182,
+        "bonus": -2.473
+      },
+      "Bard's Horn of the Traveler": {
+        "item": "Bard's Horn of the Traveler",
+        "avg": 4.437,
+        "shrunk_avg": 4.369,
+        "delta": -0.059,
+        "count": 174,
+        "bonus": -0.822
+      },
+      "Sunfire Cape": {
+        "item": "Sunfire Cape",
+        "avg": 3.953,
+        "shrunk_avg": 4.146,
+        "delta": 0.164,
+        "count": 170,
+        "bonus": 2.301
+      },
+      "Mogul's Mail": {
+        "item": "Mogul's Mail",
+        "avg": 3.916,
+        "shrunk_avg": 4.131,
+        "delta": 0.179,
+        "count": 166,
+        "bonus": 2.507
+      },
+      "Nashor's Tooth": {
+        "item": "Nashor's Tooth",
+        "avg": 4.446,
+        "shrunk_avg": 4.372,
+        "delta": -0.061,
+        "count": 166,
+        "bonus": -0.859
+      },
+      "Bodyguard Emblem": {
+        "item": "Bodyguard Emblem",
+        "avg": 4.553,
+        "shrunk_avg": 4.419,
+        "delta": -0.108,
+        "count": 161,
+        "bonus": -1.513
+      },
+      "Steadfast Heart": {
+        "item": "Steadfast Heart",
+        "avg": 4.421,
+        "shrunk_avg": 4.358,
+        "delta": -0.048,
+        "count": 152,
+        "bonus": -0.668
+      },
+      "K/DA Emblem": {
+        "item": "K/DA Emblem",
+        "avg": 4.365,
+        "shrunk_avg": 4.334,
+        "delta": -0.023,
+        "count": 145,
+        "bonus": -0.323
+      },
+      "Warmog's Armor": {
+        "item": "Warmog's Armor",
+        "avg": 4.362,
+        "shrunk_avg": 4.332,
+        "delta": -0.021,
+        "count": 141,
+        "bonus": -0.296
+      },
+      "Striker's Flail": {
+        "item": "Striker's Flail",
+        "avg": 4.481,
+        "shrunk_avg": 4.378,
+        "delta": -0.067,
+        "count": 131,
+        "bonus": -0.944
+      },
+      "Thief's Gloves": {
+        "item": "Thief's Gloves",
+        "avg": 4.443,
+        "shrunk_avg": 4.363,
+        "delta": -0.052,
+        "count": 131,
+        "bonus": -0.732
+      },
+      "Frontman Emblem": {
+        "item": "Frontman Emblem",
+        "avg": 4.224,
+        "shrunk_avg": 4.277,
+        "delta": 0.033,
+        "count": 125,
+        "bonus": 0.466
+      }
+    },
+    "ionic_spark_jinx_carry": {
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.214,
+        "shrunk_avg": 4.255,
+        "delta": 0.138,
+        "count": 669,
+        "bonus": 1.93
+      },
+      "Ionic Spark Emblem": {
+        "item": "Ionic Spark Emblem",
+        "avg": 4.442,
+        "shrunk_avg": 4.429,
+        "delta": -0.037,
+        "count": 572,
+        "bonus": -0.513
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.373,
+        "shrunk_avg": 4.379,
+        "delta": 0.014,
+        "count": 440,
+        "bonus": 0.194
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.526,
+        "shrunk_avg": 4.479,
+        "delta": -0.086,
+        "count": 365,
+        "bonus": -1.204
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.295,
+        "shrunk_avg": 4.331,
+        "delta": 0.062,
+        "count": 352,
+        "bonus": 0.869
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 4.401,
+        "shrunk_avg": 4.398,
+        "delta": -0.005,
+        "count": 302,
+        "bonus": -0.066
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 4.051,
+        "shrunk_avg": 4.194,
+        "delta": 0.199,
+        "count": 277,
+        "bonus": 2.783
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.451,
+        "shrunk_avg": 4.424,
+        "delta": -0.031,
+        "count": 233,
+        "bonus": -0.435
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.537,
+        "shrunk_avg": 4.47,
+        "delta": -0.077,
+        "count": 229,
+        "bonus": -1.078
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.298,
+        "shrunk_avg": 4.349,
+        "delta": 0.043,
+        "count": 168,
+        "bonus": 0.609
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.521,
+        "shrunk_avg": 4.446,
+        "delta": -0.053,
+        "count": 142,
+        "bonus": -0.745
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.328,
+        "shrunk_avg": 4.367,
+        "delta": 0.026,
+        "count": 131,
+        "bonus": 0.358
+      }
+    },
+    "true_damage_akali_yasuo": {
+      "True Damage Emblem": {
+        "item": "True Damage Emblem",
+        "avg": 5.148,
+        "shrunk_avg": 4.911,
+        "delta": -0.2,
+        "count": 169,
+        "bonus": -2.8
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 4.532,
+        "shrunk_avg": 4.632,
+        "delta": 0.079,
+        "count": 158,
+        "bonus": 1.11
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.411,
+        "shrunk_avg": 4.596,
+        "delta": 0.115,
+        "count": 124,
+        "bonus": 1.607
+      }
+    },
+    "classical_jhin_vladimir": {
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.117,
+        "shrunk_avg": 4.123,
+        "delta": 0.078,
+        "count": 2658,
+        "bonus": 1.091
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 4.144,
+        "shrunk_avg": 4.149,
+        "delta": 0.052,
+        "count": 2044,
+        "bonus": 0.732
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 3.994,
+        "shrunk_avg": 4.014,
+        "delta": 0.188,
+        "count": 1879,
+        "bonus": 2.626
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 3.944,
+        "shrunk_avg": 3.97,
+        "delta": 0.231,
+        "count": 1757,
+        "bonus": 3.23
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.236,
+        "shrunk_avg": 4.231,
+        "delta": -0.03,
+        "count": 1371,
+        "bonus": -0.421
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.237,
+        "shrunk_avg": 4.233,
+        "delta": -0.031,
+        "count": 1280,
+        "bonus": -0.44
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.26,
+        "shrunk_avg": 4.251,
+        "delta": -0.05,
+        "count": 1122,
+        "bonus": -0.701
+      },
+      "Classical Emblem": {
+        "item": "Classical Emblem",
+        "avg": 4.23,
+        "shrunk_avg": 4.226,
+        "delta": -0.025,
+        "count": 1086,
+        "bonus": -0.343
+      },
+      "Last Whisper": {
+        "item": "Last Whisper",
+        "avg": 4.207,
+        "shrunk_avg": 4.206,
+        "delta": -0.004,
+        "count": 1046,
+        "bonus": -0.063
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.182,
+        "shrunk_avg": 4.185,
+        "delta": 0.016,
+        "count": 1024,
+        "bonus": 0.229
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.287,
+        "shrunk_avg": 4.272,
+        "delta": -0.071,
+        "count": 965,
+        "bonus": -0.995
+      },
+      "Gold Collector": {
+        "item": "Gold Collector",
+        "avg": 3.663,
+        "shrunk_avg": 3.757,
+        "delta": 0.444,
+        "count": 937,
+        "bonus": 6.211
+      },
+      "Crownguard": {
+        "item": "Crownguard",
+        "avg": 4.221,
+        "shrunk_avg": 4.217,
+        "delta": -0.016,
+        "count": 851,
+        "bonus": -0.224
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.053,
+        "shrunk_avg": 4.082,
+        "delta": 0.12,
+        "count": 844,
+        "bonus": 1.674
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.21,
+        "shrunk_avg": 4.208,
+        "delta": -0.007,
+        "count": 777,
+        "bonus": -0.096
+      },
+      "Morellonomicon": {
+        "item": "Morellonomicon",
+        "avg": 4.146,
+        "shrunk_avg": 4.159,
+        "delta": 0.042,
+        "count": 652,
+        "bonus": 0.594
+      },
+      "Hitmaker Emblem": {
+        "item": "Hitmaker Emblem",
+        "avg": 4.818,
+        "shrunk_avg": 4.63,
+        "delta": -0.429,
+        "count": 456,
+        "bonus": -3.5
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.265,
+        "shrunk_avg": 4.244,
+        "delta": -0.043,
+        "count": 400,
+        "bonus": -0.596
+      },
+      "Slayer Emblem": {
+        "item": "Slayer Emblem",
+        "avg": 4.555,
+        "shrunk_avg": 4.431,
+        "delta": -0.23,
+        "count": 373,
+        "bonus": -3.225
+      },
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.35,
+        "shrunk_avg": 4.296,
+        "delta": -0.094,
+        "count": 349,
+        "bonus": -1.321
+      },
+      "Protector's Vow": {
+        "item": "Protector's Vow",
+        "avg": 3.966,
+        "shrunk_avg": 4.067,
+        "delta": 0.134,
+        "count": 266,
+        "bonus": 1.878
+      },
+      "Deathblade": {
+        "item": "Deathblade",
+        "avg": 4.575,
+        "shrunk_avg": 4.413,
+        "delta": -0.211,
+        "count": 261,
+        "bonus": -2.961
+      },
+      "Jazz Emblem": {
+        "item": "Jazz Emblem",
+        "avg": 4.714,
+        "shrunk_avg": 4.485,
+        "delta": -0.284,
+        "count": 248,
+        "bonus": -3.5
+      },
+      "Frontman Emblem": {
+        "item": "Frontman Emblem",
+        "avg": 4.401,
+        "shrunk_avg": 4.307,
+        "delta": -0.106,
+        "count": 227,
+        "bonus": -1.487
+      },
+      "Adaptive Helm": {
+        "item": "Adaptive Helm",
+        "avg": 4.462,
+        "shrunk_avg": 4.336,
+        "delta": -0.134,
+        "count": 212,
+        "bonus": -1.881
+      },
+      "Bodyguard Emblem": {
+        "item": "Bodyguard Emblem",
+        "avg": 4.234,
+        "shrunk_avg": 4.217,
+        "delta": -0.016,
+        "count": 197,
+        "bonus": -0.225
+      },
+      "Steadfast Heart": {
+        "item": "Steadfast Heart",
+        "avg": 4.356,
+        "shrunk_avg": 4.274,
+        "delta": -0.073,
+        "count": 180,
+        "bonus": -1.024
+      },
+      "Sunfire Cape": {
+        "item": "Sunfire Cape",
+        "avg": 4.401,
+        "shrunk_avg": 4.292,
+        "delta": -0.091,
+        "count": 167,
+        "bonus": -1.274
+      },
+      "Warmog's Armor": {
+        "item": "Warmog's Armor",
+        "avg": 4.206,
+        "shrunk_avg": 4.203,
+        "delta": -0.002,
+        "count": 141,
+        "bonus": -0.026
+      },
+      "Blue Buff": {
+        "item": "Blue Buff",
+        "avg": 4.411,
+        "shrunk_avg": 4.283,
+        "delta": -0.082,
+        "count": 129,
+        "bonus": -1.151
+      },
+      "Thief's Gloves": {
+        "item": "Thief's Gloves",
+        "avg": 3.899,
+        "shrunk_avg": 4.083,
+        "delta": 0.118,
+        "count": 129,
+        "bonus": 1.658
+      }
+    },
+    "gufeng_xayah_leesin": {
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.401,
+        "shrunk_avg": 4.433,
+        "delta": 0.049,
+        "count": 304,
+        "bonus": 0.682
+      },
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.322,
+        "shrunk_avg": 4.394,
+        "delta": 0.088,
+        "count": 245,
+        "bonus": 1.23
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.844,
+        "shrunk_avg": 4.676,
+        "delta": -0.194,
+        "count": 231,
+        "bonus": -2.718
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.472,
+        "shrunk_avg": 4.477,
+        "delta": 0.005,
+        "count": 216,
+        "bonus": 0.071
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 4.537,
+        "shrunk_avg": 4.511,
+        "delta": -0.029,
+        "count": 216,
+        "bonus": -0.4
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.471,
+        "shrunk_avg": 4.476,
+        "delta": 0.006,
+        "count": 206,
+        "bonus": 0.079
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.53,
+        "shrunk_avg": 4.506,
+        "delta": -0.024,
+        "count": 198,
+        "bonus": -0.336
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.711,
+        "shrunk_avg": 4.586,
+        "delta": -0.104,
+        "count": 166,
+        "bonus": -1.453
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 4.137,
+        "shrunk_avg": 4.333,
+        "delta": 0.149,
+        "count": 153,
+        "bonus": 2.092
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.517,
+        "shrunk_avg": 4.497,
+        "delta": -0.015,
+        "count": 145,
+        "bonus": -0.207
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.244,
+        "shrunk_avg": 4.391,
+        "delta": 0.091,
+        "count": 123,
+        "bonus": 1.269
+      }
+    },
+    "illbeats_draven_yuumi": {
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.143,
+        "shrunk_avg": 4.175,
+        "delta": 0.117,
+        "count": 740,
+        "bonus": 1.644
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.489,
+        "shrunk_avg": 4.407,
+        "delta": -0.114,
+        "count": 278,
+        "bonus": -1.603
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.163,
+        "shrunk_avg": 4.217,
+        "delta": 0.075,
+        "count": 276,
+        "bonus": 1.05
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.542,
+        "shrunk_avg": 4.428,
+        "delta": -0.136,
+        "count": 238,
+        "bonus": -1.899
+      },
+      "Gambler's Blade": {
+        "item": "Gambler's Blade",
+        "avg": 3.649,
+        "shrunk_avg": 3.954,
+        "delta": 0.339,
+        "count": 222,
+        "bonus": 4.741
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 4.53,
+        "shrunk_avg": 4.415,
+        "delta": -0.123,
+        "count": 213,
+        "bonus": -1.72
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.309,
+        "shrunk_avg": 4.301,
+        "delta": -0.008,
+        "count": 194,
+        "bonus": -0.117
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 4.276,
+        "shrunk_avg": 4.285,
+        "delta": 0.007,
+        "count": 156,
+        "bonus": 0.103
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.351,
+        "shrunk_avg": 4.318,
+        "delta": -0.025,
+        "count": 154,
+        "bonus": -0.355
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.15,
+        "shrunk_avg": 4.236,
+        "delta": 0.057,
+        "count": 133,
+        "bonus": 0.794
+      },
+      "Kraken's Fury": {
+        "item": "Kraken's Fury",
+        "avg": 4.25,
+        "shrunk_avg": 4.276,
+        "delta": 0.016,
+        "count": 120,
+        "bonus": 0.222
+      }
+    },
+    "hyperpop_teemo_tristana": {
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 3.973,
+        "shrunk_avg": 3.988,
+        "delta": 0.107,
+        "count": 1391,
+        "bonus": 1.499
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.168,
+        "shrunk_avg": 4.159,
+        "delta": -0.063,
+        "count": 1357,
+        "bonus": -0.889
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.38,
+        "shrunk_avg": 4.34,
+        "delta": -0.245,
+        "count": 1221,
+        "bonus": -3.427
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 3.934,
+        "shrunk_avg": 3.964,
+        "delta": 0.131,
+        "count": 863,
+        "bonus": 1.832
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.099,
+        "shrunk_avg": 4.098,
+        "delta": -0.003,
+        "count": 799,
+        "bonus": -0.042
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.305,
+        "shrunk_avg": 4.26,
+        "delta": -0.165,
+        "count": 727,
+        "bonus": -2.309
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 3.863,
+        "shrunk_avg": 3.92,
+        "delta": 0.175,
+        "count": 614,
+        "bonus": 2.449
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.136,
+        "shrunk_avg": 4.126,
+        "delta": -0.031,
+        "count": 610,
+        "bonus": -0.432
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.32,
+        "shrunk_avg": 4.257,
+        "delta": -0.162,
+        "count": 516,
+        "bonus": -2.267
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.119,
+        "shrunk_avg": 4.112,
+        "delta": -0.017,
+        "count": 496,
+        "bonus": -0.238
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 3.738,
+        "shrunk_avg": 3.854,
+        "delta": 0.241,
+        "count": 416,
+        "bonus": 3.377
+      },
+      "Jeweled Gauntlet": {
+        "item": "Jeweled Gauntlet",
+        "avg": 3.808,
+        "shrunk_avg": 3.908,
+        "delta": 0.187,
+        "count": 375,
+        "bonus": 2.622
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.257,
+        "shrunk_avg": 4.201,
+        "delta": -0.106,
+        "count": 373,
+        "bonus": -1.479
+      },
+      "Gambler's Blade": {
+        "item": "Gambler's Blade",
+        "avg": 3.535,
+        "shrunk_avg": 3.766,
+        "delta": 0.33,
+        "count": 286,
+        "bonus": 4.615
+      },
+      "Void Staff": {
+        "item": "Void Staff",
+        "avg": 3.767,
+        "shrunk_avg": 3.957,
+        "delta": 0.138,
+        "count": 146,
+        "bonus": 1.938
+      }
+    },
+    "jazz_smeech_bard_reroll": {
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.553,
+        "shrunk_avg": 4.528,
+        "delta": -0.132,
+        "count": 1066,
+        "bonus": -1.847
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.508,
+        "shrunk_avg": 4.488,
+        "delta": -0.092,
+        "count": 937,
+        "bonus": -1.294
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.327,
+        "shrunk_avg": 4.339,
+        "delta": 0.057,
+        "count": 909,
+        "bonus": 0.793
+      },
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.285,
+        "shrunk_avg": 4.307,
+        "delta": 0.089,
+        "count": 798,
+        "bonus": 1.246
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 4.436,
+        "shrunk_avg": 4.428,
+        "delta": -0.032,
+        "count": 793,
+        "bonus": -0.453
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.284,
+        "shrunk_avg": 4.308,
+        "delta": 0.088,
+        "count": 739,
+        "bonus": 1.23
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.397,
+        "shrunk_avg": 4.396,
+        "delta": -0.001,
+        "count": 580,
+        "bonus": -0.008
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.511,
+        "shrunk_avg": 4.481,
+        "delta": -0.085,
+        "count": 568,
+        "bonus": -1.189
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 4.254,
+        "shrunk_avg": 4.294,
+        "delta": 0.102,
+        "count": 511,
+        "bonus": 1.423
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.556,
+        "shrunk_avg": 4.508,
+        "delta": -0.112,
+        "count": 466,
+        "bonus": -1.567
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.479,
+        "shrunk_avg": 4.452,
+        "delta": -0.056,
+        "count": 409,
+        "bonus": -0.784
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.716,
+        "shrunk_avg": 4.605,
+        "delta": -0.21,
+        "count": 380,
+        "bonus": -2.935
+      },
+      "Last Whisper": {
+        "item": "Last Whisper",
+        "avg": 4.198,
+        "shrunk_avg": 4.267,
+        "delta": 0.129,
+        "count": 378,
+        "bonus": 1.807
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.556,
+        "shrunk_avg": 4.497,
+        "delta": -0.101,
+        "count": 338,
+        "bonus": -1.411
+      },
+      "Gold Collector": {
+        "item": "Gold Collector",
+        "avg": 4.161,
+        "shrunk_avg": 4.262,
+        "delta": 0.134,
+        "count": 267,
+        "bonus": 1.879
+      },
+      "Gambler's Blade": {
+        "item": "Gambler's Blade",
+        "avg": 4.045,
+        "shrunk_avg": 4.202,
+        "delta": 0.194,
+        "count": 247,
+        "bonus": 2.718
+      },
+      "Crownguard": {
+        "item": "Crownguard",
+        "avg": 4.55,
+        "shrunk_avg": 4.478,
+        "delta": -0.083,
+        "count": 231,
+        "bonus": -1.155
+      },
+      "Sunfire Cape": {
+        "item": "Sunfire Cape",
+        "avg": 4.088,
+        "shrunk_avg": 4.237,
+        "delta": 0.159,
+        "count": 215,
+        "bonus": 2.23
+      },
+      "Bard's Horn of the Traveler": {
+        "item": "Bard's Horn of the Traveler",
+        "avg": 5.11,
+        "shrunk_avg": 4.736,
+        "delta": -0.34,
+        "count": 182,
+        "bonus": -3.5
+      },
+      "Jeweled Gauntlet": {
+        "item": "Jeweled Gauntlet",
+        "avg": 4.019,
+        "shrunk_avg": 4.227,
+        "delta": 0.169,
+        "count": 162,
+        "bonus": 2.364
+      },
+      "Protector's Vow": {
+        "item": "Protector's Vow",
+        "avg": 3.878,
+        "shrunk_avg": 4.169,
+        "delta": 0.227,
+        "count": 156,
+        "bonus": 3.175
+      },
+      "Morellonomicon": {
+        "item": "Morellonomicon",
+        "avg": 4.483,
+        "shrunk_avg": 4.433,
+        "delta": -0.037,
+        "count": 147,
+        "bonus": -0.517
+      },
+      "Sterak's Gage": {
+        "item": "Sterak's Gage",
+        "avg": 4.273,
+        "shrunk_avg": 4.344,
+        "delta": 0.051,
+        "count": 143,
+        "bonus": 0.719
+      },
+      "Swiftstriker Emblem": {
+        "item": "Swiftstriker Emblem",
+        "avg": 4.504,
+        "shrunk_avg": 4.439,
+        "delta": -0.043,
+        "count": 133,
+        "bonus": -0.604
+      },
+      "Adaptive Helm": {
+        "item": "Adaptive Helm",
+        "avg": 4.611,
+        "shrunk_avg": 4.481,
+        "delta": -0.085,
+        "count": 131,
+        "bonus": -1.191
+      },
+      "Frontman Emblem": {
+        "item": "Frontman Emblem",
+        "avg": 4.567,
+        "shrunk_avg": 4.462,
+        "delta": -0.066,
+        "count": 127,
+        "bonus": -0.93
+      }
+    },
+    "producer_sona_collab_flex": {
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.401,
+        "shrunk_avg": 4.433,
+        "delta": 0.049,
+        "count": 304,
+        "bonus": 0.682
+      },
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.322,
+        "shrunk_avg": 4.394,
+        "delta": 0.088,
+        "count": 245,
+        "bonus": 1.23
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.844,
+        "shrunk_avg": 4.676,
+        "delta": -0.194,
+        "count": 231,
+        "bonus": -2.718
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.472,
+        "shrunk_avg": 4.477,
+        "delta": 0.005,
+        "count": 216,
+        "bonus": 0.071
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 4.537,
+        "shrunk_avg": 4.511,
+        "delta": -0.029,
+        "count": 216,
+        "bonus": -0.4
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.471,
+        "shrunk_avg": 4.476,
+        "delta": 0.006,
+        "count": 206,
+        "bonus": 0.079
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.53,
+        "shrunk_avg": 4.506,
+        "delta": -0.024,
+        "count": 198,
+        "bonus": -0.336
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.711,
+        "shrunk_avg": 4.586,
+        "delta": -0.104,
+        "count": 166,
+        "bonus": -1.453
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 4.137,
+        "shrunk_avg": 4.333,
+        "delta": 0.149,
+        "count": 153,
+        "bonus": 2.092
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.517,
+        "shrunk_avg": 4.497,
+        "delta": -0.015,
+        "count": 145,
+        "bonus": -0.207
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.244,
+        "shrunk_avg": 4.391,
+        "delta": 0.091,
+        "count": 123,
+        "bonus": 1.269
+      }
+    },
+    "8bit_hitmaker_missfortune": {
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.384,
+        "shrunk_avg": 4.438,
+        "delta": 0.034,
+        "count": 125,
+        "bonus": 0.476
+      }
+    },
+    "edm_juggernaut_vi_jax": {
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.553,
+        "shrunk_avg": 4.528,
+        "delta": -0.132,
+        "count": 1066,
+        "bonus": -1.847
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.508,
+        "shrunk_avg": 4.488,
+        "delta": -0.092,
+        "count": 937,
+        "bonus": -1.294
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.327,
+        "shrunk_avg": 4.339,
+        "delta": 0.057,
+        "count": 909,
+        "bonus": 0.793
+      },
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.285,
+        "shrunk_avg": 4.307,
+        "delta": 0.089,
+        "count": 798,
+        "bonus": 1.246
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 4.436,
+        "shrunk_avg": 4.428,
+        "delta": -0.032,
+        "count": 793,
+        "bonus": -0.453
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.284,
+        "shrunk_avg": 4.308,
+        "delta": 0.088,
+        "count": 739,
+        "bonus": 1.23
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.397,
+        "shrunk_avg": 4.396,
+        "delta": -0.001,
+        "count": 580,
+        "bonus": -0.008
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.511,
+        "shrunk_avg": 4.481,
+        "delta": -0.085,
+        "count": 568,
+        "bonus": -1.189
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 4.254,
+        "shrunk_avg": 4.294,
+        "delta": 0.102,
+        "count": 511,
+        "bonus": 1.423
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.556,
+        "shrunk_avg": 4.508,
+        "delta": -0.112,
+        "count": 466,
+        "bonus": -1.567
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.479,
+        "shrunk_avg": 4.452,
+        "delta": -0.056,
+        "count": 409,
+        "bonus": -0.784
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.716,
+        "shrunk_avg": 4.605,
+        "delta": -0.21,
+        "count": 380,
+        "bonus": -2.935
+      },
+      "Last Whisper": {
+        "item": "Last Whisper",
+        "avg": 4.198,
+        "shrunk_avg": 4.267,
+        "delta": 0.129,
+        "count": 378,
+        "bonus": 1.807
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.556,
+        "shrunk_avg": 4.497,
+        "delta": -0.101,
+        "count": 338,
+        "bonus": -1.411
+      },
+      "Gold Collector": {
+        "item": "Gold Collector",
+        "avg": 4.161,
+        "shrunk_avg": 4.262,
+        "delta": 0.134,
+        "count": 267,
+        "bonus": 1.879
+      },
+      "Gambler's Blade": {
+        "item": "Gambler's Blade",
+        "avg": 4.045,
+        "shrunk_avg": 4.202,
+        "delta": 0.194,
+        "count": 247,
+        "bonus": 2.718
+      },
+      "Crownguard": {
+        "item": "Crownguard",
+        "avg": 4.55,
+        "shrunk_avg": 4.478,
+        "delta": -0.083,
+        "count": 231,
+        "bonus": -1.155
+      },
+      "Sunfire Cape": {
+        "item": "Sunfire Cape",
+        "avg": 4.088,
+        "shrunk_avg": 4.237,
+        "delta": 0.159,
+        "count": 215,
+        "bonus": 2.23
+      },
+      "Bard's Horn of the Traveler": {
+        "item": "Bard's Horn of the Traveler",
+        "avg": 5.11,
+        "shrunk_avg": 4.736,
+        "delta": -0.34,
+        "count": 182,
+        "bonus": -3.5
+      },
+      "Jeweled Gauntlet": {
+        "item": "Jeweled Gauntlet",
+        "avg": 4.019,
+        "shrunk_avg": 4.227,
+        "delta": 0.169,
+        "count": 162,
+        "bonus": 2.364
+      },
+      "Protector's Vow": {
+        "item": "Protector's Vow",
+        "avg": 3.878,
+        "shrunk_avg": 4.169,
+        "delta": 0.227,
+        "count": 156,
+        "bonus": 3.175
+      },
+      "Morellonomicon": {
+        "item": "Morellonomicon",
+        "avg": 4.483,
+        "shrunk_avg": 4.433,
+        "delta": -0.037,
+        "count": 147,
+        "bonus": -0.517
+      },
+      "Sterak's Gage": {
+        "item": "Sterak's Gage",
+        "avg": 4.273,
+        "shrunk_avg": 4.344,
+        "delta": 0.051,
+        "count": 143,
+        "bonus": 0.719
+      },
+      "Swiftstriker Emblem": {
+        "item": "Swiftstriker Emblem",
+        "avg": 4.504,
+        "shrunk_avg": 4.439,
+        "delta": -0.043,
+        "count": 133,
+        "bonus": -0.604
+      },
+      "Adaptive Helm": {
+        "item": "Adaptive Helm",
+        "avg": 4.611,
+        "shrunk_avg": 4.481,
+        "delta": -0.085,
+        "count": 131,
+        "bonus": -1.191
+      },
+      "Frontman Emblem": {
+        "item": "Frontman Emblem",
+        "avg": 4.567,
+        "shrunk_avg": 4.462,
+        "delta": -0.066,
+        "count": 127,
+        "bonus": -0.93
+      }
+    },
+    "slayer_yone_yasuo_carry": {
+      "Slayer Emblem": {
+        "item": "Slayer Emblem",
+        "avg": 4.637,
+        "shrunk_avg": 4.535,
+        "delta": -0.262,
+        "count": 510,
+        "bonus": -3.5
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 3.981,
+        "shrunk_avg": 4.084,
+        "delta": 0.189,
+        "count": 365,
+        "bonus": 2.643
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.274,
+        "shrunk_avg": 4.274,
+        "delta": -0.001,
+        "count": 248,
+        "bonus": -0.009
+      },
+      "Hand Of Justice": {
+        "item": "Hand Of Justice",
+        "avg": 4.25,
+        "shrunk_avg": 4.261,
+        "delta": 0.012,
+        "count": 236,
+        "bonus": 0.174
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.285,
+        "shrunk_avg": 4.279,
+        "delta": -0.006,
+        "count": 228,
+        "bonus": -0.09
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.233,
+        "shrunk_avg": 4.253,
+        "delta": 0.02,
+        "count": 202,
+        "bonus": 0.283
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.426,
+        "shrunk_avg": 4.343,
+        "delta": -0.07,
+        "count": 169,
+        "bonus": -0.981
+      },
+      "Edge of Night": {
+        "item": "Edge of Night",
+        "avg": 4.416,
+        "shrunk_avg": 4.338,
+        "delta": -0.065,
+        "count": 166,
+        "bonus": -0.906
+      },
+      "Titan's Resolve": {
+        "item": "Titan's Resolve",
+        "avg": 4.416,
+        "shrunk_avg": 4.338,
+        "delta": -0.065,
+        "count": 166,
+        "bonus": -0.906
+      },
+      "Sterak's Gage": {
+        "item": "Sterak's Gage",
+        "avg": 4.157,
+        "shrunk_avg": 4.225,
+        "delta": 0.048,
+        "count": 140,
+        "bonus": 0.668
+      },
+      "Gold Collector": {
+        "item": "Gold Collector",
+        "avg": 3.863,
+        "shrunk_avg": 4.105,
+        "delta": 0.168,
+        "count": 139,
+        "bonus": 2.352
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.069,
+        "shrunk_avg": 4.192,
+        "delta": 0.081,
+        "count": 131,
+        "bonus": 1.132
+      }
+    },
+    "swiftstriker_kayle_jazz": {
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.059,
+        "shrunk_avg": 4.069,
+        "delta": 0.105,
+        "count": 2114,
+        "bonus": 1.464
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.283,
+        "shrunk_avg": 4.267,
+        "delta": -0.094,
+        "count": 1185,
+        "bonus": -1.312
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.132,
+        "shrunk_avg": 4.139,
+        "delta": 0.034,
+        "count": 956,
+        "bonus": 0.479
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.082,
+        "shrunk_avg": 4.099,
+        "delta": 0.074,
+        "count": 879,
+        "bonus": 1.041
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 4.295,
+        "shrunk_avg": 4.265,
+        "delta": -0.092,
+        "count": 620,
+        "bonus": -1.292
+      },
+      "Gambler's Blade": {
+        "item": "Gambler's Blade",
+        "avg": 3.633,
+        "shrunk_avg": 3.779,
+        "delta": 0.394,
+        "count": 539,
+        "bonus": 5.519
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.253,
+        "shrunk_avg": 4.231,
+        "delta": -0.058,
+        "count": 522,
+        "bonus": -0.807
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.055,
+        "shrunk_avg": 4.088,
+        "delta": 0.085,
+        "count": 508,
+        "bonus": 1.186
+      },
+      "Jeweled Gauntlet": {
+        "item": "Jeweled Gauntlet",
+        "avg": 4.184,
+        "shrunk_avg": 4.181,
+        "delta": -0.008,
+        "count": 506,
+        "bonus": -0.107
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.277,
+        "shrunk_avg": 4.242,
+        "delta": -0.069,
+        "count": 405,
+        "bonus": -0.969
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.134,
+        "shrunk_avg": 4.148,
+        "delta": 0.025,
+        "count": 373,
+        "bonus": 0.357
+      },
+      "Swiftstriker Emblem": {
+        "item": "Swiftstriker Emblem",
+        "avg": 4.21,
+        "shrunk_avg": 4.197,
+        "delta": -0.024,
+        "count": 371,
+        "bonus": -0.337
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.332,
+        "shrunk_avg": 4.275,
+        "delta": -0.101,
+        "count": 356,
+        "bonus": -1.419
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.2,
+        "shrunk_avg": 4.189,
+        "delta": -0.016,
+        "count": 290,
+        "bonus": -0.222
+      },
+      "Bard's Horn of the Traveler": {
+        "item": "Bard's Horn of the Traveler",
+        "avg": 4.008,
+        "shrunk_avg": 4.079,
+        "delta": 0.094,
+        "count": 265,
+        "bonus": 1.322
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.183,
+        "shrunk_avg": 4.178,
+        "delta": -0.005,
+        "count": 219,
+        "bonus": -0.069
+      },
+      "Protector's Vow": {
+        "item": "Protector's Vow",
+        "avg": 3.988,
+        "shrunk_avg": 4.09,
+        "delta": 0.084,
+        "count": 164,
+        "bonus": 1.169
+      },
+      "Pentakill Emblem": {
+        "item": "Pentakill Emblem",
+        "avg": 4.447,
+        "shrunk_avg": 4.295,
+        "delta": -0.122,
+        "count": 161,
+        "bonus": -1.711
+      },
+      "Red Buff": {
+        "item": "Red Buff",
+        "avg": 4.181,
+        "shrunk_avg": 4.176,
+        "delta": -0.003,
+        "count": 144,
+        "bonus": -0.044
+      },
+      "Void Staff": {
+        "item": "Void Staff",
+        "avg": 3.868,
+        "shrunk_avg": 4.049,
+        "delta": 0.124,
+        "count": 136,
+        "bonus": 1.731
+      },
+      "Striker's Flail": {
+        "item": "Striker's Flail",
+        "avg": 4.041,
+        "shrunk_avg": 4.123,
+        "delta": 0.05,
+        "count": 123,
+        "bonus": 0.706
+      },
+      "Sunfire Cape": {
+        "item": "Sunfire Cape",
+        "avg": 3.769,
+        "shrunk_avg": 4.021,
+        "delta": 0.152,
+        "count": 121,
+        "bonus": 2.135
+      }
+    },
+    "juggernaut_ashe_beachpop": {
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.08,
+        "shrunk_avg": 4.068,
+        "delta": -0.031,
+        "count": 499,
+        "bonus": -0.435
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 3.782,
+        "shrunk_avg": 3.855,
+        "delta": 0.181,
+        "count": 496,
+        "bonus": 2.538
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.135,
+        "shrunk_avg": 4.104,
+        "delta": -0.067,
+        "count": 430,
+        "bonus": -0.939
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 3.842,
+        "shrunk_avg": 3.908,
+        "delta": 0.128,
+        "count": 386,
+        "bonus": 1.795
+      },
+      "Infinity Edge": {
+        "item": "Infinity Edge",
+        "avg": 3.967,
+        "shrunk_avg": 3.993,
+        "delta": 0.044,
+        "count": 330,
+        "bonus": 0.61
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 3.997,
+        "shrunk_avg": 4.012,
+        "delta": 0.024,
+        "count": 307,
+        "bonus": 0.339
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.087,
+        "shrunk_avg": 4.066,
+        "delta": -0.029,
+        "count": 275,
+        "bonus": -0.411
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 3.889,
+        "shrunk_avg": 3.952,
+        "delta": 0.085,
+        "count": 271,
+        "bonus": 1.187
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.127,
+        "shrunk_avg": 4.086,
+        "delta": -0.049,
+        "count": 245,
+        "bonus": -0.693
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.081,
+        "shrunk_avg": 4.059,
+        "delta": -0.023,
+        "count": 209,
+        "bonus": -0.32
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 3.935,
+        "shrunk_avg": 3.986,
+        "delta": 0.051,
+        "count": 201,
+        "bonus": 0.711
+      },
+      "Last Whisper": {
+        "item": "Last Whisper",
+        "avg": 4.084,
+        "shrunk_avg": 4.06,
+        "delta": -0.023,
+        "count": 191,
+        "bonus": -0.323
+      },
+      "Guinsoo's Rageblade": {
+        "item": "Guinsoo's Rageblade",
+        "avg": 4.497,
+        "shrunk_avg": 4.259,
+        "delta": -0.223,
+        "count": 187,
+        "bonus": -3.116
+      },
+      "Crownguard": {
+        "item": "Crownguard",
+        "avg": 3.858,
+        "shrunk_avg": 3.961,
+        "delta": 0.076,
+        "count": 148,
+        "bonus": 1.063
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.037,
+        "shrunk_avg": 4.037,
+        "delta": -0.0,
+        "count": 136,
+        "bonus": -0.001
+      }
+    },
+    "bodyguard_jax_reroll": {
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 3.782,
+        "shrunk_avg": 3.876,
+        "delta": 0.318,
+        "count": 680,
+        "bonus": 4.452
+      },
+      "Titan's Resolve": {
+        "item": "Titan's Resolve",
+        "avg": 4.074,
+        "shrunk_avg": 4.105,
+        "delta": 0.089,
+        "count": 557,
+        "bonus": 1.239
+      },
+      "Bloodthirster": {
+        "item": "Bloodthirster",
+        "avg": 4.121,
+        "shrunk_avg": 4.147,
+        "delta": 0.047,
+        "count": 356,
+        "bonus": 0.655
+      },
+      "Bodyguard Emblem": {
+        "item": "Bodyguard Emblem",
+        "avg": 3.864,
+        "shrunk_avg": 3.985,
+        "delta": 0.209,
+        "count": 346,
+        "bonus": 2.925
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.559,
+        "shrunk_avg": 4.416,
+        "delta": -0.223,
+        "count": 311,
+        "bonus": -3.115
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.248,
+        "shrunk_avg": 4.225,
+        "delta": -0.032,
+        "count": 278,
+        "bonus": -0.442
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.07,
+        "shrunk_avg": 4.123,
+        "delta": 0.071,
+        "count": 271,
+        "bonus": 0.997
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.251,
+        "shrunk_avg": 4.227,
+        "delta": -0.033,
+        "count": 271,
+        "bonus": -0.459
+      },
+      "Archangel's Staff": {
+        "item": "Archangel's Staff",
+        "avg": 4.839,
+        "shrunk_avg": 4.531,
+        "delta": -0.337,
+        "count": 218,
+        "bonus": -3.5
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.175,
+        "shrunk_avg": 4.184,
+        "delta": 0.009,
+        "count": 211,
+        "bonus": 0.133
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.731,
+        "shrunk_avg": 4.45,
+        "delta": -0.256,
+        "count": 182,
+        "bonus": -3.5
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.132,
+        "shrunk_avg": 4.167,
+        "delta": 0.027,
+        "count": 159,
+        "bonus": 0.383
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.711,
+        "shrunk_avg": 4.396,
+        "delta": -0.202,
+        "count": 128,
+        "bonus": -2.825
+      },
+      "Hextech Gunblade": {
+        "item": "Hextech Gunblade",
+        "avg": 4.358,
+        "shrunk_avg": 4.256,
+        "delta": -0.062,
+        "count": 120,
+        "bonus": -0.863
+      }
+    },
+    "renegade_qiyana_reroll": {
+      "Hand Of Justice": {
+        "item": "Hand Of Justice",
+        "avg": 3.803,
+        "shrunk_avg": 3.837,
+        "delta": 0.215,
+        "count": 1243,
+        "bonus": 3.005
+      },
+      "Edge of Night": {
+        "item": "Edge of Night",
+        "avg": 3.714,
+        "shrunk_avg": 3.777,
+        "delta": 0.275,
+        "count": 879,
+        "bonus": 3.851
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.076,
+        "shrunk_avg": 4.07,
+        "delta": -0.018,
+        "count": 675,
+        "bonus": -0.254
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 3.864,
+        "shrunk_avg": 3.912,
+        "delta": 0.14,
+        "count": 581,
+        "bonus": 1.959
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.162,
+        "shrunk_avg": 4.131,
+        "delta": -0.079,
+        "count": 506,
+        "bonus": -1.104
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 3.942,
+        "shrunk_avg": 3.976,
+        "delta": 0.076,
+        "count": 450,
+        "bonus": 1.065
+      },
+      "Gold Collector": {
+        "item": "Gold Collector",
+        "avg": 3.767,
+        "shrunk_avg": 3.855,
+        "delta": 0.197,
+        "count": 447,
+        "bonus": 2.755
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 4.128,
+        "shrunk_avg": 4.099,
+        "delta": -0.047,
+        "count": 327,
+        "bonus": -0.663
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 4.131,
+        "shrunk_avg": 4.099,
+        "delta": -0.047,
+        "count": 297,
+        "bonus": -0.663
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.489,
+        "shrunk_avg": 4.309,
+        "delta": -0.257,
+        "count": 286,
+        "bonus": -3.5
+      },
+      "Renegade Emblem": {
+        "item": "Renegade Emblem",
+        "avg": 4.427,
+        "shrunk_avg": 4.272,
+        "delta": -0.22,
+        "count": 286,
+        "bonus": -3.085
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.314,
+        "shrunk_avg": 4.196,
+        "delta": -0.144,
+        "count": 245,
+        "bonus": -2.021
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.25,
+        "shrunk_avg": 4.158,
+        "delta": -0.106,
+        "count": 232,
+        "bonus": -1.488
+      },
+      "Evenshroud": {
+        "item": "Evenshroud",
+        "avg": 3.638,
+        "shrunk_avg": 3.852,
+        "delta": 0.2,
+        "count": 188,
+        "bonus": 2.807
+      },
+      "Striker's Flail": {
+        "item": "Striker's Flail",
+        "avg": 3.452,
+        "shrunk_avg": 3.788,
+        "delta": 0.264,
+        "count": 157,
+        "bonus": 3.693
+      }
+    },
+    "renegade_aurora_alistar": {
+      "Protector's Vow": {
+        "item": "Protector's Vow",
+        "avg": 3.825,
+        "shrunk_avg": 3.839,
+        "delta": 0.221,
+        "count": 3150,
+        "bonus": 3.091
+      },
+      "Spear of Shojin": {
+        "item": "Spear of Shojin",
+        "avg": 4.044,
+        "shrunk_avg": 4.048,
+        "delta": 0.012,
+        "count": 550,
+        "bonus": 0.164
+      },
+      "Chain Vest": {
+        "item": "Chain Vest",
+        "avg": 3.837,
+        "shrunk_avg": 3.897,
+        "delta": 0.163,
+        "count": 546,
+        "bonus": 2.281
+      },
+      "Tear Of The Goddess": {
+        "item": "Tear Of The Goddess",
+        "avg": 4.098,
+        "shrunk_avg": 4.087,
+        "delta": -0.027,
+        "count": 491,
+        "bonus": -0.38
+      },
+      "Jeweled Gauntlet": {
+        "item": "Jeweled Gauntlet",
+        "avg": 3.998,
+        "shrunk_avg": 4.016,
+        "delta": 0.044,
+        "count": 480,
+        "bonus": 0.61
+      },
+      "Giant's Belt": {
+        "item": "Giant's Belt",
+        "avg": 4.246,
+        "shrunk_avg": 4.189,
+        "delta": -0.129,
+        "count": 451,
+        "bonus": -1.809
+      },
+      "Needlessly Large Rod": {
+        "item": "Needlessly Large Rod",
+        "avg": 4.133,
+        "shrunk_avg": 4.11,
+        "delta": -0.05,
+        "count": 428,
+        "bonus": -0.702
+      },
+      "Gargoyle Stoneplate": {
+        "item": "Gargoyle Stoneplate",
+        "avg": 4.409,
+        "shrunk_avg": 4.28,
+        "delta": -0.221,
+        "count": 342,
+        "bonus": -3.09
+      },
+      "Recurve Bow": {
+        "item": "Recurve Bow",
+        "avg": 3.914,
+        "shrunk_avg": 3.976,
+        "delta": 0.083,
+        "count": 268,
+        "bonus": 1.166
+      },
+      "Negatron Cloak": {
+        "item": "Negatron Cloak",
+        "avg": 4.098,
+        "shrunk_avg": 4.081,
+        "delta": -0.022,
+        "count": 255,
+        "bonus": -0.301
+      },
+      "B.F. Sword": {
+        "item": "B.F. Sword",
+        "avg": 4.295,
+        "shrunk_avg": 4.186,
+        "delta": -0.127,
+        "count": 234,
+        "bonus": -1.776
+      },
+      "Sparring Gloves": {
+        "item": "Sparring Gloves",
+        "avg": 4.3,
+        "shrunk_avg": 4.186,
+        "delta": -0.126,
+        "count": 220,
+        "bonus": -1.763
+      },
+      "Morellonomicon": {
+        "item": "Morellonomicon",
+        "avg": 4.005,
+        "shrunk_avg": 4.031,
+        "delta": 0.029,
+        "count": 219,
+        "bonus": 0.403
+      },
+      "Spirit Visage": {
+        "item": "Spirit Visage",
+        "avg": 3.989,
+        "shrunk_avg": 4.026,
+        "delta": 0.033,
+        "count": 179,
+        "bonus": 0.468
+      },
+      "Void Staff": {
+        "item": "Void Staff",
+        "avg": 3.885,
+        "shrunk_avg": 3.991,
+        "delta": 0.069,
+        "count": 131,
+        "bonus": 0.965
+      },
+      "Renegade Emblem": {
+        "item": "Renegade Emblem",
+        "avg": 4.496,
+        "shrunk_avg": 4.229,
+        "delta": -0.17,
+        "count": 127,
+        "bonus": -2.373
+      }
+    }
+  }
+}

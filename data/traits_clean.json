@@ -1,0 +1,2171 @@
+[
+  {
+    "apiName": "DA_Akali_TrueDamage19_UniqueTrait",
+    "name": "Freestyle",
+    "en_name": "Freestyle",
+    "type": "unique",
+    "desc": "Akali nhận một nội tại khác nhau ở mỗi mặt của đĩa nhạc True Damage. Mặt A sinh vàng. Mặt B hồi máu người chơi.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Akali_TrueDamage19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_Freestyle"
+  },
+  {
+    "apiName": "DA_Alistar19_UniqueTrait",
+    "name": "Đồng Quê",
+    "en_name": "Country",
+    "type": "unique",
+    "desc": "Bắt đầu giao tranh: Nếu Alistar mạnh nhất của bạn có trên 450 Máu cộng thêm, hắn nhận 15% Chống Chịu.\n\nHiện Tại: Cộng Thêm",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Alistar19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Country"
+  },
+  {
+    "apiName": "DA_Amumu19_UniqueTrait",
+    "name": "Emo",
+    "en_name": "Emo",
+    "type": "unique",
+    "desc": "Amumu nhận 25/40/55 Giáp và Kháng Phép nếu bắt đầu giao tranh mà không có đồng minh liền kề.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Amumu19",
+        "unit_cost": 3
+      }
+    ],
+    "icon": "T_Amumu19_UniqueTrait_Icon"
+  },
+  {
+    "apiName": "DA_BaronNashor19_UniqueTrait",
+    "name": "Quái Vật Solo",
+    "en_name": "One Monster Band",
+    "type": "unique",
+    "desc": "Baron Nashor chiếm 2 vị trí trong đội hình và không thể bị cản phá.\n\nSau lần đầu tiên Baron Nashor tung chiêu, hắn bao phủ bàn cờ trong tiếng hát, đánh cắp 5%/30%/30% Sức Mạnh Công Kích, Sức Mạnh Phép Thuật, Tốc Độ Đánh và Tỉ Lệ Chí Mạng từ tất cả kẻ địch.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_BaronNashor19",
+        "unit_cost": 7
+      }
+    ],
+    "icon": "T_TraitIcon_19_OneMonsterBand"
+  },
+  {
+    "apiName": "DA_DrMundo19_UniqueTrait",
+    "name": "Hãng Đĩa",
+    "en_name": "Record Mogul",
+    "type": "unique",
+    "desc": "Nhận 1 Hợp Đồng Thu Âm ngay lập tức và sau mỗi 4 vòng. Tướng được ký hợp đồng nhận 5% Khuếch Đại Sát Thương và điểm hạ gục của họ trao cho Dr. Mundo 25 Máu vĩnh viễn.\n\nTổng Máu: \nHợp Đồng Tiếp Theo: /4\n\nHợp Đồng Thu Âm được trả lại khi bán hoặc đưa Nghệ Sĩ Thu Âm lên hàng chờ.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_DrMundo19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_RecordMogul"
+  },
+  {
+    "apiName": "DA_Garen19_UniqueTrait",
+    "name": "Synthwave",
+    "en_name": "Synthwave",
+    "type": "unique",
+    "desc": "Ở 35% Máu, nhận Lá Chắn trong 6 giây tương đương với 50% lượng Hồi Máu và Lá Chắn nhận được trong giao tranh này.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Garen19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Synthwave"
+  },
+  {
+    "apiName": "DA_Gwen19_UniqueTrait",
+    "name": "Du Dương",
+    "en_name": "Melodic Heart",
+    "type": "unique",
+    "desc": "Trong 12 giây đầu tiên của giao tranh, Gwen mạnh nhất của bạn sẽ được Màn Sương bao bọc và không thể bị các đòn đánh chọn làm mục tiêu. Đồng đội tăng 10% Chống Chịu khi đứng trong Màn Sương.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Gwen19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_MelodicHeart"
+  },
+  {
+    "apiName": "DA_Janna19_UniqueTrait",
+    "name": "Ân Phong",
+    "en_name": "Windblessed",
+    "type": "unique",
+    "desc": "Bắt Đầu Giao Tranh: Janna mạnh nhất của bạn phóng ra 1 cơn lốc di chuyển về phía trước, hất tung những kẻ địch trên đường bay trong 1.25/1.75/99 giây.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Janna19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_Windblessed"
+  },
+  {
+    "apiName": "DA_Malzahar19_UniqueTrait",
+    "name": "Nhạc Sĩ",
+    "en_name": "Composer",
+    "type": "unique",
+    "desc": "Nhạc Cụ có thể xuất hiện trong Cửa Hàng của bạn! Mỗi bậc độ hiếm có 1 nhạc cụ.\n\nVới mỗi nhạc cụ bạn sở hữu, đội của bạn nhận thêm 3% Sức Mạnh Phép Thuật. Malzahar nhận gấp đôi.\n\nNếu đã gây 60000 sát thương và bạn sở hữu đủ 5 nhạc cụ, Malzahar sẽ sáng tác nên kiệt tác của mình, mở khóa Baron Nashor.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Malzahar19",
+        "unit_cost": 3
+      }
+    ],
+    "icon": "T_TraitIcon_19_Composer"
+  },
+  {
+    "apiName": "DA_MissFortune19_UniqueTrait",
+    "name": "8-Bit",
+    "en_name": "8-Bit",
+    "type": "unique",
+    "desc": "Ghi nhận lượng sát thương đội của bạn gây ra, sát thương của Miss Fortune sẽ được tính gấp ba. Khi bạn vượt qua mức điểm cao, nhận 1 phần thưởng.\n\nĐiểm Hiện Tại: \n\nĐiểm Cao:\n 50000\n 80000\n 125000\n 175000\n 275000\n 500000\n 700000\n 1000000",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_MissFortune19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_MissFortune19_UniqueTrait_Icon"
+  },
+  {
+    "apiName": "DA_Nidalee19_UniqueTrait",
+    "name": "Mariachi",
+    "en_name": "Mariachi",
+    "type": "unique",
+    "desc": "Khi Nidalee có trên 75% Máu và thi triển Kỹ Năng, cô sẽ biến thành Dạng Báo và thi triển Tiệc Vồ Mồi. Nếu không, cô sẽ thi triển Vũ Điệu Đời Thường.\n\nBất cứ khi nào tụt xuống dưới 50% Máu, cô sẽ nhảy lùi ra xa và biến trở lại dạng Người.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Nidalee19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_Mariachi"
+  },
+  {
+    "apiName": "DA_Nunu19_UniqueTrait",
+    "name": "Disco",
+    "en_name": "Disco",
+    "type": "unique",
+    "desc": "Đội của bạn hồi 0.8% Máu tối đa mỗi giây. \n\nTiến vào trạng thái Cơn Sốt Disco sau 6 lần thi triển, cho đội của bạn 125% Tốc Độ Đánh.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Nunu19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_Disco"
+  },
+  {
+    "apiName": "DA_Rakan19_UniqueTrait",
+    "name": "Boy Band",
+    "en_name": "Boy Band",
+    "type": "unique",
+    "desc": "Rakan được hộ tống bởi 2/2/9/9 phân thân có thể đặt trên bàn đấu, mỗi phân thân sở hữu 50% Máu tối đa của Rakan, gây 30% sát thương và sao chép các trang bị hoàn chỉnh, Trang Bị Ánh Sáng và trang bị Ấn của anh.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Rakan19",
+        "unit_cost": 7
+      }
+    ],
+    "icon": "T_Rakan19_UniqueTrait_Icon"
+  },
+  {
+    "apiName": "DA_Rell19_UniqueTrait",
+    "name": "Phối Nhịp",
+    "en_name": "Beat Master",
+    "type": "unique",
+    "desc": "Ở mức 50% Máu, Rell lên ngựa và hồi đầy máu trong 1.5 giây.\n\nKhi cưỡi ngựa, Năng Lượng tối đa của cô giảm đi 45 và mỗi đòn đánh thứ 3 sẽ gây sát thương phép trên một đường thẳng bằng //500% tổng Giáp và Kháng Phép của cô.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Rell19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_Synchmancer"
+  },
+  {
+    "apiName": "DA_Seraphine19_IndieTrait",
+    "name": "Indie",
+    "en_name": "Indie",
+    "type": "unique",
+    "desc": "Sau giao tranh, Seraphine thu hút người theo dõi mới, cho bạn 1 tướng ngẫu nhiên.\n \nKhi bạn nâng 1 tướng lên 3 sao, cô ấy trở thành Tân Binh, nâng cấp Kỹ Năng của mình và cho bạn 1 phần thưởng đặc biệt dành cho người đăng ký.\n\nSau khi nâng 4 tướng lên 3 sao, cô ấy trở thành Siêu Sao!",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Seraphine19_Indie",
+        "unit_cost": 2
+      }
+    ],
+    "icon": "T_TraitIcon_19_Indie"
+  },
+  {
+    "apiName": "DA_Seraphine19_RisingStarTrait",
+    "name": "Tân Binh",
+    "en_name": "Rising Star",
+    "type": "unique",
+    "desc": "Sau giao tranh, Seraphine thu hút người theo dõi mới, cho bạn 1 tướng ngẫu nhiên.\n \nKhi bạn nâng 1 tướng lên 3 sao, cô ấy trở thành Tân Binh, nâng cấp Kỹ Năng của mình và cho bạn 1 phần thưởng đặc biệt dành cho người đăng ký.\n\nSau khi nâng 4 tướng lên 3 sao, cô ấy trở thành Siêu Sao!",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [],
+    "icon": "T_TraitIcon_19_RisingStar"
+  },
+  {
+    "apiName": "DA_Seraphine19_SuperstarTrait",
+    "name": "Siêu Sao",
+    "en_name": "Superstar",
+    "type": "unique",
+    "desc": "Sau giao tranh, Seraphine thu hút người theo dõi mới, cho bạn 1 tướng ngẫu nhiên. \n \nKhi bạn nâng 1 tướng lên 3 sao, cô ấy trở thành Tân Binh, nâng cấp Kỹ Năng của mình và cho bạn 1 phần thưởng đặc biệt dành cho người đăng ký. \n\nSau khi nâng 4 tướng lên 3 sao, cô ấy trở thành Siêu Sao!",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [],
+    "icon": "T_TraitIcon_19_Superstar"
+  },
+  {
+    "apiName": "DA_Sona19_UniqueTrait",
+    "name": "Nhà Sản Xuất",
+    "en_name": "Producer",
+    "type": "unique",
+    "desc": "Khi Sona được triển khai, chọn 1 ban nhạc để biểu diễn cùng, nhận tộc/hệ của ban nhạc đó.\n\nSona chuyển toàn bộ Sức Mạnh Công Kích và Tốc Độ Đánh cộng thêm thành Sức Mạnh Phép Thuật.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 1000,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Sona19",
+        "unit_cost": 7
+      }
+    ],
+    "icon": "T_TraitIcon_19_Producer"
+  },
+  {
+    "apiName": "DA_Teemo19_UniqueTrait",
+    "name": "Khuấy Động",
+    "en_name": "Hype Man",
+    "type": "unique",
+    "desc": "",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 1000,
+        "style": 6,
+        "desc": "Mỗi khi một tướng Hyperpop gây 2500 sát thương hoặc chịu 2500 sát thương, tích thêm 1 điểm Phấn Khích cho Hyperpop.\n\nĐiểm Phấn Khích Đã Tích Trong Giao Tranh Này:",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Teemo19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_HypeMan"
+  },
+  {
+    "apiName": "DA_TwistedFate19_UniqueTrait",
+    "name": "Tango",
+    "en_name": "Tango",
+    "type": "unique",
+    "desc": "Twisted Fate chọn đồng minh gần nhất làm Bạn Nhảy Tango. Cả hai bùng cháy đam mê, nhận thêm 15% Tốc Độ Đánh. Sát thương của họ gây Thiêu Đốt 1% và áp dụng Vết Thương Sâu 33% lên kẻ địch trong 3 giây.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_TwistedFate19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_Tango"
+  },
+  {
+    "apiName": "DA_Zeri19_UniqueTrait",
+    "name": "Goth",
+    "en_name": "Goth",
+    "type": "unique",
+    "desc": "Trong mỗi giao tranh, lần đầu Zeri mạnh nhất của bạn gây sát thương lên kẻ địch, những con dơi hút máu sẽ đánh cắp 8% Sức Mạnh Công Kích của mục tiêu và mang về cho cô.",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 300,
+        "style": 6,
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Zeri19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_Goth"
+  },
+  {
+    "apiName": "DA_Arcanist19",
+    "name": "Pháp Sư",
+    "en_name": "Arcanist",
+    "type": "class",
+    "desc": "Đội của bạn nhận Sức Mạnh Phép Thuật, tướng Pháp Sư nhận nhiều hơn.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 3,
+        "style": 1,
+        "desc": "(2) 12%, 0%/75% cho Pháp Sư",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 5,
+        "style": 3,
+        "desc": "(4) 18%, 0%/75% cho Pháp Sư",
+        "variables": {}
+      },
+      {
+        "minUnits": 6,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(6) 30%, 75% cho Pháp Sư",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Annie19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Karthus19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Mel19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Swain19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Vladimir19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Ziggs19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Zoe19",
+        "unit_cost": 1
+      }
+    ],
+    "icon": "T_Arcanist19"
+  },
+  {
+    "apiName": "DA_Bodyguard19",
+    "name": "Vệ Sĩ",
+    "en_name": "Bodyguard",
+    "type": "class",
+    "desc": "Khi còn ít nhất 1 tướng Vệ Sĩ sống sót, đội của bạn nhận 15 Giáp và Kháng Phép. Các tướng Vệ Sĩ nhận nhiều hơn.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 3,
+        "style": 1,
+        "desc": "(2) 22",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 5,
+        "style": 3,
+        "desc": "(4) 55",
+        "variables": {}
+      },
+      {
+        "minUnits": 6,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(6) 105",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Jax19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Kennen19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_KSante19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Leona19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Lillia19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Nasus19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Tibbers19",
+        "unit_cost": 3
+      }
+    ],
+    "icon": "T_TraitIcon_19_Bodyguard"
+  },
+  {
+    "apiName": "DA_Choreographer19",
+    "name": "Biên Đạo",
+    "en_name": "Choreographer",
+    "type": "class",
+    "desc": "Đồng minh bắt đầu ở 2 hàng trước sẽ nhận Lá Chắn. Tất cả các đồng minh khác sẽ nhận Khuếch Đại Sát Thương. Tướng Biên Đạo nhận gấp đôi.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(2) 150 Lá Chắn; 6%",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 3,
+        "desc": "(3) 225 Lá Chắn; 9%",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 4,
+        "style": 3,
+        "desc": "(4) 375 Lá Chắn; 13%",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(5) 550 Lá Chắn; 18%",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_19_Ahri",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Garen19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Lulu19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Nidalee19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Rakan19",
+        "unit_cost": 7
+      },
+      {
+        "unit": "DA_RenataGlasc19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Syndra19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Viego19",
+        "unit_cost": 3
+      }
+    ],
+    "icon": "T_TraitIcon_19_Choreographer"
+  },
+  {
+    "apiName": "DA_Collab19",
+    "name": "Collab",
+    "en_name": "Collab",
+    "type": "class",
+    "desc": "Tướng Collab được truyền cảm hứng sau khi nhận hoặc gây sát thương 8 lần, nhận Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.\n\nMỗi 7 lần truyền cảm hứng trong giao tranh người chơi, nhận bản sao của tướng Collab. (/7)",
+    "effects": [
+      {
+        "minUnits": 3,
+        "maxUnits": 4,
+        "style": 1,
+        "desc": "(3) 12%/22%",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(5) 22%",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Sona19",
+        "unit_cost": 7
+      }
+    ],
+    "icon": "T_TraitIcon_19_Collab"
+  },
+  {
+    "apiName": "DA_DemonVision19",
+    "name": "Rock",
+    "en_name": "Rock",
+    "type": null,
+    "desc": "",
+    "effects": [
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 1,
+        "desc": "(3) Triệu hồi Thần Tượng Hỏa Ngục.",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 4,
+        "style": 3,
+        "desc": "(4) Hắn hồi máu bằng 10% sát thương do tướng Rock gây ra.",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 6,
+        "style": 3,
+        "desc": "(5) Khi tung chiêu, hắn tung ra 1 phát bắn khổng lồ xuyên qua nhiều kẻ địch nhất!",
+        "variables": {}
+      },
+      {
+        "minUnits": 7,
+        "maxUnits": 300,
+        "style": 4,
+        "desc": "(7) Sau mỗi 3 giây nó tồn tại, 2 tia đạn bắn vào kẻ địch ở gần, lặp lại 18% sát thương các tướng Rock đã gây ra dưới dạng sát thương phép.",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Camille19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Locke19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Olaf19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Pyke19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Swain19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Varus19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Vayne19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Rock"
+  },
+  {
+    "apiName": "DA_EDM19",
+    "name": "EDM",
+    "en_name": "EDM",
+    "type": null,
+    "desc": "",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 300,
+        "style": 4,
+        "desc": "(2) Các Kỹ Năng EDM trở nên khó hơn, xịn hơn, nhanh hơn và mạnh mẽ hơn.",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Jax19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Vi19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_EDM"
+  },
+  {
+    "apiName": "DA_Encore19",
+    "name": "Encore",
+    "en_name": "Encore",
+    "type": "class",
+    "desc": "Khi các tướng Encore bắn ra đường đạn bằng Kỹ Năng của mình, họ bắn thêm một đường đạn với hiệu quả giảm đi.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 3,
+        "style": 1,
+        "desc": "(2) 0%/50% hiệu lực",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(4) 50% hiệu lực",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Ezreal19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Jhin19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Lucian19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Neeko19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Taliyah19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Varus19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Yuumi19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Encore"
+  },
+  {
+    "apiName": "DA_Frontman19",
+    "name": "Hát Chính",
+    "en_name": "Frontman",
+    "type": "class",
+    "desc": "Đội của bạn được tăng 100 Máu. Tướng Hát Chính được tăng nhiều hơn và lượng này tăng thêm sau lần thi triển đầu tiên.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 3,
+        "style": 1,
+        "desc": "(2) 15%, tăng lên thành 25%",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 5,
+        "style": 3,
+        "desc": "(4) 22%, tăng lên thành 40%",
+        "variables": {}
+      },
+      {
+        "minUnits": 6,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(6) 35%, tăng lên thành 60%",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Elise19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Galio19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Illaoi19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Kobuko19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Nunu19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Renekton19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Sett19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Shyvana19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Swain19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Thresh19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Frontman"
+  },
+  {
+    "apiName": "DA_GlitterBomb19",
+    "name": "Hyperpop",
+    "en_name": "Hyperpop",
+    "type": null,
+    "desc": "Tướng Hyperpop nhận Máu và Tốc Độ Đánh. Sau giao tranh người chơi, họ tạo ra 3/6/12/40 Phấn Khích dựa trên cấp sao của mình + 1 Phấn Khích với mỗi lần tham gia hạ gục.\n\nMỗi khi bạn đạt Cấp Phấn Khích mới, nhận các phần thưởng đặc biệt! Ở các mốc hệ cao hơn, nhận thêm Phấn Khích!",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(2) 100, 10%",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 3,
+        "desc": "(3) 0/100/200/350, 0%/10%/20%/33%, 1.5x Phấn Khích",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 4,
+        "style": 3,
+        "desc": "(4) 200, 20%, 2.5x Phấn Khích",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(5) 350, 33%, 3x Phấn Khích",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Kobuko19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Lulu19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Teemo19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Tristana19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Ziggs19",
+        "unit_cost": 1
+      }
+    ],
+    "icon": "T_TraitIcon_19_Hyperpop"
+  },
+  {
+    "apiName": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "en_name": "Heartsteel",
+    "type": null,
+    "desc": "",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(1) Các thành viên Heartsteel trao cho đội của bạn hiệu ứng thưởng.",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 4,
+        "style": 3,
+        "desc": "(3) Chọn 1 Bias, cường hóa Kỹ Năng của tướng đó.",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 6,
+        "style": 3,
+        "desc": "(5) Chọn Bias thứ 2.",
+        "variables": {}
+      },
+      {
+        "minUnits": 7,
+        "maxUnits": 6,
+        "style": 4,
+        "desc": "(7) Tướng Heartsteel nhận thêm 120% hiệu ứng thưởng Heartsteel đang kích hoạt.",
+        "variables": {}
+      },
+      {
+        "minUnits": 7,
+        "maxUnits": 300,
+        "style": 5,
+        "desc": "(7) Tướng Heartsteel nhận thêm 120% hiệu ứng thưởng Heartsteel đang kích hoạt.\nKim Cương: Hãy chuẩn bị tinh thần - HEARTSTEEL ĐÃ TRỞ LẠI!",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Alune19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Aphelios19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Ezreal19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Kayn19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_KSante19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Sett19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Sona19",
+        "unit_cost": 7
+      },
+      {
+        "unit": "DA_Yone19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Heartsteel"
+  },
+  {
+    "apiName": "DA_Heavenscale19",
+    "name": "Cổ Phong",
+    "en_name": "Gu Feng",
+    "type": null,
+    "desc": "Các tướng Cổ Phong nhận thêm chỉ số, tăng theo cấp độ người chơi của bạn.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(2) 2% và 2 mỗi cấp.",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 3,
+        "desc": "(3) và 2% mỗi cấp.",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 300,
+        "style": 4,
+        "desc": "(4) Chọn giữa 2 Cuộn Thư mà các tướng Cổ Phong có thể trang bị. 1 trong 2 Cuộn Thư sẽ mở ra một con đường nguy hiểm đến Cấp 11.",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Janna19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_LeeSin19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Wukong19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Xayah19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Heavenscale"
+  },
+  {
+    "apiName": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "en_name": "Hitmaker",
+    "type": "class",
+    "desc": "Tướng Hitmaker nhận 12% Sức Mạnh Công Kích. Những tướng Hitmaker có nhiều trang bị nhất trở thành Tai To Mặt Lớn, nhận thêm nhiều Sức Mạnh Công Kích hơn nữa.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 3,
+        "style": 1,
+        "desc": "(2) 0/2 Tai To Mặt Lớn, 0%/40%",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(4) 2 Tai To Mặt Lớn, 40%",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Jinx19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Lucian19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_MissFortune19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Senna19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Tristana19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Xayah19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Hitmaker"
+  },
+  {
+    "apiName": "DA_Illbeats19",
+    "name": "Illbeats",
+    "en_name": "Illbeats",
+    "type": null,
+    "desc": "Mở Bàn Phối Nhạc Illbeats để phân bổ Decibel. Tướng Illbeats nhận các chỉ số khác nhau tùy theo bản phối của bạn. Đội của bạn nhận 50% của bản phối.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(2) 10 Decibel",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 3,
+        "desc": "(3) 15 Decibel",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 300,
+        "style": 4,
+        "desc": "(4) 18 Decibel. Bản phối sẽ mạnh hơn 65%.",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Braum19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Draven19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Illaoi19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Yuumi19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Illbeats"
+  },
+  {
+    "apiName": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "en_name": "Ionic Spark",
+    "type": "origin",
+    "desc": "Người hâm mộ cổ vũ các thành viên Ionic Spark bằng cách tặng quà mỗi 4 giây. Các thành viên Ionic Spark nhận thêm Máu.",
+    "effects": [
+      {
+        "minUnits": 3,
+        "maxUnits": 4,
+        "style": 1,
+        "desc": "(3) 100; Những lá thư giúp hồi 2% Máu và cho thêm 7%",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 6,
+        "style": 3,
+        "desc": "(5) 225; Những món quà được cá nhân hóa, cho 22% hoặc 22%",
+        "variables": {}
+      },
+      {
+        "minUnits": 7,
+        "maxUnits": 9,
+        "style": 4,
+        "desc": "(7) 400; Sau mỗi 2 giao tranh người chơi, nhận vàng và 1 vật phẩm tiêu thụ!",
+        "variables": {}
+      },
+      {
+        "minUnits": 10,
+        "maxUnits": 1000,
+        "style": 5,
+        "desc": "(10) Người hâm mộ tràn lên sân khấu!",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Annie19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Aurora19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Briar19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Elise19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Gwen19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Jinx19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Lux19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Shyvana19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Sona19",
+        "unit_cost": 7
+      },
+      {
+        "unit": "DA_Tibbers19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Yunara19",
+        "unit_cost": 1
+      }
+    ],
+    "icon": "T_TraitIcon_19_IonicSpark"
+  },
+  {
+    "apiName": "DA_Jazz19",
+    "name": "Jazz",
+    "en_name": "Jazz",
+    "type": null,
+    "desc": "Với mỗi tộc/hệ đang kích hoạt (trừ những tộc/hệ độc nhất), đội của bạn nhận thêm Máu và Khuếch Đại Sát Thương.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(2) 1% , 1%",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 3,
+        "desc": "(3) 1.5% , 1.5%",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 300,
+        "style": 4,
+        "desc": "(4) 2% , 1.75%",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Bard19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Galio19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Lucian19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Smeech19",
+        "unit_cost": 7
+      }
+    ],
+    "icon": "T_TraitIcon_19_Jazz"
+  },
+  {
+    "apiName": "DA_Juggernaut19",
+    "name": "Dũng Sĩ",
+    "en_name": "Juggernaut",
+    "type": "class",
+    "desc": "Các tướng Dũng Sĩ nhận Chống Chịu, tăng thêm dựa trên Máu đã mất của họ.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 3,
+        "style": 1,
+        "desc": "(2) 18% - 25%",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 5,
+        "style": 3,
+        "desc": "(4) 28% - 35%",
+        "variables": {}
+      },
+      {
+        "minUnits": 6,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(6) 35% - 48%",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Annie19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Braum19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Ekko19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Gragas19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Olaf19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Taric19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Vi19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Yorick19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Zac19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Juggernaut"
+  },
+  {
+    "apiName": "DA_KDA19",
+    "name": "K/DA",
+    "en_name": "K/DA",
+    "type": null,
+    "desc": "Các tướng K/DA phát hành bài hát mới dựa trên tổng cấp sao của họ. Khi bắt đầu giao tranh và sau 8 giây, họ nhận sức mạnh với mỗi bài hát của mình.",
+    "effects": [
+      {
+        "minUnits": 3,
+        "maxUnits": 4,
+        "style": 1,
+        "desc": "(3) POP/STARS: Kỹ Năng tiêu hao ít hơn 10% Năng Lượng.",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 6,
+        "style": 3,
+        "desc": "(5) DRUM GO DUM: 12% Lá chắn trong 8 giây.",
+        "variables": {}
+      },
+      {
+        "minUnits": 7,
+        "maxUnits": 9,
+        "style": 3,
+        "desc": "(7) VILLAIN: 45% giảm dần theo thời gian trong 8 giây.",
+        "variables": {}
+      },
+      {
+        "minUnits": 10,
+        "maxUnits": 12,
+        "style": 3,
+        "desc": "(10) I'LL SHOW YOU: Cường hóa tất cả hiệu ứng trước đó thêm 1.25.",
+        "variables": {}
+      },
+      {
+        "minUnits": 13,
+        "maxUnits": 14,
+        "style": 3,
+        "desc": "(13) WATCH ME: Làm Choáng tất cả kẻ địch trong 0.8 giây.",
+        "variables": {}
+      },
+      {
+        "minUnits": 15,
+        "maxUnits": 20,
+        "style": 4,
+        "desc": "(15) FIRESTARTER: Kẻ địch chịu 8% sát thương phép theo Máu tối đa trong 8 giây.",
+        "variables": {}
+      },
+      {
+        "minUnits": 21,
+        "maxUnits": 300,
+        "style": 5,
+        "desc": "(21) GIRLS: Các thành viên K/DA thăng lên 4 sao.",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_19_Ahri",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_AkaliKDA19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Evelynn19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Gragas19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Kaisa19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Leona19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Lillia19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Neeko19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Sona19",
+        "unit_cost": 7
+      }
+    ],
+    "icon": "T_TraitIcon_19_KDA"
+  },
+  {
+    "apiName": "DA_Manager19",
+    "name": "Quản Lý",
+    "en_name": "Manager",
+    "type": "class",
+    "desc": "Nhận 1 ô hào quang. Đồng minh đứng trên ô đó nhận hiệu ứng thưởng khi bắt đầu giao tranh và sau mỗi 5 giây.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(2) 6%",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 4,
+        "desc": "(3) VÀ 8 Năng Lượng",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(4) VÀ họ rơi ra 1 Vàng! (Tổng cộng: )",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Alune19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_DrMundo19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Leona19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Manager"
+  },
+  {
+    "apiName": "DA_Mosher19",
+    "name": "Đồ Tể",
+    "en_name": "Slayer",
+    "type": "class",
+    "desc": "Tướng Đồ Tể nhận Tốc Độ Đánh và Hút Máu Toàn Phần, tăng thêm tối đa 100% dựa trên lượng Máu đã mất của họ.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 3,
+        "style": 1,
+        "desc": "(2) 20%, 8%",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 5,
+        "style": 3,
+        "desc": "(4) 35%, 10%",
+        "variables": {}
+      },
+      {
+        "minUnits": 6,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(6) 55%, 12%",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Briar19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Camille19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Katarina19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Kayn19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Smeech19",
+        "unit_cost": 7
+      },
+      {
+        "unit": "DA_Viego19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Yasuo19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Yone19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Slayer"
+  },
+  {
+    "apiName": "DA_MysticInstrument19",
+    "name": "Nhạc Cụ",
+    "en_name": "Mystical Instrument",
+    "type": "class",
+    "desc": "Thu thập cả 5 Nhạc Cụ để viết nên tuyệt tác của Malzahar và mở khóa Baron Nashor!\n\nKhông thể triển khai trong giao tranh.",
+    "effects": [
+      {
+        "minUnits": 0,
+        "maxUnits": 300,
+        "style": 1,
+        "variables": {}
+      }
+    ],
+    "units": [],
+    "icon": "T_TraitIcon_19_Composer"
+  },
+  {
+    "apiName": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "en_name": "Beach Pop",
+    "type": null,
+    "desc": "Nhận các nhạc cụ có thể đặt trên bàn đấu để cường hóa đồng minh liền kề. Đồng minh được cường hóa hồi 2% Máu mỗi 3 giây.\n\nTướng Beach Pop được cường hóa nhận Tốc Độ Đánh và hồi Năng Lượng mỗi 3 giây.",
+    "effects": [
+      {
+        "minUnits": 0,
+        "maxUnits": 300,
+        "style": 1,
+        "desc": "Placeholder so validation lets me chuck it in",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Ashe19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Graves19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Renekton19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Syndra19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Taliyah19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Taric19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Zac19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Zoe19",
+        "unit_cost": 1
+      }
+    ],
+    "icon": "T_TraitIcon_19_BeachPop"
+  },
+  {
+    "apiName": "DA_Pentakill19",
+    "name": "Pentakill",
+    "en_name": "Pentakill",
+    "type": null,
+    "desc": "Các thành viên Pentakill nhận Sức Mạnh Công Kích và Sức Mạnh Phép Thuật.\n\nMột số kẻ địch đầu tiên tụt xuống dưới 10% Máu sẽ bị hành quyết và triệu hồi 1 ma sương đồng minh thế chỗ.",
+    "effects": [
+      {
+        "minUnits": 3,
+        "maxUnits": 4,
+        "style": 1,
+        "desc": "(3) 0%/30%/35%/35% , 2 kẻ địch",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 6,
+        "style": 3,
+        "desc": "(5) 30% , 0/2/4/4 kẻ địch",
+        "variables": {}
+      },
+      {
+        "minUnits": 7,
+        "maxUnits": 6,
+        "style": 4,
+        "desc": "(7) 35% , 4 kẻ địch. Kẻ địch đầu tiên bị hạ gục thay vào đó sẽ triệu hồi Nữ Kỵ Sĩ Thép.",
+        "variables": {}
+      },
+      {
+        "minUnits": 7,
+        "maxUnits": 1000,
+        "style": 5,
+        "desc": "(7) 35% . MA SƯƠNG XÂU XÉ!!!!!!!",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Gnar19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Karthus19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Kayle19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Mordekaiser19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Olaf19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Sona19",
+        "unit_cost": 7
+      },
+      {
+        "unit": "DA_Viego19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Yorick19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Pentakill"
+  },
+  {
+    "apiName": "DA_Prodigy19",
+    "name": "Phi Thường",
+    "en_name": "Prodigy",
+    "type": "class",
+    "desc": "Đội của bạn nhận 1 Hồi Năng Lượng. Tướng Phi Thường nhận nhiều hơn.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(2) 2",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 3,
+        "desc": "(3) 3",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 4,
+        "style": 3,
+        "desc": "(4) 5",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(5) 6; Đồng minh thấp Máu nhất sẽ hồi máu bằng 10% sát thương gây ra bởi các kỹ năng của tướng Phi Thường.",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Alune19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Ekko19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Janna19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Lux19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Malzahar19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Neeko19",
+        "unit_cost": 1
+      }
+    ],
+    "icon": "T_TraitIcon_19_Prodigy"
+  },
+  {
+    "apiName": "DA_Renegade19",
+    "name": "Ngoại Đạo",
+    "en_name": "Renegade",
+    "type": "class",
+    "desc": "Tướng Ngoại Đạo được tăng Chuẩn Xác, Tỉ Lệ Chí Mạng và Sát Thương Chí Mạng.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(2) 15%, 12%",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 3,
+        "desc": "(3) 15%/25%/35%, 12%/20%/22%",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 4,
+        "style": 3,
+        "desc": "(4) 25%, 20%",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(5) 35%, 22% Ngoài ra, Ngoại Đạo nhận 10% Chống Chịu.",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Aurora19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Evelynn19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Graves19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Pyke19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Qiyana19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Samira19",
+        "unit_cost": 2
+      }
+    ],
+    "icon": "T_TraitIcon_19_Renegade"
+  },
+  {
+    "apiName": "DA_RnB19",
+    "name": "R&B",
+    "en_name": "R&B",
+    "type": null,
+    "desc": "",
+    "effects": [
+      {
+        "minUnits": 1,
+        "maxUnits": 1,
+        "style": 1,
+        "desc": "(1) Đội của bạn chịu ít hơn 6% sát thương từ các Kỹ Năng.",
+        "variables": {}
+      },
+      {
+        "minUnits": 2,
+        "maxUnits": 300,
+        "style": 4,
+        "desc": "(2) Mel và Rell mạnh nhất của bạn được liên kết linh hồn. 70% sát thương Mel phải nhận sẽ được chuyển sang Rell. Rell hồi máu bằng 25% sát thương do Mel gây ra.",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Mel19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Rell19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_RnB"
+  },
+  {
+    "apiName": "DA_Swiftstriker19",
+    "name": "Tốc Kích",
+    "en_name": "Swiftstriker",
+    "type": "class",
+    "desc": "Đội của bạn nhận thêm 10% Tốc Độ Đánh. \n\nTướng Tốc Kích nhận nhiều hơn sau mỗi 2 giây, tối đa 5 lần.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(2) 5% mỗi cộng dồn",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 3,
+        "desc": "(3) 8% mỗi cộng dồn",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 4,
+        "style": 3,
+        "desc": "(4) 0%/5%/8%/22% mỗi cộng dồn",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(5) 22% mỗi cộng dồn",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Ashe19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Bard19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Jax19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Kayle19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Locke19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Yunara19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Zeri19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Ziggs19",
+        "unit_cost": 1
+      }
+    ],
+    "icon": "T_TraitIcon_19_Swiftstriker"
+  },
+  {
+    "apiName": "DA_Trickshot19",
+    "name": "Xạ Thuật Sư",
+    "en_name": "Trickshot",
+    "type": "class",
+    "desc": "Đòn Đánh và Kỹ Năng của tướng Xạ Thuật Sư có thể nảy bật. Mỗi lần nảy sẽ gây một phần sát thương của lần nảy bật trước đó.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "(2) 1 lần nảy; 22% sát thương trước đó",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 3,
+        "style": 3,
+        "desc": "(3) 1 lần nảy; 30% sát thương của lần trước",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 300,
+        "style": 4,
+        "desc": "(4) 2 lần nảy; 30% sát thương của lần trước",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Draven19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Gnar19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Kaisa19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Samira19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_TwistedFate19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Vayne19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Trickshot"
+  },
+  {
+    "apiName": "DA_TrueDamage19",
+    "name": "True Damage",
+    "en_name": "True Damage",
+    "type": null,
+    "desc": "Khi ở Mặt A, nhận Hào Nhoáng khi thắng giao tranh người chơi. Khi ở Mặt B, nhận Hào Nhoáng khi thua.\n\nMỗi 4 vòng, hãy chọn chuyển Hào Nhoáng thành phần thưởng hoặc Tiếp Tục Vươn Lên.",
+    "effects": [
+      {
+        "minUnits": 3,
+        "maxUnits": 2,
+        "style": 1,
+        "desc": "Mặt A: Thắng\n3) Các thành viên True Damage gây 18%/30%/67% sát thương chuẩn cộng thêm. Nhận 2/4/10 Hào Nhoáng khi hạ gục + 15 nếu bạn thắng giao tranh.",
+        "variables": {}
+      },
+      {
+        "minUnits": 3,
+        "maxUnits": 4,
+        "style": 1,
+        "desc": "Mặt B: Thua\n3) Sau khi thua, nhận 20 Hào Nhoáng + 4 cho mỗi trận thua liên tiếp ở Mặt B. Nếu bạn thắng, mất đi 20% Hào Nhoáng.",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 4,
+        "style": 4,
+        "desc": "5) 30% sát thương chuẩn. 4 Hào Nhoáng khi hạ gục + 20 nếu bạn thắng giao tranh.",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 4,
+        "style": 5,
+        "desc": "5) 67% sát thương chuẩn. 10 Hào Nhoáng khi hạ gục + 30 nếu bạn thắng giao tranh.\nKim Cương: KNOW MY NAME vang lên từ máy phát nhạc!\nCác thành viên True Damage gây 99% sát thương chuẩn cộng thêm và nhận gấp đôi hào nhoáng.",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 4,
+        "style": 4,
+        "desc": "5) Mỗi vòng đấu sau giao tranh, hồi 2 Máu người chơi và nhận 2 XP.",
+        "variables": {}
+      },
+      {
+        "minUnits": 5,
+        "maxUnits": 1000,
+        "style": 5,
+        "desc": "5) Mỗi vòng sau giao tranh, hồi 2 Máu người chơi và nhận 2 XP.\nKim Cương: GIANTS vang lên từ máy phát nhạc!\nCác thành viên True Damage gây 99% sát thương chuẩn cộng thêm và rớt ra vàng khi hạ gục.",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Akali_TrueDamage19",
+        "unit_cost": 5
+      },
+      {
+        "unit": "DA_Ekko19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Kennen19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Qiyana19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Senna19",
+        "unit_cost": 3
+      },
+      {
+        "unit": "DA_Sona19",
+        "unit_cost": 7
+      },
+      {
+        "unit": "DA_Yasuo19",
+        "unit_cost": 4
+      }
+    ],
+    "icon": "T_TraitIcon_19_Truedamage"
+  },
+  {
+    "apiName": "DA_Virtuosos19",
+    "name": "Cổ Điển",
+    "en_name": "Classical",
+    "type": null,
+    "desc": "Các tướng Cổ Điển sẽ Mê Hoặc kẻ địch theo những cách độc đáo. Họ nhận Khuếch Đại Sát Thương, tăng thêm 1% sau mỗi 6 giây kẻ địch bị Mê Hoặc.",
+    "effects": [
+      {
+        "minUnits": 2,
+        "maxUnits": 3,
+        "style": 1,
+        "desc": "(2) 8%; kẻ bị Mê Hoặc gây ít đi10% sát thương.",
+        "variables": {}
+      },
+      {
+        "minUnits": 4,
+        "maxUnits": 5,
+        "style": 3,
+        "desc": "(4) 20%; những kẻ bị Mê Hoặc sẽ ném hoa hồng khi bị hạ gục, hồi máu cho một tướng Cổ Điển bằng 10%",
+        "variables": {}
+      },
+      {
+        "minUnits": 6,
+        "maxUnits": 1000,
+        "style": 4,
+        "desc": "(6) 35%; những kẻ bị Mê Hoặc có 15% tỉ lệ tham gia vào hàng chờ của bạn khi bị hạ gục.",
+        "variables": {}
+      }
+    ],
+    "units": [
+      {
+        "unit": "DA_Jhin19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Katarina19",
+        "unit_cost": 1
+      },
+      {
+        "unit": "DA_Nasus19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_RenataGlasc19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Samira19",
+        "unit_cost": 2
+      },
+      {
+        "unit": "DA_Thresh19",
+        "unit_cost": 4
+      },
+      {
+        "unit": "DA_Vladimir19",
+        "unit_cost": 5
+      }
+    ],
+    "icon": "T_TraitIcon_19_Virtuoso"
+  }
+]

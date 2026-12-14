@@ -1,0 +1,6 @@
+id=tft_ue5_bridge
+name=TFT UE5 Direct RPC Bridge
+version=v1.0.0
+versionCode=1
+author=local
+description=Zygisk GameThread ProcessEvent RPC bridge for TFT Mobile (zero-drag unit/item/loot/carousel/shop control).

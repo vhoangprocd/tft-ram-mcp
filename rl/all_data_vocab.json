@@ -1,0 +1,1234 @@
+{
+  "champ_vocab": [
+    "Accordion",
+    "Ahri",
+    "Akali",
+    "Alistar",
+    "Alune",
+    "Amumu",
+    "Annie",
+    "Aphelios",
+    "Ashe",
+    "Aurora",
+    "Bard",
+    "Baron Nashor",
+    "Braum",
+    "Briar",
+    "Camille",
+    "Cello",
+    "Dr. Mundo",
+    "Draven",
+    "Drum",
+    "Ekko",
+    "Elise",
+    "Evelynn",
+    "Ezreal",
+    "Galio",
+    "Garen",
+    "Gnar",
+    "Golem",
+    "Gragas",
+    "Graves",
+    "Gwen",
+    "Illaoi",
+    "Janna",
+    "Jax",
+    "Jhin",
+    "Jinx",
+    "K'Sante",
+    "Kai'Sa",
+    "Karthus",
+    "Katarina",
+    "Kayle",
+    "Kayn",
+    "Kennen",
+    "Kobuko",
+    "Lee Sin",
+    "Leona",
+    "Lillia",
+    "Locke",
+    "Lucian",
+    "Lulu",
+    "Lux",
+    "Malzahar",
+    "Mel",
+    "Miss Fortune",
+    "Mordekaiser",
+    "Nasus",
+    "Neeko",
+    "Nidalee",
+    "Nunu & Willump",
+    "Olaf",
+    "Pyke",
+    "Qiyana",
+    "Rakan",
+    "Rell",
+    "Renata Glasc",
+    "Renekton",
+    "Riff Herald",
+    "Samira",
+    "Senna",
+    "Seraphine",
+    "Sett",
+    "Shyvana",
+    "Smeech",
+    "Sona",
+    "Swain",
+    "Syndra",
+    "Taliyah",
+    "Taric",
+    "Teemo",
+    "The Beast Who Devours All Song",
+    "Thresh",
+    "Tibbers",
+    "Tristana",
+    "Trumpet",
+    "Twisted Fate",
+    "Varus",
+    "Vayne",
+    "Vi",
+    "Viego",
+    "Vladimir",
+    "Wukong",
+    "Xayah",
+    "Yasuo",
+    "Yone",
+    "Yorick",
+    "Yunara",
+    "Yuumi",
+    "Zac",
+    "Zeri",
+    "Ziggs",
+    "Zoe"
+  ],
+  "trait_vocab": [
+    "8-Bit",
+    "Arcanist",
+    "Beat Master",
+    "Bodyguard",
+    "Boy Band",
+    "Choreographer",
+    "Classical",
+    "Collab",
+    "Composer",
+    "Country",
+    "Disco",
+    "EDM",
+    "Emo",
+    "Encore",
+    "Freestyle",
+    "Frontman",
+    "Goth",
+    "Gu Feng",
+    "Heartsteel",
+    "Hitmaker",
+    "Hype Man",
+    "Hyperpop",
+    "Illbeats",
+    "Indie",
+    "Ionic Spark",
+    "Jazz",
+    "Juggernaut",
+    "K/DA",
+    "Manager",
+    "Mariachi",
+    "Melodic Heart",
+    "One Monster Band",
+    "Pentakill",
+    "Prodigy",
+    "Producer",
+    "R&B",
+    "Record Mogul",
+    "Renegade",
+    "Rising Star",
+    "Rock",
+    "Slayer",
+    "Superstar",
+    "Swiftstriker",
+    "Synthwave",
+    "Tango",
+    "Trickshot",
+    "True Damage",
+    "Windblessed"
+  ],
+  "trait_bps": {
+    "Freestyle": [
+      1
+    ],
+    "Country": [
+      1
+    ],
+    "Emo": [
+      1
+    ],
+    "One Monster Band": [
+      1
+    ],
+    "Record Mogul": [
+      1
+    ],
+    "Synthwave": [
+      1
+    ],
+    "Melodic Heart": [
+      1
+    ],
+    "Windblessed": [
+      1
+    ],
+    "Composer": [
+      1
+    ],
+    "8-Bit": [
+      1
+    ],
+    "Mariachi": [
+      1
+    ],
+    "Disco": [
+      1
+    ],
+    "Boy Band": [
+      1
+    ],
+    "Beat Master": [
+      1
+    ],
+    "Indie": [
+      1
+    ],
+    "Rising Star": [
+      1
+    ],
+    "Superstar": [
+      1
+    ],
+    "Producer": [
+      1
+    ],
+    "Hype Man": [
+      1
+    ],
+    "Tango": [
+      1
+    ],
+    "Goth": [
+      1
+    ],
+    "Arcanist": [
+      2,
+      4,
+      6
+    ],
+    "Bodyguard": [
+      2,
+      4,
+      6
+    ],
+    "Choreographer": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "Collab": [
+      3,
+      5
+    ],
+    "Rock": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "EDM": [
+      2
+    ],
+    "Encore": [
+      2,
+      4
+    ],
+    "Frontman": [
+      2,
+      4,
+      6
+    ],
+    "Hyperpop": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "Heartsteel": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "Gu Feng": [
+      2,
+      3,
+      4
+    ],
+    "Hitmaker": [
+      2,
+      4
+    ],
+    "Illbeats": [
+      2,
+      3,
+      4
+    ],
+    "Ionic Spark": [
+      3,
+      5,
+      7,
+      10
+    ],
+    "Jazz": [
+      2,
+      3,
+      4
+    ],
+    "Juggernaut": [
+      2,
+      4,
+      6
+    ],
+    "K/DA": [
+      3,
+      5,
+      7,
+      10,
+      13,
+      15,
+      21
+    ],
+    "Manager": [
+      2,
+      3,
+      4
+    ],
+    "Slayer": [
+      2,
+      4,
+      6
+    ],
+    "Pentakill": [
+      3,
+      5,
+      7
+    ],
+    "Prodigy": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "Renegade": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "R&B": [
+      1,
+      2
+    ],
+    "Swiftstriker": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "Trickshot": [
+      2,
+      3,
+      4
+    ],
+    "True Damage": [
+      3,
+      5
+    ],
+    "Classical": [
+      2,
+      4,
+      6
+    ]
+  },
+  "item_vocab": [
+    "Adaptive Helm",
+    "Arcanist Emblem",
+    "Archangel's Staff",
+    "B.F. Sword",
+    "Bard's Horn of the Traveler",
+    "Beach Pop Emblem",
+    "Blighting Jewel",
+    "Bloodthirster",
+    "Blue Buff",
+    "Bodyguard Emblem",
+    "Bramble Vest",
+    "Chain Vest",
+    "Chalice of Power",
+    "Choreographer Emblem",
+    "Classical Emblem",
+    "Crownguard",
+    "Dawncore",
+    "Death's Defiance",
+    "Deathblade",
+    "Dragon's Claw",
+    "Edge of Night",
+    "Eternal Pact",
+    "Evenshroud",
+    "Fishbones",
+    "Flickerblades",
+    "Frontman Emblem",
+    "Gambler's Blade",
+    "Gargoyle Stoneplate",
+    "Giant Slayer",
+    "Giant's Belt",
+    "Gold Collector",
+    "Guinsoo's Rageblade",
+    "Hand Of Justice",
+    "Heartsteel Emblem",
+    "Hellfire Hatchet",
+    "Hextech Gunblade",
+    "Hitmaker Emblem",
+    "Horizon Focus",
+    "IllBeats Emblem",
+    "Infinity Edge",
+    "Infinity Force",
+    "Ionic Spark",
+    "Ionic Spark Emblem",
+    "Jazz Emblem",
+    "Jeweled Gauntlet",
+    "Juggernaut Emblem",
+    "K/DA Emblem",
+    "Kraken's Fury",
+    "Last Whisper",
+    "Lich Bane",
+    "Luden's Tempest",
+    "Manager Emblem",
+    "Manazane",
+    "Mittens",
+    "Mogul's Mail",
+    "Morellonomicon",
+    "Nashor's Tooth",
+    "Needlessly Large Rod",
+    "Negatron Cloak",
+    "Pentakill Emblem",
+    "Prodigy Emblem",
+    "Protector's Vow",
+    "Quicksilver",
+    "Rabadon's Deathcap",
+    "Radiant Bloodthirster",
+    "Radiant Blue Buff",
+    "Radiant Deathblade",
+    "Radiant Edge of Night",
+    "Radiant Gargoyle Stoneplate",
+    "Radiant Giant Slayer",
+    "Radiant Guinsoo's Rageblade",
+    "Radiant Hand of Justice",
+    "Radiant Infinity Edge",
+    "Radiant Jeweled Gauntlet",
+    "Radiant Kraken's Fury",
+    "Radiant Last Whisper",
+    "Radiant Rabadon's Deathcap",
+    "Radiant Spear of Shojin",
+    "Radiant Spirit Visage",
+    "Radiant Sterak's Gage",
+    "Radiant Striker's Flail",
+    "Radiant Thief's Gloves",
+    "Radiant Warmog's Armor",
+    "Randuin's Omen",
+    "Rapid Firecannon",
+    "Recurve Bow",
+    "Red Buff",
+    "Renegade Emblem",
+    "Rock Emblem",
+    "Scroll of Heavenly Prayer",
+    "Scroll of The Beast",
+    "Seeker's Armguard",
+    "Silvermere Dawn",
+    "Slayer Emblem",
+    "Sparring Gloves",
+    "Spear of Shojin",
+    "Spirit Visage",
+    "Statikk Shiv",
+    "Steadfast Heart",
+    "Sterak's Gage",
+    "Striker's Flail",
+    "Sunfire Cape",
+    "Swiftstriker Emblem",
+    "Tactician's Cape",
+    "Tacticians Crown",
+    "Tear Of The Goddess",
+    "The Indomitable",
+    "Thief's Gloves",
+    "Titan's Resolve",
+    "Titanic Hydra",
+    "True Damage Emblem",
+    "Void Staff",
+    "Warmog's Armor",
+    "Wit's End",
+    "Zeke's Herald"
+  ],
+  "champ_info": {
+    "Golem": {
+      "en_name": "Golem",
+      "apiName": "TFT_BlueGolem",
+      "cost": 1,
+      "traits": []
+    },
+    "Ahri": {
+      "en_name": "Ahri",
+      "apiName": "DA_19_Ahri",
+      "cost": 4,
+      "traits": [
+        "K/DA"
+      ]
+    },
+    "Akali": {
+      "en_name": "Akali",
+      "apiName": "DA_Akali_TrueDamage19",
+      "cost": 5,
+      "traits": [
+        "True Damage",
+        "Freestyle"
+      ]
+    },
+    "Alistar": {
+      "en_name": "Alistar",
+      "apiName": "DA_Alistar19",
+      "cost": 4,
+      "traits": []
+    },
+    "Alune": {
+      "en_name": "Alune",
+      "apiName": "DA_Alune19",
+      "cost": 4,
+      "traits": [
+        "Heartsteel"
+      ]
+    },
+    "Amumu": {
+      "en_name": "Amumu",
+      "apiName": "DA_Amumu19",
+      "cost": 3,
+      "traits": [
+        "Emo"
+      ]
+    },
+    "Annie": {
+      "en_name": "Annie",
+      "apiName": "DA_Annie19",
+      "cost": 2,
+      "traits": [
+        "Ionic Spark"
+      ]
+    },
+    "Aphelios": {
+      "en_name": "Aphelios",
+      "apiName": "DA_Aphelios19",
+      "cost": 5,
+      "traits": [
+        "Heartsteel"
+      ]
+    },
+    "Ashe": {
+      "en_name": "Ashe",
+      "apiName": "DA_Ashe19",
+      "cost": 2,
+      "traits": []
+    },
+    "Aurora": {
+      "en_name": "Aurora",
+      "apiName": "DA_Aurora19",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark"
+      ]
+    },
+    "Bard": {
+      "en_name": "Bard",
+      "apiName": "DA_Bard19",
+      "cost": 3,
+      "traits": [
+        "Jazz"
+      ]
+    },
+    "Accordion": {
+      "en_name": "Accordion",
+      "apiName": "DA_BaronNashor19_Accordian",
+      "cost": 2,
+      "traits": []
+    },
+    "Cello": {
+      "en_name": "Cello",
+      "apiName": "TFT19_BaronNashor_Banjo",
+      "cost": 3,
+      "traits": []
+    },
+    "Baron Nashor": {
+      "en_name": "Baron Nashor",
+      "apiName": "DA_BaronNashor19",
+      "cost": 7,
+      "traits": []
+    },
+    "Drum": {
+      "en_name": "Drum",
+      "apiName": "DA_BaronNashor19_Drum",
+      "cost": 1,
+      "traits": []
+    },
+    "Riff Herald": {
+      "en_name": "Riff Herald",
+      "apiName": "DA_BaronNashor19_RiftHerald",
+      "cost": 5,
+      "traits": []
+    },
+    "Trumpet": {
+      "en_name": "Trumpet",
+      "apiName": "DA_BaronNashor19_Trumpet",
+      "cost": 4,
+      "traits": []
+    },
+    "Braum": {
+      "en_name": "Braum",
+      "apiName": "DA_Braum19",
+      "cost": 3,
+      "traits": [
+        "Illbeats"
+      ]
+    },
+    "Briar": {
+      "en_name": "Briar",
+      "apiName": "DA_Briar19",
+      "cost": 3,
+      "traits": [
+        "Ionic Spark"
+      ]
+    },
+    "Camille": {
+      "en_name": "Camille",
+      "apiName": "DA_Camille19",
+      "cost": 2,
+      "traits": [
+        "Rock"
+      ]
+    },
+    "The Beast Who Devours All Song": {
+      "en_name": "The Beast Who Devours All Song",
+      "apiName": "TFT19_Chogath",
+      "cost": 5,
+      "traits": []
+    },
+    "Draven": {
+      "en_name": "Draven",
+      "apiName": "DA_Draven19",
+      "cost": 3,
+      "traits": [
+        "Illbeats"
+      ]
+    },
+    "Dr. Mundo": {
+      "en_name": "Dr. Mundo",
+      "apiName": "DA_DrMundo19",
+      "cost": 5,
+      "traits": []
+    },
+    "Ekko": {
+      "en_name": "Ekko",
+      "apiName": "DA_Ekko19",
+      "cost": 3,
+      "traits": [
+        "True Damage"
+      ]
+    },
+    "Elise": {
+      "en_name": "Elise",
+      "apiName": "DA_Elise19",
+      "cost": 1,
+      "traits": [
+        "Ionic Spark"
+      ]
+    },
+    "Evelynn": {
+      "en_name": "Evelynn",
+      "apiName": "DA_Evelynn19",
+      "cost": 3,
+      "traits": [
+        "K/DA"
+      ]
+    },
+    "Ezreal": {
+      "en_name": "Ezreal",
+      "apiName": "DA_Ezreal19",
+      "cost": 2,
+      "traits": [
+        "Heartsteel",
+        "Encore"
+      ]
+    },
+    "Galio": {
+      "en_name": "Galio",
+      "apiName": "DA_Galio19",
+      "cost": 3,
+      "traits": [
+        "Jazz"
+      ]
+    },
+    "Garen": {
+      "en_name": "Garen",
+      "apiName": "DA_Garen19",
+      "cost": 4,
+      "traits": [
+        "Synthwave"
+      ]
+    },
+    "Gnar": {
+      "en_name": "Gnar",
+      "apiName": "DA_Gnar19",
+      "cost": 1,
+      "traits": [
+        "Pentakill"
+      ]
+    },
+    "Gragas": {
+      "en_name": "Gragas",
+      "apiName": "DA_Gragas19",
+      "cost": 2,
+      "traits": [
+        "K/DA"
+      ]
+    },
+    "Graves": {
+      "en_name": "Graves",
+      "apiName": "DA_Graves19",
+      "cost": 4,
+      "traits": []
+    },
+    "Gwen": {
+      "en_name": "Gwen",
+      "apiName": "DA_Gwen19",
+      "cost": 5,
+      "traits": [
+        "Ionic Spark"
+      ]
+    },
+    "Illaoi": {
+      "en_name": "Illaoi",
+      "apiName": "DA_Illaoi19",
+      "cost": 2,
+      "traits": [
+        "Illbeats"
+      ]
+    },
+    "Janna": {
+      "en_name": "Janna",
+      "apiName": "DA_Janna19",
+      "cost": 5,
+      "traits": []
+    },
+    "Jax": {
+      "en_name": "Jax",
+      "apiName": "DA_Jax19",
+      "cost": 2,
+      "traits": [
+        "EDM"
+      ]
+    },
+    "Jhin": {
+      "en_name": "Jhin",
+      "apiName": "DA_Jhin19",
+      "cost": 4,
+      "traits": [
+        "Encore"
+      ]
+    },
+    "Jinx": {
+      "en_name": "Jinx",
+      "apiName": "DA_Jinx19",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark",
+        "Hitmaker"
+      ]
+    },
+    "Kai'Sa": {
+      "en_name": "Kai'Sa",
+      "apiName": "DA_Kaisa19",
+      "cost": 3,
+      "traits": [
+        "K/DA"
+      ]
+    },
+    "Karthus": {
+      "en_name": "Karthus",
+      "apiName": "DA_Karthus19",
+      "cost": 2,
+      "traits": [
+        "Pentakill"
+      ]
+    },
+    "Katarina": {
+      "en_name": "Katarina",
+      "apiName": "DA_Katarina19",
+      "cost": 1,
+      "traits": []
+    },
+    "Kayle": {
+      "en_name": "Kayle",
+      "apiName": "DA_Kayle19",
+      "cost": 4,
+      "traits": [
+        "Pentakill"
+      ]
+    },
+    "Kayn": {
+      "en_name": "Kayn",
+      "apiName": "DA_Kayn19",
+      "cost": 1,
+      "traits": [
+        "Heartsteel"
+      ]
+    },
+    "Kennen": {
+      "en_name": "Kennen",
+      "apiName": "DA_Kennen19",
+      "cost": 1,
+      "traits": [
+        "True Damage"
+      ]
+    },
+    "Kobuko": {
+      "en_name": "Kobuko",
+      "apiName": "DA_Kobuko19",
+      "cost": 1,
+      "traits": [
+        "Hyperpop"
+      ]
+    },
+    "K'Sante": {
+      "en_name": "K'Sante",
+      "apiName": "DA_KSante19",
+      "cost": 3,
+      "traits": [
+        "Heartsteel"
+      ]
+    },
+    "Lee Sin": {
+      "en_name": "Lee Sin",
+      "apiName": "DA_LeeSin19",
+      "cost": 5,
+      "traits": []
+    },
+    "Leona": {
+      "en_name": "Leona",
+      "apiName": "DA_Leona19",
+      "cost": 4,
+      "traits": [
+        "K/DA"
+      ]
+    },
+    "Lillia": {
+      "en_name": "Lillia",
+      "apiName": "DA_Lillia19",
+      "cost": 1,
+      "traits": [
+        "K/DA"
+      ]
+    },
+    "Locke": {
+      "en_name": "Locke",
+      "apiName": "DA_Locke19",
+      "cost": 4,
+      "traits": [
+        "Rock"
+      ]
+    },
+    "Lucian": {
+      "en_name": "Lucian",
+      "apiName": "DA_Lucian19",
+      "cost": 2,
+      "traits": [
+        "Jazz",
+        "Hitmaker",
+        "Encore"
+      ]
+    },
+    "Lulu": {
+      "en_name": "Lulu",
+      "apiName": "DA_Lulu19",
+      "cost": 2,
+      "traits": [
+        "Hyperpop"
+      ]
+    },
+    "Lux": {
+      "en_name": "Lux",
+      "apiName": "DA_Lux19",
+      "cost": 2,
+      "traits": [
+        "Ionic Spark"
+      ]
+    },
+    "Malzahar": {
+      "en_name": "Malzahar",
+      "apiName": "DA_Malzahar19",
+      "cost": 3,
+      "traits": []
+    },
+    "Mel": {
+      "en_name": "Mel",
+      "apiName": "DA_Mel19",
+      "cost": 4,
+      "traits": [
+        "R&B"
+      ]
+    },
+    "Miss Fortune": {
+      "en_name": "Miss Fortune",
+      "apiName": "DA_MissFortune19",
+      "cost": 5,
+      "traits": [
+        "8-Bit",
+        "Hitmaker"
+      ]
+    },
+    "Mordekaiser": {
+      "en_name": "Mordekaiser",
+      "apiName": "DA_Mordekaiser19",
+      "cost": 5,
+      "traits": [
+        "Pentakill"
+      ]
+    },
+    "Nasus": {
+      "en_name": "Nasus",
+      "apiName": "DA_Nasus19",
+      "cost": 2,
+      "traits": []
+    },
+    "Neeko": {
+      "en_name": "Neeko",
+      "apiName": "DA_Neeko19",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "Encore"
+      ]
+    },
+    "Nidalee": {
+      "en_name": "Nidalee",
+      "apiName": "TFT19_Nidalee_Cougar",
+      "cost": 5,
+      "traits": [
+        "Mariachi"
+      ]
+    },
+    "Nunu & Willump": {
+      "en_name": "Nunu & Willump",
+      "apiName": "DA_Nunu19",
+      "cost": 5,
+      "traits": [
+        "Disco"
+      ]
+    },
+    "Olaf": {
+      "en_name": "Olaf",
+      "apiName": "DA_Olaf19",
+      "cost": 1,
+      "traits": [
+        "Pentakill",
+        "Rock"
+      ]
+    },
+    "Pyke": {
+      "en_name": "Pyke",
+      "apiName": "DA_Pyke19",
+      "cost": 5,
+      "traits": [
+        "Rock"
+      ]
+    },
+    "Qiyana": {
+      "en_name": "Qiyana",
+      "apiName": "DA_Qiyana19",
+      "cost": 2,
+      "traits": [
+        "True Damage"
+      ]
+    },
+    "Rakan": {
+      "en_name": "Rakan",
+      "apiName": "DA_Rakan19",
+      "cost": 7,
+      "traits": [
+        "Boy Band"
+      ]
+    },
+    "Rell": {
+      "en_name": "Rell",
+      "apiName": "DA_Rell19",
+      "cost": 5,
+      "traits": [
+        "R&B"
+      ]
+    },
+    "Renata Glasc": {
+      "en_name": "Renata Glasc",
+      "apiName": "DA_RenataGlasc19",
+      "cost": 2,
+      "traits": []
+    },
+    "Renekton": {
+      "en_name": "Renekton",
+      "apiName": "DA_Renekton19",
+      "cost": 2,
+      "traits": []
+    },
+    "Samira": {
+      "en_name": "Samira",
+      "apiName": "DA_Samira19",
+      "cost": 2,
+      "traits": []
+    },
+    "Senna": {
+      "en_name": "Senna",
+      "apiName": "DA_Senna19",
+      "cost": 3,
+      "traits": [
+        "True Damage",
+        "Hitmaker"
+      ]
+    },
+    "Seraphine": {
+      "en_name": "Seraphine",
+      "apiName": "TFT19_Seraphine",
+      "cost": 2,
+      "traits": []
+    },
+    "Sett": {
+      "en_name": "Sett",
+      "apiName": "DA_Sett19",
+      "cost": 1,
+      "traits": [
+        "Heartsteel"
+      ]
+    },
+    "Shyvana": {
+      "en_name": "Shyvana",
+      "apiName": "TFT_Shyvana19",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark"
+      ]
+    },
+    "Smeech": {
+      "en_name": "Smeech",
+      "apiName": "DA_Smeech19",
+      "cost": 7,
+      "traits": [
+        "Jazz"
+      ]
+    },
+    "Sona": {
+      "en_name": "Sona",
+      "apiName": "DA_Sona19",
+      "cost": 7,
+      "traits": [
+        "Collab"
+      ]
+    },
+    "Swain": {
+      "en_name": "Swain",
+      "apiName": "DA_Swain19",
+      "cost": 3,
+      "traits": [
+        "Rock"
+      ]
+    },
+    "Syndra": {
+      "en_name": "Syndra",
+      "apiName": "DA_Syndra19",
+      "cost": 3,
+      "traits": []
+    },
+    "Taliyah": {
+      "en_name": "Taliyah",
+      "apiName": "DA_Taliyah19",
+      "cost": 5,
+      "traits": [
+        "Encore"
+      ]
+    },
+    "Taric": {
+      "en_name": "Taric",
+      "apiName": "DA_Taric19",
+      "cost": 1,
+      "traits": []
+    },
+    "Teemo": {
+      "en_name": "Teemo",
+      "apiName": "DA_Teemo19",
+      "cost": 5,
+      "traits": [
+        "Hyperpop"
+      ]
+    },
+    "Thresh": {
+      "en_name": "Thresh",
+      "apiName": "DA_Thresh19",
+      "cost": 4,
+      "traits": []
+    },
+    "Tibbers": {
+      "en_name": "Tibbers",
+      "apiName": "DA_Tibbers19",
+      "cost": 3,
+      "traits": [
+        "Ionic Spark"
+      ]
+    },
+    "Tristana": {
+      "en_name": "Tristana",
+      "apiName": "DA_Tristana19",
+      "cost": 2,
+      "traits": [
+        "Hyperpop",
+        "Hitmaker"
+      ]
+    },
+    "Twisted Fate": {
+      "en_name": "Twisted Fate",
+      "apiName": "DA_TwistedFate19",
+      "cost": 5,
+      "traits": [
+        "Tango"
+      ]
+    },
+    "Varus": {
+      "en_name": "Varus",
+      "apiName": "DA_Varus19",
+      "cost": 1,
+      "traits": [
+        "Rock",
+        "Encore"
+      ]
+    },
+    "Vayne": {
+      "en_name": "Vayne",
+      "apiName": "DA_Vayne19",
+      "cost": 4,
+      "traits": [
+        "Rock"
+      ]
+    },
+    "Vi": {
+      "en_name": "Vi",
+      "apiName": "DA_Vi19",
+      "cost": 5,
+      "traits": [
+        "EDM"
+      ]
+    },
+    "Viego": {
+      "en_name": "Viego",
+      "apiName": "DA_Viego19",
+      "cost": 3,
+      "traits": [
+        "Pentakill"
+      ]
+    },
+    "Vladimir": {
+      "en_name": "Vladimir",
+      "apiName": "DA_Vladimir19",
+      "cost": 5,
+      "traits": []
+    },
+    "Wukong": {
+      "en_name": "Wukong",
+      "apiName": "DA_Wukong19",
+      "cost": 4,
+      "traits": []
+    },
+    "Xayah": {
+      "en_name": "Xayah",
+      "apiName": "DA_Xayah19",
+      "cost": 4,
+      "traits": [
+        "Hitmaker"
+      ]
+    },
+    "Yasuo": {
+      "en_name": "Yasuo",
+      "apiName": "DA_Yasuo19",
+      "cost": 4,
+      "traits": [
+        "True Damage"
+      ]
+    },
+    "Yone": {
+      "en_name": "Yone",
+      "apiName": "DA_Yone19",
+      "cost": 4,
+      "traits": [
+        "Heartsteel"
+      ]
+    },
+    "Yorick": {
+      "en_name": "Yorick",
+      "apiName": "DA_Yorick19",
+      "cost": 4,
+      "traits": [
+        "Pentakill"
+      ]
+    },
+    "Yunara": {
+      "en_name": "Yunara",
+      "apiName": "DA_Yunara19",
+      "cost": 1,
+      "traits": [
+        "Ionic Spark"
+      ]
+    },
+    "Yuumi": {
+      "en_name": "Yuumi",
+      "apiName": "DA_Yuumi19",
+      "cost": 4,
+      "traits": [
+        "Illbeats",
+        "Encore"
+      ]
+    },
+    "Zac": {
+      "en_name": "Zac",
+      "apiName": "DA_Zac19",
+      "cost": 4,
+      "traits": []
+    },
+    "Zeri": {
+      "en_name": "Zeri",
+      "apiName": "DA_Zeri19",
+      "cost": 5,
+      "traits": [
+        "Goth"
+      ]
+    },
+    "Ziggs": {
+      "en_name": "Ziggs",
+      "apiName": "DA_Ziggs19",
+      "cost": 1,
+      "traits": [
+        "Hyperpop"
+      ]
+    },
+    "Zoe": {
+      "en_name": "Zoe",
+      "apiName": "DA_Zoe19",
+      "cost": 1,
+      "traits": []
+    }
+  }
+}

@@ -470,6 +470,11 @@ class TFTMemoryReader:
                 "pos": upos,
                 "screen_xy": world_to_screen(upos, cam, z_bias=40.0),
                 "stars": int(u.get("stars", 1) or 1),
+                "hp": round(float(u["hp"]), 1) if u.get("hp") is not None else None,
+                "max_hp": round(float(u["max_hp"]), 1) if u.get("max_hp") is not None else None,
+                "shield": round(float(u["shield"]), 1) if u.get("shield") is not None else None,
+                "mana": round(float(u["mana"]), 1) if u.get("mana") is not None else None,
+                "max_mana": round(float(u["max_mana"]), 1) if u.get("max_mana") is not None else None,
                 "items": [_canon_item_name(str(x)) for x in (u.get("items") or []) if x and str(x) != "None"],
                 "apiName": api_name,
                 "en_name": en_name,
@@ -570,7 +575,25 @@ class TFTMemoryReader:
                     "row": bslot // 7 if 0 <= bslot < 28 else -1,
                     "col": bslot % 7 if 0 <= bslot < 28 else -1,
                     "stars": int(bu.get("stars", 1) or 1),
+                    "hp": round(float(bu["hp"]), 1) if bu.get("hp") is not None else None,
+                    "max_hp": round(float(bu["max_hp"]), 1) if bu.get("max_hp") is not None else None,
+                    "shield": round(float(bu["shield"]), 1) if bu.get("shield") is not None else None,
+                    "mana": round(float(bu["mana"]), 1) if bu.get("mana") is not None else None,
+                    "max_mana": round(float(bu["max_mana"]), 1) if bu.get("max_mana") is not None else None,
                     "items": [_canon_item_name(str(x)) for x in (bu.get("items") or []) if x and str(x) != "None"],
+                    "data": dname,
+                    "en_name": en_name or short or None,
+                    "traits": traits_u,
+                })
+            bench_units_out: list[dict[str, Any]] = []
+            for bcu in (p.get("bench_units") or []):
+                bcslot = int(bcu.get("slot", -1))
+                dname = (bcu.get("data") or "").strip()
+                en_name, _bapi, _bcost, traits_u, short = _resolve_unit_data(dname)
+                bench_units_out.append({
+                    "slot": bcslot,
+                    "stars": int(bcu.get("stars", 1) or 1),
+                    "items": [_canon_item_name(str(x)) for x in (bcu.get("items") or []) if x and str(x) != "None"],
                     "data": dname,
                     "en_name": en_name or short or None,
                     "traits": traits_u,
@@ -587,6 +610,7 @@ class TFTMemoryReader:
                 "bench_size": int(p.get("bench_size", 0) or 0),
                 "board_size": int(p.get("board_size", 0) or 0),
                 "board_units": bunits_out,
+                "bench_units": bench_units_out,
             })
 
         # Combat Recap (TFTCombatRecapViewModel: per-unit damage/blocked/healed/shielded for local & opponent)

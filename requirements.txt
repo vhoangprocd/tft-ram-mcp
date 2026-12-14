@@ -1,0 +1,6 @@
+# Core runtime dependencies for Brain + v10 neural advisors + Sim combat advisor + Vision RAM
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Optional: static UE5 offset resolver (`native/resolve_offsets.py`)
+# capstone>=5.0.0

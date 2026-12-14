@@ -823,10 +823,15 @@ static void emit_state_json(VMCache *vm, int cached) {
         }
     }
 
-    // Build actor -> (stars, equipped items) lookup from TFTHealthBarsViewModel
+    // Build actor -> (stars, hp/max_hp/shield/mana/max_mana, equipped items) lookup from TFTHealthBarsViewModel
     typedef struct {
         uint64_t actor;
         int32_t  stars;
+        float    hp;
+        float    max_hp;
+        float    mana;
+        float    max_mana;
+        float    shield;
         char     items[3][64];
         int      n_items;
     } HBInfo;
@@ -850,9 +855,24 @@ static void emit_state_json(VMCache *vm, int cached) {
                         if (vm_read(sc_ptr + 0x20, &owner_actor, 8) != 8 || !valid_ptr(owner_actor)) continue;
                         int32_t stars = *(int32_t *)(hb + 0x1ec);
                         if (stars < 1 || stars > 4) stars = 1;
+                        float cur_hp   = *(float *)(hb + 0x1b8);
+                        float max_hp   = *(float *)(hb + 0x1bc);
+                        float cur_mana = *(float *)(hb + 0x1c0);
+                        float max_mana = *(float *)(hb + 0x1c4);
+                        float shield   = *(float *)(hb + 0x1e0);
+                        if (!(cur_hp >= 0.0f && cur_hp < 1e7f)) cur_hp = 0.0f;
+                        if (!(max_hp >= 0.0f && max_hp < 1e7f)) max_hp = 0.0f;
+                        if (!(cur_mana >= 0.0f && cur_mana < 1e5f)) cur_mana = 0.0f;
+                        if (!(max_mana >= 0.0f && max_mana < 1e5f)) max_mana = 0.0f;
+                        if (!(shield >= 0.0f && shield < 1e7f)) shield = 0.0f;
                         HBInfo *entry = &hb_map[hb_cnt++];
                         entry->actor = owner_actor;
                         entry->stars = stars;
+                        entry->hp = cur_hp;
+                        entry->max_hp = max_hp;
+                        entry->mana = cur_mana;
+                        entry->max_mana = max_mana;
+                        entry->shield = shield;
                         entry->n_items = 0;
                         uint64_t iarr = *(uint64_t *)(hb + 0x1f8);
                         uint32_t inum = *(uint32_t *)(hb + 0x200);
@@ -930,6 +950,10 @@ static void emit_state_json(VMCache *vm, int cached) {
                         int has_pos = read_actor_pos(actor, upos);
                         printf("{\"loc\":%u,\"slot\":%d,\"actor\":\"0x%llx\",\"stars\":%d,\"stack\":%d,",
                                (unsigned)loc, slot, (unsigned long long)actor, stars, stack_num);
+                        if (found_hb && found_hb->max_hp > 0.0f) {
+                            printf("\"hp\":%.1f,\"max_hp\":%.1f,\"shield\":%.1f,\"mana\":%.1f,\"max_mana\":%.1f,",
+                                   found_hb->hp, found_hb->max_hp, found_hb->shield, found_hb->mana, found_hb->max_mana);
+                        }
                         if (has_pos) {
                             printf("\"pos\":[%.1f,%.1f,%.1f],", upos[0], upos[1], upos[2]);
                         }
@@ -1030,7 +1054,12 @@ static void emit_state_json(VMCache *vm, int cached) {
                                             }
                                             if (!ufirst) putchar(',');
                                             ufirst = 0;
-                                            printf("{\"slot\":%d,\"stars\":%d,\"data\":", eslot, estars);
+                                            printf("{\"slot\":%d,\"stars\":%d,", eslot, estars);
+                                            if (e_hb && e_hb->max_hp > 0.0f) {
+                                                printf("\"hp\":%.1f,\"max_hp\":%.1f,\"shield\":%.1f,\"mana\":%.1f,\"max_mana\":%.1f,",
+                                                       e_hb->hp, e_hb->max_hp, e_hb->shield, e_hb->mana, e_hb->max_mana);
+                                            }
+                                            printf("\"data\":");
                                             print_json_str(edname);
                                             printf(",\"items\":[");
                                             char eeq_items[3][64];
@@ -1048,10 +1077,62 @@ static void emit_state_json(VMCache *vm, int cached) {
                                             }
                                             printf("]}");
                                         }
+                                        printf("],\"bench_units\":[");
+                                        int bfirst = 1;
+                                        for (uint32_t ui = 0; ui < enum_; ui++) {
+                                            uint8_t *ee = eb + ui * 0xa8;
+                                            uint64_t eact = *(uint64_t *)(ee + 0x10);
+                                            uint8_t eloc = ee[0x18];
+                                            int32_t eslot = *(int32_t *)(ee + 0x1c);
+                                            if (eloc != 2 || eslot < 0 || eslot >= 12 || !valid_ptr(eact)) continue;
+                                            uint64_t eadata = 0;
+                                            if (vm_read(eact + 0x588, &eadata, 8) != 8 || !valid_ptr(eadata)) continue;
+                                            uint8_t edu[0x20];
+                                            if (vm_read(eadata, edu, sizeof(edu)) != sizeof(edu)) continue;
+                                            char edname[96] = {0};
+                                            resolve_fname(*(uint32_t *)(edu + 0x18), edname, sizeof(edname));
+                                            if (!edname[0]) continue;
+                                            int32_t estars = 1;
+                                            HBInfo *e_hb = NULL;
+                                            for (int h = 0; h < hb_cnt; h++) {
+                                                if (hb_map[h].actor == eact) {
+                                                    e_hb = &hb_map[h];
+                                                    estars = hb_map[h].stars;
+                                                    break;
+                                                }
+                                            }
+                                            if (!bfirst) putchar(',');
+                                            bfirst = 0;
+                                            printf("{\"slot\":%d,\"stars\":%d,\"data\":", eslot, estars);
+                                            print_json_str(edname);
+                                            printf(",\"items\":[");
+                                            char beq_items[3][64];
+                                            int n_beq = read_unit_equipped_items(eact, beq_items);
+                                            if (n_beq > 0) {
+                                                for (int j = 0; j < n_beq; j++) {
+                                                    if (j > 0) putchar(',');
+                                                    print_json_str(beq_items[j]);
+                                                }
+                                            } else if (e_hb) {
+                                                for (int j = 0; j < e_hb->n_items; j++) {
+                                                    if (j > 0) putchar(',');
+                                                    print_json_str(e_hb->items[j]);
+                                                }
+                                            }
+                                            printf("]}");
+                                        }
+                                    } else {
+                                        printf("],\"bench_units\":[");
                                     }
                                     if (eb) free(eb);
+                                } else {
+                                    printf("],\"bench_units\":[");
                                 }
+                            } else {
+                                printf("],\"bench_units\":[");
                             }
+                        } else {
+                            printf("],\"bench_units\":[");
                         }
                         printf("]}");
                     }

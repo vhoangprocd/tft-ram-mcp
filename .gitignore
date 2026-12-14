@@ -1,19 +1,36 @@
-# Compiled ARM64 native binaries
+# Compiled ARM64 / host native binaries
 native/tft_state
 native/touchctl
 native/uobj_scan
+native/tft_bridge/tft_rpc
+native/tft_bridge/dist/
 native/libs/
+native/dumps/
+native/diffsets/
+sim/libtft_combat.so
 *.so
 *.o
+*.zip
 
-# Python cache
+# Python cache & virtualenvs
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 
+# Training datasets, match logs, telemetry & private runtime data
+dataset/
+logs/
+*_dataset.npz
+*_backup.npz
+colab_out_*/
+data/metatft/*
+!data/metatft/latest_TFTSet19_tables.json
+
 # Local runtime & secrets
 .env
 *.log
 *.jsonl
+*.pid
 *.bin
+*.tar.gz

@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """
 mcp_server.py — Zero-dependency Model Context Protocol (MCP) stdio server for
-TFT Mobile RAM State Inspection & External Non-Hook Input Control.
+TFT Mobile RAM State Inspection, External Input Control, and Optional Zygisk UE5 RPC Hook.
 
 Architecture:
 - Read game state directly from UE5 RAM via `process_vm_readv` (`native/tft_state.c`)
-  over a persistent ADB daemon (~10-25ms/tick, zero OCR, zero hooking).
+  over a persistent ADB daemon (~10-25ms/tick, zero OCR).
 - Optional in-RAM framebuffer pixel probing (`adb exec-out screencap`, zero disk I/O).
 - External touch control via `evdev` (`native/touchctl.c`) or `adb shell input`.
-- Zero process injection, zero Zygisk, zero function hooks.
+- Optional Zygisk GameThread `ProcessEvent` RPC hook (`native/tft_bridge/` + `tft_rpc`)
+  for zero-drag direct actions (`shop_buy`, `shop_roll`, `equip_item`, `move_actor`, etc.).
 """
 
 from __future__ import annotations
@@ -41,14 +42,16 @@ from src.tft_state_reader import (
     detect_adb_serial,
     world_to_screen,
 )
+from src.rpc_controller import DEVICE_RPC_BIN, TFTRpcController
 from src.touch_controller import DEFAULT_UI_CONFIG, DEVICE_TOUCHCTL, TouchController
 
 SERVER_NAME = "tft-ram-mcp"
-SERVER_VERSION = "1.0.0"
+SERVER_VERSION = "2.0.0"
 PROTOCOL_VERSION = "2024-11-05"
 
 _reader: Optional[TFTMemoryReader] = None
 _touch: Optional[TouchController] = None
+_rpc: Optional[TFTRpcController] = None
 
 
 def get_reader(serial: Optional[str] = None) -> TFTMemoryReader:
@@ -71,11 +74,23 @@ def get_touch(serial: Optional[str] = None) -> TouchController:
     return _touch
 
 
+def get_rpc(serial: Optional[str] = None) -> TFTRpcController:
+    global _rpc
+    resolved = detect_adb_serial(serial)
+    if _rpc is None or (resolved and _rpc.serial != resolved):
+        if _rpc is not None:
+            _rpc.close()
+        _rpc = TFTRpcController(serial=resolved or None)
+    return _rpc
+
+
 def _cleanup() -> None:
     if _reader is not None:
         _reader.close()
     if _touch is not None:
         _touch.close()
+    if _rpc is not None:
+        _rpc.close()
 
 
 atexit.register(_cleanup)
@@ -258,6 +273,28 @@ TOOLS: list[dict[str, Any]] = [
             },
         },
     },
+    {
+        "name": "tft_rpc_status",
+        "description": "Ping the optional Zygisk UE5 GameThread RPC bridge (`native/tft_bridge` + `tft_rpc`) to verify hook liveness.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "serial": {"type": "string"},
+            },
+        },
+    },
+    {
+        "name": "tft_rpc_call",
+        "description": "Execute a direct UE5 GameThread RPC command via `tft_rpc` (e.g. `shop_buy 0`, `shop_roll`, `shop_exp`, `augment_select 1`, `armory_pick 0`, `equip_item <item_ptr> <unit_ptr>`, `move_actor <unit_ptr> <slot_ptr> 0`, `move_tactician <x> <y> <z> 1`, `match_accept`, `match_start`).",
+        "inputSchema": {
+            "type": "object",
+            "required": ["command"],
+            "properties": {
+                "command": {"type": "string", "description": "RPC command line sent to `tft_rpc daemon`."},
+                "serial": {"type": "string"},
+            },
+        },
+    },
 ]
 
 
@@ -334,6 +371,7 @@ def _handle_tool(name: str, args: dict[str, Any]) -> Any:
             "offsets": {"fnamepool": fn_off, "guobjectarray": gu_off},
             "tft_state_on_device": False,
             "touchctl_on_device": False,
+            "tft_rpc_on_device": False,
             "tft_pid": None,
             "libunreal_base": None,
         }
@@ -343,6 +381,7 @@ def _handle_tool(name: str, args: dict[str, Any]) -> Any:
         probe_cmd = (
             f"echo BIN_STATE=$([ -x {DEVICE_BIN} ] && echo 1 || echo 0); "
             f"echo BIN_TOUCH=$([ -x {DEVICE_TOUCHCTL} ] && echo 1 || echo 0); "
+            f"echo BIN_RPC=$([ -x {DEVICE_RPC_BIN} ] && echo 1 || echo 0); "
             f"P=$(pidof {PKG} 2>/dev/null | awk '{{print $1}}'); echo PID=$P; "
             f"if [ -n \"$P\" ]; then B=$(grep -m1 libUnreal.so /proc/$P/maps 2>/dev/null | cut -d- -f1); echo BASE=$B; fi"
         )
@@ -358,6 +397,8 @@ def _handle_tool(name: str, args: dict[str, Any]) -> Any:
                 info["tft_state_on_device"] = line.endswith("1")
             elif line.startswith("BIN_TOUCH="):
                 info["touchctl_on_device"] = line.endswith("1")
+            elif line.startswith("BIN_RPC="):
+                info["tft_rpc_on_device"] = line.endswith("1")
             elif line.startswith("PID="):
                 val = line.split("=", 1)[1].strip()
                 info["tft_pid"] = int(val) if val.isdigit() else None
@@ -477,6 +518,12 @@ def _handle_tool(name: str, args: dict[str, Any]) -> Any:
 
     if name == "tft_ram_pixel_probe":
         return probe_pixels_ram(args["points"], serial=serial)
+
+    if name == "tft_rpc_status":
+        return get_rpc(serial).ping()
+
+    if name == "tft_rpc_call":
+        return get_rpc(serial).call(str(args["command"]))
 
     raise KeyError(f"Unknown tool: {name}")
 

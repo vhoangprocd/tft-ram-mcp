@@ -1,0 +1,818 @@
+{
+  "_metadata": {
+    "set": "TFTSet19",
+    "setName": "Set 19",
+    "patch": "pbe",
+    "generated": "2026-12-01T09:41:07.660Z",
+    "coreHash": "d934355b694e30daca35ca6cd4e0d832949bbc4f",
+    "release": "rls-19.1.0.6056524.Set19.Shipping.pbe",
+    "manifest": "531D4B0E09D27E8A",
+    "tooltips": "curvetable"
+  },
+  "encounters": [
+    {
+      "apiName": "DA_19_5CostEncounter",
+      "name": "Sức Hút Tinh Tú",
+      "en_name": "Star Attraction",
+      "desc": "Nhận 1 tướng 5 vàng mang theo trang bị đề xuất, nhưng không thể triển khai tướng này cho đến Vòng 4-6.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_GoldenGala",
+      "name": "Gala Hoàng Kim",
+      "en_name": "Golden Gala",
+      "desc": "Mel đổi tất cả nâng cấp thành bậc vàng trong trận này.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_PrismaticParty",
+      "name": "Tiệc Kim Cương",
+      "en_name": "Prismatic Party",
+      "desc": "Rakan thay đổi tất cả nâng cấp thành bậc kim cương trong trận này.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_AnvilComponents",
+      "name": "Gói Trang Bị Thành Phần",
+      "en_name": "Component Anvils",
+      "desc": "Jinx cho bạn 2 gói trang bị thành phần.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_CheaperLevels",
+      "name": "Lên Cấp Tiết Kiệm",
+      "en_name": "Cheaper Levels",
+      "desc": "Janna giảm chi phí của mỗi cấp độ đi 2 XP.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_Encounter_CompletedAnvil",
+      "name": "Gói Trang Bị Hoàn Chỉnh",
+      "en_name": "Completed Item Anvil",
+      "desc": "Ekko cho bạn 1 gói trang bị hoàn chỉnh.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_CrescendoEncounter",
+      "name": "Khúc Cao Trào Nâng Cấp",
+      "en_name": "Augment Crescendo",
+      "desc": "Malzahar thay đổi nâng cấp trong trận này thành bậc bạc, vàng, sau đó tới kim cương.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_EmblemEnsemble",
+      "name": "Bộ Sưu Tập Ấn",
+      "en_name": "Emblem Ensemble",
+      "desc": "Smeech bắt đầu hành trình của bạn với 3 ấn ngẫu nhiên.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_GoldenFinale",
+      "name": "Kết Thúc Hoàng Kim",
+      "en_name": "Golden Finale",
+      "desc": "Rell biến đổi nâng cấp cuối cùng thành bậc Vàng trong trận này.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_GoldenPrelude",
+      "name": "Khúc Dạo Hoàng Kim",
+      "en_name": "Golden Prelude",
+      "desc": "Ahri thay đổi nâng cấp đầu tiên thành bậc vàng trong trận này.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_GoldSubscription",
+      "name": "Gói Đăng Ký Vàng",
+      "en_name": "Gold Subscription",
+      "desc": "Illaoi cho bạn vàng vào khởi đầu mỗi giai đoạn.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_ItemForge",
+      "name": "Lò Rèn Trang Bị",
+      "en_name": "Item Forge",
+      "desc": "Ở vòng [stage]-[round], tất cả người chơi nhận 2 trang bị hoàn chỉnh ngẫu nhiên và 2 Búa Rèn.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_LastAugmentPrismatic",
+      "name": "Kết Thúc Tối Thượng",
+      "en_name": "Prismatic Finale",
+      "desc": "Nunu & Willump biến vòng chọn nâng cấp cuối cùng thành vòng nâng cấp kim cương!",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_PrismaticOpener",
+      "name": "Mở Đầu Với Nâng Cấp Kim Cương",
+      "en_name": "Prismatic Opener",
+      "desc": "Akali đổi nâng cấp đầu tiên thành kim cương trong trận này.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_PrismaticTour",
+      "name": "Nhạc Hội Muôn Màu",
+      "en_name": "Prismatic Tour",
+      "desc": "Tất cả các nâng cấp nhận được trong trận này sẽ ở bậc kim cương. Nhận 3 thành viên Nhạc Hội Muôn Màu 1 vàng khác nhau.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_RadiantItemEncounter",
+      "name": "Kho Báu May Mắn",
+      "en_name": "Lucky Treasure",
+      "desc": "Ở vòng [stage]-[round], tất cả người chơi nhận 1 Rương Trang Bị Ánh Sáng May Mắn.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_RerollSubscription",
+      "name": "Gói Đổi Lại",
+      "en_name": "Reroll Subscription",
+      "desc": "Mỗi giai đoạn, Teemo sẽ cho bạn lượt đổi Cửa Hàng miễn phí.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_SalvagerEncounter",
+      "name": "Món Quà Từ Gwen",
+      "en_name": "Gwen's Gifts",
+      "desc": "Sau 2 vòng đi chợ đầu tiên, Gwen sẽ tặng cho người chơi 1 trang bị thành phần và 1 chiếc kéo đặc biệt.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_ScoutingParty",
+      "name": "Biệt Đội Trinh Sát",
+      "en_name": "Scouting Party",
+      "desc": "Nhận +1 lượt đổi Nâng Cấp trong trận này.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_ScuttleParty",
+      "name": "Tiệc Cua",
+      "en_name": "Scuttle Party",
+      "desc": "Sân đấu tràn ngập cua, hạ gục chúng để nhận thêm chiến lợi phẩm!",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_StimmyEncounter",
+      "name": "Đổi Nhịp",
+      "en_name": "Beat Drop",
+      "desc": "Braum sẽ cho bạn 1 báu vật mạnh mẽ khi còn 40 máu người chơi.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_SuperstarEncounter",
+      "name": "Siêu Sao",
+      "en_name": "Superstar",
+      "desc": "Nhận thêm 1 bản sao của tướng khởi đầu sau mỗi 2 vòng giao tranh.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_UpgradedStart",
+      "name": "Nâng Cấp Khởi Điểm",
+      "en_name": "Upgraded Start",
+      "desc": "Kobuko nâng tướng khởi đầu của bạn lên 2 sao.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_2CostStart",
+      "name": "Khởi Đầu Với Tướng 2 Vàng",
+      "en_name": "2 Cost Start",
+      "desc": "Khởi đầu với 1 tướng 2 vàng ngẫu nhiên trong trận này.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    },
+    {
+      "apiName": "DA_19_3CostStart",
+      "name": "Khởi Đầu Với Tướng 3 Vàng",
+      "en_name": "3 Cost Start",
+      "desc": "Khởi đầu với 1 tướng 3 vàng ngẫu nhiên trong trận này.",
+      "tags": [
+        "Encounter.Round.Early"
+      ]
+    }
+  ],
+  "charms": [
+    {
+      "apiName": "DA_BaronNashor19_GrantAccordian",
+      "name": "Phong Cầm",
+      "en_name": "Accordion",
+      "desc": "Nhận Phong Cầm",
+      "cost": null
+    },
+    {
+      "apiName": "DA_BaronNashor19_GrantBanjo",
+      "name": "Cello",
+      "en_name": "Cello",
+      "desc": "Nhận Đàn Cello",
+      "cost": null
+    },
+    {
+      "apiName": "DA_BaronNashor19_3Star5Cost_GrantAccordion",
+      "name": "Phong Cầm",
+      "en_name": "Accordion",
+      "desc": "Nhận Phong Cầm",
+      "cost": null
+    },
+    {
+      "apiName": "DA_BaronNashor19_3Star5Cost_GrantBanjo",
+      "name": "Cello",
+      "en_name": "Cello",
+      "desc": "Nhận Đàn Cello",
+      "cost": null
+    },
+    {
+      "apiName": "DA_BaronNashor19_3Star5Cost_GrantDrum",
+      "name": "Trống",
+      "en_name": "Drum",
+      "desc": "Nhận Trống",
+      "cost": null
+    },
+    {
+      "apiName": "DA_BaronNashor19_3Star5Cost_GrantRiftHerald",
+      "name": "Sứ Giả Khe Nứt",
+      "en_name": "Riff Herald",
+      "desc": "Nhận Sứ Giả Khe Nứt",
+      "cost": null
+    },
+    {
+      "apiName": "DA_BaronNashor19_3Star5Cost_GrantTrumpet",
+      "name": "Trumpet",
+      "en_name": "Trumpet",
+      "desc": "Nhận Kèn Trumpet",
+      "cost": null
+    },
+    {
+      "apiName": "DA_BaronNashor19_GrantDrum",
+      "name": "Trống",
+      "en_name": "Drum",
+      "desc": "Nhận Trống",
+      "cost": null
+    },
+    {
+      "apiName": "DA_BaronNashor19_GrantRiftHerald",
+      "name": "Sứ Giả Khe Nứt",
+      "en_name": "Riff Herald",
+      "desc": "Nhận Sứ Giả Khe Nứt",
+      "cost": null
+    },
+    {
+      "apiName": "DA_BaronNashor19_GrantTrumpet",
+      "name": "Trumpet",
+      "en_name": "Trumpet",
+      "desc": "Nhận Kèn Trumpet",
+      "cost": null
+    }
+  ],
+  "armory_items": [
+    {
+      "apiName": "DA_AbilityBooster18",
+      "name": "Gia Tăng Sức Mạnh Phép Thuật",
+      "en_name": "Ability Power Booster",
+      "desc": "Vĩnh viễn nhận 8% Sức Mạnh Phép Thuật. \n\n[Tiêu Thụ - Trang bị này sẽ biến mất sau khi sử dụng.]"
+    },
+    {
+      "apiName": "DA_ArmorMRBooster18",
+      "name": "Gia Tăng Giáp và Kháng Phép",
+      "en_name": "Armor and Magic Resist Booster",
+      "desc": "Vĩnh viễn tăng 10 Giáp và 10 Kháng Phép. \n\n[Tiêu Thụ - Trang bị này sẽ biến mất sau khi sử dụng.]"
+    },
+    {
+      "apiName": "DA_AttackBooster18",
+      "name": "Gia Tăng Sức Mạnh Công Kích",
+      "en_name": "Attack Damage Booster",
+      "desc": "Vĩnh viễn cho thêm 8% Sức Mạnh Công Kích. \n\n[Tiêu Thụ - Trang bị này sẽ biến mất sau khi sử dụng.]"
+    },
+    {
+      "apiName": "DA_HealthBooster18",
+      "name": "Gia Tăng Máu",
+      "en_name": "Health Booster",
+      "desc": "Vĩnh viễn tăng 100 Máu tối đa. \n\n[Tiêu Thụ - Trang bị này sẽ biến mất sau khi sử dụng.]"
+    },
+    {
+      "apiName": "DA_ManaRegenBooster18",
+      "name": "Cường Hóa Hồi Năng Lượng",
+      "en_name": "Mana Regen Booster",
+      "desc": "Vĩnh viễn tăng 1 Hồi Năng Lượng. \n\n[Tiêu Thụ - Trang bị này sẽ biến mất sau khi sử dụng.]"
+    },
+    {
+      "apiName": "DA_SpeedBooster18",
+      "name": "Gia Tăng Tốc Độ Đánh",
+      "en_name": "Attack Speed Booster",
+      "desc": "Vĩnh viễn cho thêm 8% Tốc Độ Đánh. \n\n[Tiêu Thụ - Trang bị này sẽ biến mất sau khi sử dụng.]"
+    },
+    {
+      "apiName": "DA_Consumable_ChampionDuplicator",
+      "name": "Máy Sao Chép Tướng",
+      "en_name": "Champion Duplicator",
+      "desc": "Sử dụng lên 1 tướng để tạo 1 bản sao 1 sao vào hàng chờ của bạn.\n\nTiêu Thụ - Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_Consumable_LesserChampionDuplicator",
+      "name": "Máy Sao Chép Tướng Cỡ Nhỏ",
+      "en_name": "Lesser Champion Duplicator",
+      "desc": "Dùng lên 1 tướng 3 vàng hoặc thấp hơn để tạo 1 bản sao 1 sao vào hàng chờ của bạn.\n\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "TFT_Consumable_ChampionDuplicator_I",
+      "name": "Máy Sao Chép Tướng Tí Hon",
+      "en_name": "Tiny Champion Duplicator",
+      "desc": "Dùng lên 1 tướng 1 vàng để tạo 1 bản sao 1 sao trên hàng dự bị của bạn.\n\nTiêu thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_Consumable_ItemRemover",
+      "name": "Nam Châm Ma Thuật",
+      "en_name": "Item Remover",
+      "desc": "Dùng lên 1 tướng để gỡ tất cả trang bị.\n\nKhông thể sử dụng lên tướng khi đang giao tranh.\nTiêu thụ: Trang bị này sẽ mất đi sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_Consumable_GoldenItemRemover",
+      "name": "Nam Châm Hoàng Kim",
+      "en_name": "Golden Item Remover",
+      "desc": "Dùng lên 1 tướng để gỡ tất cả các trang bị, sử dụng bao nhiêu lần tùy thích. Chuyển hóa tất cả Nam Châm Ma Thuật trong tương lai thành Búa Rèn.\n\nKhông thể sử dụng lên tướng khi đang giao tranh. Không biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_Reforger",
+      "name": "Búa Rèn",
+      "en_name": "Reforger",
+      "desc": "Gỡ tất cả trang bị và chuyển đổi ngẫu nhiên chúng thành những trang bị khác có cùng chủng loại và chất lượng.\n\nKhông thể sử dụng lên tướng khi đang giao tranh.\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_SmallADConsumable",
+      "name": "Bùa Bất Khuất",
+      "en_name": "Fearless Charm",
+      "desc": "Sử dụng lên 1 tướng Ionic Spark để tăng cho tướng đó 15% Sức Mạnh Công Kích.\n\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_LargeAPConsumable",
+      "name": "Ô Mix Lớn",
+      "en_name": "Large Hex Mix",
+      "desc": "Sử dụng lên 1 tướng Ionic Spark để ban cho tướng đó 50% Sức Mạnh Phép Thuật.\n\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_SmallAPConsumable",
+      "name": "Bùa Cuồng Nhiệt",
+      "en_name": "Passion Charm",
+      "desc": "Sử dụng lên 1 tướng Ionic Spark để tăng cho tướng đó 15% Sức Mạnh Phép Thuật.\n\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_LargeASConsumable",
+      "name": "Chip Cá Mập Lớn",
+      "en_name": "Large Shark Chips",
+      "desc": "Sử dụng lên 1 tướng Ionic Spark để ban cho tướng đó 50% Tốc Độ Đánh.\n\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_SmallASConsumable",
+      "name": "Bùa Sung Mãn",
+      "en_name": "Energetic Charm",
+      "desc": "Sử dụng lên 1 tướng Ionic Spark để ban cho tướng đó 12% Tốc Độ Đánh.\n\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_LargeCritConsumable",
+      "name": "Túi Mù Purritos Lớn",
+      "en_name": "Large Purritos Bag",
+      "desc": "Dùng lên một tướng Ionic Spark để cho tướng đó 50% Tỉ Lệ Chí Mạng.\n\nTiêu thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_SmallCritConsumable",
+      "name": "Bùa May Mắn",
+      "en_name": "Lucky Charm",
+      "desc": "Dùng lên một tướng Ionic Spark để cho tướng đó 10% Tỉ Lệ Chí Mạng.\n\nTiêu thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_GreaterEncore",
+      "name": "Encore",
+      "en_name": "Encore",
+      "desc": "Sử dụng lên 1 tướng Ionic Spark để tạo 1 bản sao 1 sao trên hàng chờ của bạn.\n\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_LesserEncore",
+      "name": "Encore Nhỏ",
+      "en_name": "Small Encore",
+      "desc": "Dùng lên 1 tướng Ionic Spark 3 vàng trở xuống để tạo 1 bản sao 1 sao trên hàng chờ của bạn.\n\nTiêu thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_LargeHPConsumable",
+      "name": "Cần Tây XÉ SỢI Lớn",
+      "en_name": "Large SHREDDED Celery",
+      "desc": "Sử dụng lên 1 tướng Ionic Spark để tăng cho tướng đó 50% Máu tối đa.\n\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_SmallHPConsumable",
+      "name": "Bùa Hân Hoan",
+      "en_name": "Joyous Charm",
+      "desc": "Sử dụng lên 1 tướng Ionic Spark để tăng cho tướng đó 15% Máu tối đa.\n\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    },
+    {
+      "apiName": "DA_IonicSpark19_SonaConsumable",
+      "name": "Bánh Quy Tự Làm Của Sona",
+      "en_name": "Sona's Homemade Cookies",
+      "desc": "Dùng lên một tướng Ionic Spark để cho tướng đó thêm 15% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Đồng thời tăng 100% độ dễ thương của tướng đó !\n\nTiêu Thụ: Trang bị này sẽ biến mất sau khi sử dụng."
+    }
+  ],
+  "roles": {
+    "DA_Role_AttackAssassin": {
+      "name": "Sát Thủ Vật Lý",
+      "desc": "Các đòn đánh cho 10 Năng Lượng.\r\nGiảm 15% sát thương nhận phải từ mọi kẻ địch ngoại trừ mục tiêu hiện tại. ",
+      "icon": "T_Icon_Role_AttackReaper",
+      "roleTags": [
+        "Role.Attack",
+        "Role.Assassin"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Attack Assassin"
+    },
+    "DA_Role_HybridAssassin": {
+      "name": "Sát Thủ Hỗn Hợp",
+      "desc": "Các đòn đánh cho 10 Năng Lượng.\r\nGiảm 15% sát thương nhận phải từ mọi kẻ địch ngoại trừ mục tiêu hiện tại. ",
+      "icon": "T_Icon_Role_HybridReaper",
+      "roleTags": [
+        "Role.Hybrid",
+        "Role.Assassin"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Hybrid Assassin"
+    },
+    "DA_Role_MagicAssassin": {
+      "name": "Sát Thủ Phép",
+      "desc": "Các đòn đánh cho 10 Năng Lượng.\r\nGiảm 15% sát thương nhận phải từ mọi kẻ địch ngoại trừ mục tiêu hiện tại. ",
+      "icon": "T_Icon_Role_MagicReaper",
+      "roleTags": [
+        "Role.Magic",
+        "Role.Assassin"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Magic Assassin"
+    },
+    "DA_Role_AttackCaster": {
+      "name": "Thuật Sư Vật Lý",
+      "desc": "Đòn đánh cho 7 Năng Lượng.\r\nNhận 2 Hồi Năng Lượng.",
+      "icon": "T_Icon_Role_AttackCaster",
+      "roleTags": [
+        "Role.Attack",
+        "Role.Caster"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Attack Caster"
+    },
+    "DA_Role_HybridCaster": {
+      "name": "Thuật Sư Hỗn Hợp",
+      "desc": "Đòn đánh cho 7 Năng Lượng.\r\nNhận 2 Hồi Phục Năng Lượng.",
+      "icon": "T_Icon_Role_HybridCaster",
+      "roleTags": [
+        "Role.Hybrid",
+        "Role.Caster"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Hybrid Caster"
+    },
+    "DA_Role_MagicCaster": {
+      "name": "Thuật Sư Phép",
+      "desc": "Đòn đánh cho 7 Năng Lượng.\r\nNhận 2 Hồi Năng Lượng.",
+      "icon": "T_Icon_Role_MagicCaster",
+      "roleTags": [
+        "Role.Magic",
+        "Role.Caster"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Magic Caster"
+    },
+    "DA_Role_AttackFighter": {
+      "name": "Đấu Sĩ Vật Lý",
+      "desc": "Đòn đánh cho 10 Năng Lượng.\r\nNhận 5 - 30% Tốc Độ Đánh (tùy theo Giai Đoạn).",
+      "icon": "T_Icon_Role_AttackFighter",
+      "roleTags": [
+        "Role.Attack",
+        "Role.Fighter"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Attack Fighter"
+    },
+    "DA_Role_HybridFighter": {
+      "name": "Đấu Sĩ Hỗn Hợp",
+      "desc": "Đòn đánh cho 10 Năng Lượng.\r\nNhận 5 - 30% Tốc Độ Đánh (tùy theo Giai Đoạn).",
+      "icon": "T_Icon_Role_HybridFighter",
+      "roleTags": [
+        "Role.Hybrid",
+        "Role.Fighter"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Hybrid Fighter"
+    },
+    "DA_Role_MagicFighter": {
+      "name": "Đấu Sĩ Phép",
+      "desc": "Đòn đánh cho 10 Năng Lượng.\r\nNhận 5 - 30% Tốc Độ Đánh (tùy theo Giai Đoạn).",
+      "icon": "T_Icon_Role_MagicFighter",
+      "roleTags": [
+        "Role.Magic",
+        "Role.Fighter"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Magic Fighter"
+    },
+    "DA_Role_AttackMarksman": {
+      "name": "Xạ Thủ Vật Lý",
+      "desc": "Đòn đánh cho 10 Năng Lượng.",
+      "icon": "T_Icon_Role_AttackCarry",
+      "roleTags": [
+        "Role.Attack",
+        "Role.Marksman"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Attack Marksman"
+    },
+    "DA_Role_HybridMarksman": {
+      "name": "Xạ Thủ Hỗn Hợp",
+      "desc": "Đòn đánh cho 10 Năng Lượng.",
+      "icon": "T_Icon_Role_HybridCarry",
+      "roleTags": [
+        "Role.Hybrid",
+        "Role.Marksman"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Hybrid Marksman"
+    },
+    "DA_Role_MagicMarksman": {
+      "name": "Xạ Thủ Phép",
+      "desc": "Đòn đánh cho 10 Năng Lượng.",
+      "icon": "T_Icon_Role_MagicCarry",
+      "roleTags": [
+        "Role.Magic",
+        "Role.Marksman"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Magic Marksman"
+    },
+    "DA_Role_AttackSpecialist_Ammo": {
+      "name": "Đặc Thù Vật Lý",
+      "desc": "Tướng Đặc Thù sẽ tạo tài nguyên theo cách đặc biệt. ",
+      "icon": "T_Icon_Role_AttackSpecialist",
+      "roleTags": [
+        "Role.Attack",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Ammo",
+      "curve": null,
+      "en_name": "Attack Specialist"
+    },
+    "DA_Role_HybridSpecialist_Ammo": {
+      "name": "Đặc Thù Hỗn Hợp",
+      "desc": "Tướng Đặc Thù sẽ tạo tài nguyên theo cách đặc biệt. ",
+      "icon": "T_Icon_Role_HybridSpecialist",
+      "roleTags": [
+        "Role.Hybrid",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Ammo",
+      "curve": null,
+      "en_name": "Hybrid Specialist"
+    },
+    "DA_Role_MagicSpecialist_Ammo": {
+      "name": "Đặc Thù Phép",
+      "desc": "Tướng Đặc Thù sẽ tạo tài nguyên theo cách đặc biệt. ",
+      "icon": "T_Icon_Role_MagicSpecialist",
+      "roleTags": [
+        "Role.Magic",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Ammo",
+      "curve": null,
+      "en_name": "Magic Specialist"
+    },
+    "DA_Role_AttackSpecialist": {
+      "name": "Đặc Thù Vật Lý",
+      "desc": "Mỗi chuyên gia đều có cách tạo ra tài nguyên của riêng mình. ",
+      "icon": "T_Icon_Role_AttackSpecialist",
+      "roleTags": [
+        "Role.Attack",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Attack Specialist"
+    },
+    "DA_Role_HybridSpecialist": {
+      "name": "Đặc Thù Hỗn Hợp",
+      "desc": "Mỗi chuyên gia đều có cách tạo ra tài nguyên của riêng mình. ",
+      "icon": "T_Icon_Role_HybridSpecialist",
+      "roleTags": [
+        "Role.Hybrid",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Hybrid Specialist"
+    },
+    "DA_Role_MagicSpecialist": {
+      "name": "Đặc Thù Phép",
+      "desc": "Mỗi chuyên gia đều có cách tạo ra tài nguyên của riêng mình. ",
+      "icon": "T_Icon_Role_MagicSpecialist",
+      "roleTags": [
+        "Role.Magic",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Magic Specialist"
+    },
+    "DA_Role_AttackTank_Manaless": {
+      "name": "Đỡ Đòn Vật Lý",
+      "desc": "Không nhận Năng Lượng.\r\nDễ bị nhắm mục tiêu hơn. ",
+      "icon": "T_Icon_Role_AttackTank",
+      "roleTags": [
+        "Role.Attack",
+        "Role.Manaless",
+        "Role.Tank"
+      ],
+      "resourceType": "Mana.ResourceType.None",
+      "curve": null,
+      "en_name": "Attack Tank"
+    },
+    "DA_Role_MagicTank_Manaless": {
+      "name": "Đỡ Đòn Phép",
+      "desc": "Không nhận Năng Lượng.\r\nDễ bị nhắm mục tiêu hơn. ",
+      "icon": "T_Icon_Role_MagicTank",
+      "roleTags": [
+        "Role.Manaless",
+        "Role.Tank",
+        "Role.Magic"
+      ],
+      "resourceType": "Mana.ResourceType.None",
+      "curve": null,
+      "en_name": "Magic Tank"
+    },
+    "DA_Role_AttackSpecialist_Rage": {
+      "name": "Đặc Thù Vật Lý",
+      "desc": "Tướng Đặc Thù sẽ tạo tài nguyên theo cách đặc biệt. ",
+      "icon": "T_Icon_Role_AttackSpecialist",
+      "roleTags": [
+        "Role.Attack",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Rage",
+      "curve": null,
+      "en_name": "Attack Specialist"
+    },
+    "DA_Role_HybridSpecialist_Rage": {
+      "name": "Đặc Thù Hỗn Hợp",
+      "desc": "Tướng Đặc Thù sẽ tạo tài nguyên theo cách đặc biệt. ",
+      "icon": "T_Icon_Role_HybridSpecialist",
+      "roleTags": [
+        "Role.Hybrid",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Rage",
+      "curve": null,
+      "en_name": "Hybrid Specialist"
+    },
+    "DA_Role_MagicSpecialist_Rage": {
+      "name": "Đặc Thù Phép",
+      "desc": "Tướng Đặc Thù sẽ tạo tài nguyên theo cách đặc biệt. ",
+      "icon": "T_Icon_Role_MagicSpecialist",
+      "roleTags": [
+        "Role.Magic",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Rage",
+      "curve": null,
+      "en_name": "Magic Specialist"
+    },
+    "DA_Role_AttackSpecialist_Time": {
+      "name": "Đặc Thù Vật Lý",
+      "desc": "Tướng Đặc Thù sẽ tạo tài nguyên theo cách đặc biệt. ",
+      "icon": "T_Icon_Role_AttackSpecialist",
+      "roleTags": [
+        "Role.Attack",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Time",
+      "curve": null,
+      "en_name": "Attack Specialist"
+    },
+    "DA_Role_HybridSpecialist_Time": {
+      "name": "Đặc Thù Hỗn Hợp",
+      "desc": "Tướng Đặc Thù sẽ tạo tài nguyên theo cách đặc biệt. ",
+      "icon": "T_Icon_Role_HybridSpecialist",
+      "roleTags": [
+        "Role.Hybrid",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Time",
+      "curve": null,
+      "en_name": "Hybrid Specialist"
+    },
+    "DA_Role_MagicSpecialist_Time": {
+      "name": "Đặc Thù Phép",
+      "desc": "Tướng Đặc Thù sẽ tạo tài nguyên theo cách đặc biệt. ",
+      "icon": "T_Icon_Role_MagicSpecialist",
+      "roleTags": [
+        "Role.Magic",
+        "Role.Specialist"
+      ],
+      "resourceType": "Mana.ResourceType.Time",
+      "curve": null,
+      "en_name": "Magic Specialist"
+    },
+    "DA_Role_AttackTank": {
+      "name": "Đỡ Đòn Vật Lý",
+      "desc": "Đòn đánh cho 5 Năng Lượng.\r\nNhận Năng Lượng khi chịu sát thương.\r\nThường xuyên bị nhắm tới hơn. ",
+      "icon": "T_Icon_Role_AttackTank",
+      "roleTags": [
+        "Role.Attack",
+        "Role.Tank"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Attack Tank"
+    },
+    "DA_Role_HybridTank": {
+      "name": "Đỡ Đòn Hỗn Hợp",
+      "desc": "Đòn đánh cho 5 Năng Lượng.\r\nNhận Năng Lượng khi chịu sát thương.\r\nThường xuyên bị nhắm tới hơn. ",
+      "icon": "T_Icon_Role_HybridTank",
+      "roleTags": [
+        "Role.Hybrid",
+        "Role.Tank"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Hybrid Tank"
+    },
+    "DA_Role_MagicTank": {
+      "name": "Đỡ Đòn Phép",
+      "desc": "Đòn đánh cho 5 Năng Lượng.\r\nNhận Năng Lượng khi chịu sát thương.\r\nThường xuyên bị nhắm tới hơn. ",
+      "icon": "T_Icon_Role_MagicTank",
+      "roleTags": [
+        "Role.Magic",
+        "Role.Tank"
+      ],
+      "resourceType": "Mana.ResourceType.Mana",
+      "curve": null,
+      "en_name": "Magic Tank"
+    },
+    "DA_MysticalInstrumentRole": {
+      "name": "Nhạc Cụ",
+      "desc": "Thu thập đủ 5 Nhạc Cụ để mở khóa Baron Nashor!",
+      "icon": "T_TraitIcon_19_Jazz",
+      "roleTags": [],
+      "resourceType": null,
+      "curve": "CT_BaronNashor19_UnlockCurve",
+      "en_name": "Instrument"
+    }
+  }
+}

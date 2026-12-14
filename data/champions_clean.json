@@ -1,0 +1,3770 @@
+[
+  {
+    "apiName": "TFT_GoldenEgg",
+    "name": "Rồng Đẻ Trứng Vàng",
+    "en_name": "The Golden Egg",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 0,
+      "initialMana": 0,
+      "mana": 0,
+      "hp": 11,
+      "damage": null
+    },
+    "ability_name": "Đang Ấp",
+    "ability_desc": "Trứng sẽ sớm nở cho bạn cả đống đồ xịn xò! Chiến thắng giao tranh người chơi sẽ đẩy nhanh tốc độ nở trứng thêm một vòng đấu.",
+    "icon": "T_TheGoldenEgg_Mobile"
+  },
+  {
+    "apiName": "DA_TheTower_TrainingDummy",
+    "name": "Tòa Tháp",
+    "en_name": "The Tower",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_MagicTank_Manaless",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 30,
+      "attackSpeed": 0.4,
+      "hp": 600,
+      "magicResist": 30,
+      "damage": null
+    },
+    "ability_name": "Sét Đánh",
+    "ability_desc": "Mỗi [TowerAttackInterval] giây, gây sát thương chuẩn bằng [MaxHealthDamageMultiplier] Máu tối đa lên [TowerNumTargets] kẻ địch gần nhất.",
+    "icon": "TFT_TrainingDummy_DoNothing"
+  },
+  {
+    "apiName": "TFT_BlueGolem",
+    "name": "Người Đá",
+    "en_name": "Golem",
+    "cost": 1,
+    "traits": [],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 30,
+      "mana": 100,
+      "armor": 40,
+      "attackSpeed": 0.55,
+      "hp": 600,
+      "magicResist": 40,
+      "damage": 55,
+      "damageByStar": [
+        55,
+        82.5,
+        165
+      ]
+    },
+    "ability_name": "Cú Nện Người Đá",
+    "ability_desc": "Dậm mạnh mục tiêu, gây sát thương phép.",
+    "icon": "T_Golem_Mobile"
+  },
+  {
+    "apiName": "DA_TrainingDummy",
+    "name": "Hình Nhân",
+    "en_name": "Training Dummy",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_MagicTank_Manaless",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 30,
+      "attackSpeed": 0.4,
+      "hp": 650,
+      "magicResist": 30,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Sẵn Sàng Chiến Đấu!",
+    "ability_desc": "Một Hình Nhân không thể di chuyển hay tấn công. Nó cũng được trang trí theo ngoại hình của một tên Yordle đẹp trai nhưng tà ác nào đấy.",
+    "icon": "TFT_TrainingDummy_DoNothing"
+  },
+  {
+    "apiName": "DA_19_Ahri",
+    "name": "Ahri",
+    "en_name": "Ahri",
+    "cost": 4,
+    "traits": [
+      "K/DA",
+      "Biên Đạo"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 850,
+      "magicResist": 40,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Thiêu Rụi Tất Cả",
+    "ability_desc": "Nội Tại: Bắt đầu giao tranh với [BaseFoxFires] ngọn lửa hồ ly và nhận [FoxFiresPerCast] ngọn lửa sau khi tung chiêu, tối đa [MaxFoxFires]. Sau đó tiến vào trạng thái phiêu, di chuyển nhanh hơn và cường hóa các lần tung chiêu tiếp theo.\n\nKích Hoạt: Phóng tất cả lửa hồ ly vào mục tiêu, mỗi ngọn lửa gây sát thương phép. Nếu đang trong trạng thái phiêu, thay vào đó phóng một trái tim vào mục tiêu gây sát thương phép và chia đều lửa hồ ly cho tất cả kẻ địch trong phạm vi [HexRangeAroundTarget] ô xung quanh mục tiêu.",
+    "icon": "T_19_Ahri_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_AkaliKDA19",
+    "name": "Akali",
+    "en_name": "Akali",
+    "cost": 5,
+    "traits": [
+      "K/DA"
+    ],
+    "role": "DA_Role_AttackAssassin",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 45,
+      "armor": 60,
+      "attackSpeed": 0.85,
+      "hp": 1200,
+      "magicResist": 60,
+      "damage": 60,
+      "damageByStar": [
+        60,
+        90,
+        135,
+        180
+      ]
+    },
+    "ability_name": "Sk8er Gurl",
+    "ability_desc": "Trượt ván xuyên qua đường thẳng dài nhất gồm những kẻ địch chưa bị sơn, gây sát thương vật lý lên những kẻ địch trúng chiêu và xịt sơn lên chúng cũng như bất kỳ ô nào trên đường đi. Những kẻ địch bị dính sơn hoặc đứng trên các ô bị xịt sơn sẽ chịu Tổn Thương [VunerablePercent]%.\n\nSau mỗi lần tung chiêu thứ 3, châm ngòi vệt sơn, gây sát thương vật lý lên tất cả kẻ địch bị dính sơn hoặc đang đứng trên 1 ô bị xịt sơn.\n\nTổn Thương: Tăng Sát Thương Gánh Chịu",
+    "icon": "T_Set19_Akali_PORTRAIT_128x128"
+  },
+  {
+    "apiName": "DA_Akali_TrueDamage19",
+    "name": "Akali",
+    "en_name": "Akali",
+    "cost": 5,
+    "traits": [
+      "True Damage",
+      "Freestyle"
+    ],
+    "role": "DA_Role_MagicFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 65,
+      "attackSpeed": 0.9,
+      "hp": 1200,
+      "magicResist": 65,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Killin' Like Domino",
+    "ability_desc": "Nội Tại Mặt B: Sau mỗi [ASidePassiveTakedownReq] lần tham gia hạ gục, nhận [ASideTakedownHealthReward] Máu Người Chơi. (/[ASidePassiveTakedownReq])\n\nKích Hoạt: Chém liên tục xuyên qua mục tiêu hiện tại, gây sát thương phép, tăng thêm [TankDamageIncrease] lên tướng Đỡ Đòn. Trong lúc thi triển, nhận [ShroudDurability] Chống Chịu và không thể bị đòn đánh nhắm tới. \n\nSau đó, dịch chuyển tức thời qua mục tiêu và ném một quả bom gây sát thương phép chia đều cho tất cả kẻ địch trong phạm vi [ShroudHexRadius] ô.",
+    "icon": "T_Set19_Akali_PORTRAIT_128x128"
+  },
+  {
+    "apiName": "DA_Alistar19",
+    "name": "Alistar",
+    "en_name": "Alistar",
+    "cost": 4,
+    "traits": [
+      "Đồng Quê"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 70,
+      "mana": 155,
+      "armor": 60,
+      "attackSpeed": 0.65,
+      "hp": 1400,
+      "magicResist": 60,
+      "damage": 60,
+      "damageByStar": [
+        60,
+        90,
+        135,
+        180
+      ]
+    },
+    "ability_name": "Bò Xanh Khóc Trong Mưa",
+    "ability_desc": "Hồi Máu, tăng lên tới [HealingIncreaseBasedOnMissingHealthMax] dựa trên Máu đã mất. Sau đó đập mạnh mục tiêu, hất tung những kẻ địch trong phạm vi [HexRange] ô xung quanh mục tiêu trong [StunDuration] giây và gây sát thương phép lên tất cả kẻ địch trúng đòn.",
+    "icon": "T_19_Alistar_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Alune19",
+    "name": "Alune",
+    "en_name": "Alune",
+    "cost": 4,
+    "traits": [
+      "Heartsteel",
+      "Quản Lý",
+      "Phi Thường"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 20,
+      "mana": 65,
+      "armor": 40,
+      "attackSpeed": 0.75,
+      "hp": 800,
+      "magicResist": 40,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Tiêu Điểm",
+    "ability_desc": "Gọi một ánh đèn rọi xuống mục tiêu, gây sát thương phép. Tất cả kẻ địch trong phạm vi [HexRadius] ô xung quanh chúng chịu sát thương phép chia đều. Nếu mục tiêu bị hạ gục, chia đều sát thương vượt trội lên [OverkillNumTargets] kẻ địch gần nhất.\n\nNâng Cấp Heartsteel: Bắn ra [HeartsteelStan_NumMissiles] tia năng lượng vào mục tiêu, gây sát thương phép.",
+    "icon": "T_19_Alune_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Amumu19",
+    "name": "Amumu",
+    "en_name": "Amumu",
+    "cost": 3,
+    "traits": [
+      "Emo"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 60,
+      "mana": 120,
+      "armor": 60,
+      "attackSpeed": 0.65,
+      "hp": 1200,
+      "magicResist": 60,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Buồn Bã Cô Đơn",
+    "ability_desc": "Hồi Máu. Quăng dải băng vào [NumTargets] kẻ địch gần nhất, gây sát thương phép và Làm Choáng kẻ đó trong [StunDuration] giây.",
+    "icon": "T_19_Amumu_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Annie19",
+    "name": "Annie",
+    "en_name": "Annie",
+    "cost": 2,
+    "traits": [
+      "Ionic Spark",
+      "Pháp Sư",
+      "Dũng Sĩ"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 20,
+      "mana": 80,
+      "armor": 45,
+      "attackSpeed": 0.6,
+      "hp": 900,
+      "magicResist": 45,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Chúng Tôi LÀ NGƯỜI Châm Ngòi",
+    "ability_desc": "Nhận Lá Chắn trong [ShieldDuration] giây. Phóng ra một vùng lửa hình nón, gây sát thương phép lên kẻ địch. Thiêu Đốt [BurnLevel]% và gây Vết Thương Sâu lên chúng trong 4 giây.",
+    "icon": "T_19_Annie_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Aphelios19",
+    "name": "Aphelios",
+    "en_name": "Aphelios",
+    "cost": 5,
+    "traits": [
+      "Heartsteel"
+    ],
+    "role": "DA_Role_AttackMarksman",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 5,
+      "initialMana": 40,
+      "mana": 180,
+      "armor": 45,
+      "attackSpeed": 0.8,
+      "hp": 900,
+      "magicResist": 45,
+      "damage": 60,
+      "damageByStar": [
+        60,
+        90,
+        135,
+        230
+      ]
+    },
+    "ability_name": "BANG BANG BANGERS",
+    "ability_desc": "Nội Tại: Nhận một Thăng Hoa Luân sau mỗi [HeartsteelStan_NumAttacksForChakram] đòn đánh, tối đa [HeartsteelStan_MaxChakrams]. Đòn đánh gây sát thương vật lý cộng thêm với mỗi Thăng Hoa Luân được trang bị. Sau khi thu thập đủ [HeartsteelStan_MaxChakrams], nhận [MaxChakramsExtraAD] Sức Mạnh Công Kích và tầm đánh vô hạn.\n\nKích Hoạt: Bắn tia sét vào [NumEnemies] kẻ địch gần nhất gây sát thương vật lý, sau đó tách ra thành [NumBoltsToSplitTo] tia sét gây sát thương vật lý lên những kẻ địch mà chúng bay qua. Nhận [PostCaseAS] Tốc Độ Đánh trong [PostCaseASDuration] giây.\n\nNâng Cấp Heartsteel: Bắt đầu giao tranh với [HeartsteelStan_CombatStartChakrams] Thăng Hoa Luân được trang bị.",
+    "icon": "T_19_Aphelios_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Ashe19",
+    "name": "Ashe",
+    "en_name": "Ashe",
+    "cost": 2,
+    "traits": [
+      "Beach Pop",
+      "Tốc Kích"
+    ],
+    "role": "DA_Role_AttackMarksman",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 5,
+      "initialMana": 20,
+      "mana": 60,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 550,
+      "magicResist": 30,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Feelin' Shot Shot Shot",
+    "ability_desc": "[NumFlurryAttacks] đòn đánh tiếp theo nhận Tốc Độ Đánh và được thay thế bằng những loạt [ArrowsPerFlurry] mũi tên. Mỗi mũi tên gây sát thương vật lý.",
+    "icon": "T_19_Ashe_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Aurora19",
+    "name": "Aurora",
+    "en_name": "Aurora",
+    "cost": 4,
+    "traits": [
+      "Ionic Spark",
+      "Ngoại Đạo"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 60,
+      "armor": 40,
+      "attackSpeed": 0.75,
+      "hp": 850,
+      "magicResist": 40,
+      "damage": 35,
+      "damageByStar": [
+        35,
+        67.5,
+        101.25,
+        151.875
+      ]
+    },
+    "ability_name": "Hai Thế Giới Cách Biệt",
+    "ability_desc": "Dịch chuyển ra xa và gây một vụ nổ trên đường tốt nhất. Vụ nổ gây sát thương phép lên 2 kẻ địch có Máu cao nhất, và gây sát thương phép lên những kẻ còn lại. Sau đó, dịch chuyển về lại.",
+    "icon": "T_19_Aurora_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Bard19",
+    "name": "Bard",
+    "en_name": "Bard",
+    "cost": 3,
+    "traits": [
+      "Jazz",
+      "Tốc Kích"
+    ],
+    "role": "DA_Role_MagicMarksman",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 20,
+      "mana": 80,
+      "armor": 35,
+      "attackSpeed": 0.75,
+      "hp": 650,
+      "magicResist": 35,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Rung Chuông Cùng Tôi Nào",
+    "ability_desc": "Nội Tại: Nhận Tù Và Lữ Khách. Khi được trang bị, thi triển kỹ năng sẽ tạo ra XP và các đòn đánh thường sẽ cho thêm Năng Lượng.\n\nKích Hoạt: Triệu hồi một làn sóng tinh linh chuông gây sát thương phép lên kẻ địch trúng phải, giảm đi [FalloffPerUnit] với mỗi kẻ địch chúng đi qua (tối thiểu [MinimumDamagePercent]).",
+    "icon": "T_19_Bard_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "Meep",
+    "name": "MEEP! (Bán chúng tôi để lấy XP!)",
+    "en_name": "MEEP! (Sell us for XP!)",
+    "cost": 0,
+    "traits": [
+      "Jazz",
+      "Tốc Kích"
+    ],
+    "role": null,
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 80,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 650,
+      "magicResist": 30,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Bán được ",
+    "ability_desc": "Nội Tại: Bard nhận thêm Năng Lượng mỗi đòn đánh.\n\nKích Hoạt: Phóng 1 tinh linh chuông lên hàng chờ, có thể bán để nhận [MeepXP] XP. Nếu bạn đã có [MaxMeeps] tinh linh chuông, thay vào đó triệu hồi 1 làn sóng tinh linh chuông gây sát thương phép lên các Đơn Vị trúng chiêu, giảm đi [FalloffPerUnit] với mỗi Đơn Vị đi qua.",
+    "icon": "T_19_Bard_PC"
+  },
+  {
+    "apiName": "DA_BaronNashor19_Accordian",
+    "name": "Phong Cầm",
+    "en_name": "Accordion",
+    "cost": 2,
+    "traits": [],
+    "role": "DA_MysticalInstrumentRole",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Phong Cầm",
+    "ability_desc": "Thu thập đủ 5 nhạc cụ để mở khóa Baron Nashor! Đơn vị này không thể được triển khai trong giao tranh.",
+    "icon": "T_19_Accordian_Mobile"
+  },
+  {
+    "apiName": "TFT19_BaronNashor_Accordion",
+    "name": "Phong Cầm",
+    "en_name": "Accordion",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Tử Lễ",
+    "ability_desc": "",
+    "icon": "T_19_Accordian_Mobile"
+  },
+  {
+    "apiName": "DA_BaronNashor19_Banjo",
+    "name": "Cello",
+    "en_name": "Cello",
+    "cost": 3,
+    "traits": [],
+    "role": "DA_MysticalInstrumentRole",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Đàn Banjo",
+    "ability_desc": "Thu thập đủ cả 5 nhạc cụ để mở khóa Baron Nashor! Đơn vị này không thể được triển khai trong giao tranh.",
+    "icon": "T_19_Banjo_Mobile"
+  },
+  {
+    "apiName": "TFT19_BaronNashor_Banjo",
+    "name": "Cello",
+    "en_name": "Cello",
+    "cost": 3,
+    "traits": [],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Tử Lễ",
+    "ability_desc": "",
+    "icon": "T_19_Banjo_Mobile"
+  },
+  {
+    "apiName": "DA_BaronNashor19",
+    "name": "Baron Nashor",
+    "en_name": "Baron Nashor",
+    "cost": 7,
+    "traits": [
+      "Quái Vật Solo"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 2,
+      "initialMana": 80,
+      "mana": 120,
+      "armor": 80,
+      "attackSpeed": 0.55,
+      "hp": 2500,
+      "magicResist": 80,
+      "damage": 140,
+      "damageByStar": [
+        140,
+        210,
+        315,
+        535.5
+      ]
+    },
+    "ability_name": "Tập Hợp Dàn Giao Hưởng",
+    "ability_desc": "Triệu hồi một dàn nhạc 8 người và một Sứ Giả Khe Nứt, hất tung tất cả kẻ địch trong [KnockupDuration] giây. Gây sát thương vật lý và sát thương phép chia ra cho tất cả kẻ địch.\n\nMỗi lính tấn công [NumAttacksPerSummon] lần, mỗi đòn đánh gây sát thương vật lý.",
+    "icon": "T_BaronNashor19_FaceIcon"
+  },
+  {
+    "apiName": "DA_BaronNashor19_Drum",
+    "name": "Trống",
+    "en_name": "Drum",
+    "cost": 1,
+    "traits": [],
+    "role": "DA_MysticalInstrumentRole",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Trống",
+    "ability_desc": "Thu thập cả 5 nhạc cụ để mở khóa Baron Nashor! Đơn vị này không thể được triển khai trong giao tranh.",
+    "icon": "T_19_Drum_Mobile"
+  },
+  {
+    "apiName": "TFT19_BaronNashor_Drum",
+    "name": "Trống",
+    "en_name": "Drum",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Trống",
+    "ability_desc": "Thu thập cả 5 nhạc cụ để mở khóa Baron Nashor! Đơn vị này không thể được triển khai trong giao tranh.",
+    "icon": "T_19_Drum_Mobile"
+  },
+  {
+    "apiName": "DA_BaronNashor19_RiftHerald",
+    "name": "Sứ Giả Khe Nứt",
+    "en_name": "Riff Herald",
+    "cost": 5,
+    "traits": [],
+    "role": "DA_MysticalInstrumentRole",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Sứ Giả Khe Nứt",
+    "ability_desc": "Thu thập đủ cả 5 nhạc cụ để mở khóa Baron Nashor! Đơn vị này không thể được triển khai trong giao tranh.",
+    "icon": "T_19_RiftHerald_Mobile"
+  },
+  {
+    "apiName": "TFT19_BaronNashor_RiftHerald",
+    "name": "Sứ Giả Khe Nứt",
+    "en_name": "Riff Herald",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Sứ Giả Khe Nứt",
+    "ability_desc": "Thu thập cả 5 nhạc cụ để mở khóa Baron Nashor! Đơn vị này không thể được triển khai trong giao tranh.",
+    "icon": "T_19_RiftHerald_Mobile"
+  },
+  {
+    "apiName": "DA_BaronNashor19_Trumpet",
+    "name": "Trumpet",
+    "en_name": "Trumpet",
+    "cost": 4,
+    "traits": [],
+    "role": "DA_MysticalInstrumentRole",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Trumpet",
+    "ability_desc": "Thu thập đủ 5 nhạc cụ để mở khóa Baron Nashor! Đơn vị này không thể được triển khai trong giao tranh.",
+    "icon": "T_19_Trumpet_Mobile"
+  },
+  {
+    "apiName": "TFT19_BaronNashor_Trumpet",
+    "name": "Trumpet",
+    "en_name": "Trumpet",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Trumpet",
+    "ability_desc": "Thu thập cả 5 nhạc cụ để mở khóa Baron Nashor! Đơn vị này không thể được triển khai trong giao tranh.",
+    "icon": "T_19_Trumpet_Mobile"
+  },
+  {
+    "apiName": "DA_Braum19",
+    "name": "Braum",
+    "en_name": "Braum",
+    "cost": 3,
+    "traits": [
+      "Illbeats",
+      "Dũng Sĩ"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 75,
+      "mana": 135,
+      "armor": 50,
+      "attackSpeed": 0.6,
+      "hp": 1100,
+      "magicResist": 50,
+      "damage": 55,
+      "damageByStar": [
+        55,
+        82.5,
+        123.75,
+        185.625
+      ]
+    },
+    "ability_name": "Cú Nện Dồn Nhịp",
+    "ability_desc": "Nhận Lá Chắn trong [ShieldDuration] giây. Sau đó, nện mạnh xuống đất, gây sát thương phép lên các kẻ địch liền kề và Làm Choáng chúng trong [StunDuration] giây.",
+    "icon": "T_19_Braum_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Briar19",
+    "name": "Briar",
+    "en_name": "Briar",
+    "cost": 3,
+    "traits": [
+      "Ionic Spark",
+      "Đồ Tể"
+    ],
+    "role": "DA_Role_AttackAssassin",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 45,
+      "attackSpeed": 0.8,
+      "hp": 850,
+      "magicResist": 45,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Cắn Miếng Nào",
+    "ability_desc": "Hồi máu và đá một món ăn nhẹ về phía kẻ địch xa nhất trong phạm vi [HexRangeSnack] ô. Lao tới mục tiêu, gây sát thương vật lý trong phạm vi [HexRangeAOE] ô.\n\nSau đó cắn xé, tăng [FrenzyAS] Tốc Độ Đánh cho [NumFrenzyAttacks] đòn đánh tiếp theo và thay thế chúng bằng các nhát chém gây sát thương vật lý.",
+    "icon": "T_19_Briar_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Camille19",
+    "name": "Camille",
+    "en_name": "Camille",
+    "cost": 2,
+    "traits": [
+      "Rock",
+      "Đồ Tể"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 45,
+      "attackSpeed": 0.8,
+      "hp": 750,
+      "magicResist": 45,
+      "damage": 45,
+      "damageByStar": [
+        45,
+        67.5,
+        101.25,
+        151.875
+      ]
+    },
+    "ability_name": "Bắn Móc Xuyên Tim",
+    "ability_desc": "Nội Tại: Khi mục tiêu bị hạ gục, bắn dây móc sang mục tiêu tiếp theo và gây sát thương vật lý lên kẻ đó.\n\nKích Hoạt: Tung một cú đá quét, gây sát thương vật lý theo hình nón.",
+    "icon": "T_19_Camille_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "TFT19_Chogath",
+    "name": "Quái Thú Nuốt Chửng Mọi Bài Hát",
+    "en_name": "The Beast Who Devours All Song",
+    "cost": 5,
+    "traits": [],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 999,
+      "attackSpeed": 5,
+      "hp": 9999,
+      "magicResist": 999,
+      "damage": 55,
+      "damageByStar": [
+        55,
+        82.5,
+        123.75,
+        185.625
+      ]
+    },
+    "ability_name": "Quái Thú Nuốt Chửng Mọi Bài Hát",
+    "ability_desc": "Quái Thú Nuốt Chửng Mọi Bài Hát đứng chắn trước mặt bạn. Nếu bạn thua 2 giao tranh người chơi liên tiếp, quái thú sẽ nuốt chửng TOÀN BỘ Máu Linh Thú của bạn.",
+    "icon": "T_BeastWhoDevoursAll_Icon"
+  },
+  {
+    "apiName": "DA_Draven19",
+    "name": "Draven",
+    "en_name": "Draven",
+    "cost": 3,
+    "traits": [
+      "Illbeats",
+      "Xạ Thuật Sư"
+    ],
+    "role": "DA_Role_AttackCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 60,
+      "armor": 35,
+      "attackSpeed": 0.75,
+      "hp": 650,
+      "magicResist": 35,
+      "damage": 45,
+      "damageByStar": [
+        45,
+        67.5,
+        101.25,
+        170
+      ]
+    },
+    "ability_name": "You Spin Me Round (Like An Axe)",
+    "ability_desc": "Ném một đĩa nhạc khổng lồ đang xoay vào mục tiêu, gây sát thương vật lý. Đĩa nhạc để lại một vòng xoáy tồn tại trong [Duration] giây và gây sát thương vật lý mỗi giây chia đều cho các kẻ địch trong phạm vi 1 ô.",
+    "icon": "T_19_Draven_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_DrMundo19",
+    "name": "Dr. Mundo",
+    "en_name": "Dr. Mundo",
+    "cost": 5,
+    "traits": [
+      "Hãng Đĩa",
+      "Quản Lý"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 20,
+      "mana": 80,
+      "armor": 60,
+      "attackSpeed": 0.6,
+      "hp": 1300,
+      "magicResist": 60,
+      "damage": 80,
+      "damageByStar": [
+        80,
+        120,
+        180,
+        270
+      ]
+    },
+    "ability_name": "Làm Ăn Lớn",
+    "ability_desc": "Nội Tại: Khi Dr. Mundo có [PumpedUp_MaxHealthReq] Máu tối đa trở lên, hắn sẽ trở nên Máu Chiến, nhận [PumpedUp_PercentHealthGain] Máu tối đa và làm cho các đòn đánh gây thêm sát thương phép.\n\nKích Hoạt: Hồi phục Máu trong [Duration] giây và gây sát thương phép mỗi giây cho mọi kẻ địch trong phạm vi [AOEHexRadius] ô.",
+    "icon": "T_19_DrMundo_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Ekko19",
+    "name": "Ekko",
+    "en_name": "Ekko",
+    "cost": 3,
+    "traits": [
+      "True Damage",
+      "Dũng Sĩ",
+      "Phi Thường"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 30,
+      "mana": 120,
+      "armor": 50,
+      "attackSpeed": 0.65,
+      "hp": 1100,
+      "magicResist": 50,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Quay Ngược Thời Gian",
+    "ability_desc": "Nội Tại: Tua ngược [RewindPercent] sát thương gánh chịu trong [RewindOverTime] giây.\n\nKích Hoạt: Hồi lại ngay lập tức toàn bộ lượng sát thương đã tua ngược + Máu. Sau đó, đập vào mục tiêu hiện tại, gây sát thương phép.",
+    "icon": "T_19_Ekko_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "TFT19_Elise",
+    "name": "Elise",
+    "en_name": "Elise",
+    "cost": 1,
+    "traits": [
+      "Ionic Spark",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_MagicAssassin",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 40,
+      "attackSpeed": 0.7,
+      "hp": 700,
+      "magicResist": 40,
+      "damage": 40,
+      "damageByStar": [
+        40,
+        60,
+        90,
+        135
+      ]
+    },
+    "ability_name": "Vết Cắn",
+    "ability_desc": "Gây sát thương phép lên mục tiêu, tăng thêm [TankDamageMultiplier] khi tấn công tướng Đỡ Đòn. Nếu hạ gục mục tiêu, bay lên không trung và trở nên không thể bị chỉ định, sau đó đáp xuống gần kẻ địch thấp máu nhất trong phạm vi [HexRange] ô và thi triển kỹ năng lần nữa, gây [BiteDamageFalloff] sát thương.",
+    "icon": "T_19_Elise_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Elise19",
+    "name": "Elise",
+    "en_name": "Elise",
+    "cost": 1,
+    "traits": [
+      "Ionic Spark",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 60,
+      "mana": 120,
+      "armor": 40,
+      "attackSpeed": 0.6,
+      "hp": 700,
+      "magicResist": 40,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Kén Nhện",
+    "ability_desc": "Biến thành Dạng Nhện, nhận Máu. Sau đó, bắn tơ nhện vào kẻ địch gây nhiều sát thương nhất trong vòng này, Làm Choáng kẻ địch đầu tiên trúng đòn trong [StunDuration] giây và gây sát thương phép.\n\nNhững lần tung kỹ năng tiếp theo sẽ hồi máu, sau đó bắn tơ.",
+    "icon": "T_19_Elise_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Evelynn19",
+    "name": "Evelynn",
+    "en_name": "Evelynn",
+    "cost": 3,
+    "traits": [
+      "K/DA",
+      "Ngoại Đạo"
+    ],
+    "role": "DA_Role_MagicFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 50,
+      "attackSpeed": 0.8,
+      "hp": 850,
+      "magicResist": 50,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Hung Ác",
+    "ability_desc": "Nội Tại: Khi bắt đầu giao tranh, dịch chuyển ra phía sau mục tiêu hiện tại, sau đó tiến vào trạng thái ẩn mình trong [PassiveDuration] giây. Trong trạng thái ẩn mình, không thể bị đòn đánh chọn làm mục tiêu và nhận [PassiveDurability] Chống Chịu nếu còn ít nhất [PassiveNumAllies] đồng minh khác sống sót.\n\nKích Hoạt: Gây sát thương phép lên mục tiêu hiện tại và sát thương phép lên những kẻ địch khác trong phạm vi hình bán nguyệt. Bỏ qua [MRPercentIgnore] Kháng Phép của kẻ địch.",
+    "icon": "T_19_Evelynn_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Ezreal19",
+    "name": "Ezreal",
+    "en_name": "Ezreal",
+    "cost": 2,
+    "traits": [
+      "Heartsteel",
+      "Encore"
+    ],
+    "role": "DA_Role_AttackCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 35,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 550,
+      "magicResist": 30,
+      "damage": 40,
+      "damageByStar": [
+        40,
+        60,
+        90,
+        120
+      ]
+    },
+    "ability_name": "Cắn Răng Chịu Đựng",
+    "ability_desc": "Bắn ra một đạn đạo đánh dấu mục tiêu, sau đó khai hỏa phát thứ hai để kích nổ. Vụ nổ gây sát thương vật lý lên mục tiêu và sát thương vật lý lên những kẻ địch trong phạm vi 1 ô.\n\nNâng Cấp Heartsteel: Kích nổ gây thêm [HeartsteelStan_PercentIncreasedAbilityDamage] sát thương. Mỗi lần thi triển thứ 3, thay vào đó, sẽ đánh trúng kẻ địch trong bán kính 2 ô.",
+    "icon": "T_19_Ezreal_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Galio19",
+    "name": "Galio",
+    "en_name": "Galio",
+    "cost": 3,
+    "traits": [
+      "Jazz",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 50,
+      "mana": 120,
+      "armor": 50,
+      "attackSpeed": 0.65,
+      "hp": 1100,
+      "magicResist": 50,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        168.75
+      ]
+    },
+    "ability_name": "Hô Phong Hoán Vũ",
+    "ability_desc": "Nhận Lá Chắn trong [ShieldDuration] giây. Làm choáng kẻ địch gây nhiều sát thương nhất trong giao tranh này trong [StunDuration] giây và gây sát thương phép lên chúng.",
+    "icon": "T_19_Galio_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Garen19",
+    "name": "Garen",
+    "en_name": "Garen",
+    "cost": 4,
+    "traits": [
+      "Synthwave",
+      "Biên Đạo"
+    ],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 30,
+      "mana": 100,
+      "armor": 70,
+      "attackSpeed": 0.65,
+      "hp": 1300,
+      "magicResist": 70,
+      "damage": 60,
+      "damageByStar": [
+        60,
+        90,
+        135,
+        180
+      ]
+    },
+    "ability_name": "Thanh Kiếm Chân Lý",
+    "ability_desc": "Hồi Máu, sau đó bắn một luồng sóng về phía mục tiêu hiện tại, gây sát thương vật lý lên kẻ địch trúng chiêu và Làm Suy Yếu chúng [WeakenPercent]% trong [WeakenDuration] giây.\n\nSuy Yếu: Giảm Sát Thương Gây Ra",
+    "icon": "T_19_Garen_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Gnar19",
+    "name": "Gnar",
+    "en_name": "Gnar",
+    "cost": 1,
+    "traits": [
+      "Pentakill",
+      "Xạ Thuật Sư"
+    ],
+    "role": "DA_Role_HybridSpecialist_Ammo",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 3,
+      "armor": 25,
+      "attackSpeed": 0.7,
+      "hp": 500,
+      "magicResist": 25,
+      "damage": 40,
+      "damageByStar": [
+        40,
+        60,
+        90,
+        120
+      ]
+    },
+    "ability_name": "Rock Căng Cực",
+    "ability_desc": "Nội Tại: Mỗi đòn đánh thứ 3 sẽ được thay thế bằng một tảng đá gây sát thương vật lý và trao cho Gnar Tốc Độ Đánh.",
+    "icon": "T_19_Gnar_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Gragas19",
+    "name": "Gragas",
+    "en_name": "Gragas",
+    "cost": 2,
+    "traits": [
+      "K/DA",
+      "Dũng Sĩ"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 30,
+      "mana": 80,
+      "armor": 45,
+      "attackSpeed": 0.55,
+      "hp": 950,
+      "magicResist": 45,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Hội Hâm Mộ Đi Quẩy",
+    "ability_desc": "Trở nên phấn khích trong [Duration] giây, hồi máu mỗi giây và gây thêm sát thương phép trên đòn đánh.\n\nVới mỗi đồng minh K/DA 3 sao, tăng cả hai hiệu ứng thêm [KDAIncrease]. (Tổng Tăng: )",
+    "icon": "T_19_Gragas_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Graves19",
+    "name": "Graves",
+    "en_name": "Graves",
+    "cost": 4,
+    "traits": [
+      "Beach Pop",
+      "Ngoại Đạo"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 2,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 60,
+      "attackSpeed": 0.6,
+      "hp": 1100,
+      "magicResist": 60,
+      "damage": 85,
+      "damageByStar": [
+        85,
+        127.5,
+        255
+      ]
+    },
+    "ability_name": "Tay Trái Tự Do",
+    "ability_desc": "Trong [NumAttacks] đòn đánh tiếp theo, nhận [AttackSpeed] Tốc Độ Đánh, lướt tới mục tiêu và thay thế các đòn đánh bằng [NumMissiles] viên đạn theo hình nón, mỗi viên gây sát thương vật lý. Khi hạ gục, cường hóa thêm 1 đòn đánh.",
+    "icon": "T_19_Graves_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Gwen19",
+    "name": "Gwen",
+    "en_name": "Gwen",
+    "cost": 5,
+    "traits": [
+      "Ionic Spark",
+      "Du Dương"
+    ],
+    "role": "DA_Role_MagicFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 2,
+      "initialMana": 0,
+      "mana": 100,
+      "armor": 60,
+      "attackSpeed": 0.8,
+      "hp": 1200,
+      "magicResist": 60,
+      "damage": 10,
+      "damageByStar": [
+        10,
+        15,
+        22.5,
+        30
+      ]
+    },
+    "ability_name": "Lấp Lánh Trong Đêm",
+    "ability_desc": "Nội Tại: Đòn đánh gây thêm sát thương phép lên mục tiêu và sát thương phép lên những kẻ địch khác trong phạm vi hình nón. Lướt tới các mục tiêu mới.\n\nKích Hoạt: Triệu hồi một chiếc kéo khổng lồ trên đấu trường. Sau một khoảng trễ ngắn, chiếc kéo cắt ngang qua mục tiêu, gây sát thương phép lên tất cả kẻ địch trúng phải, cộng thêm sát thương chia đều giữa chúng. Nếu đánh trúng [RefundManaNumEnemies] kẻ địch trở xuống, hoàn lại [RefundManaAmount] Năng Lượng.",
+    "icon": "T_19_Gwen_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Illaoi19",
+    "name": "Illaoi",
+    "en_name": "Illaoi",
+    "cost": 2,
+    "traits": [
+      "Illbeats",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 30,
+      "mana": 90,
+      "armor": 45,
+      "attackSpeed": 0.65,
+      "hp": 950,
+      "magicResist": 45,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Tiền Bản Quyền Bom Tấn",
+    "ability_desc": "Kích Hoạt: Hồi máu và gây sát thương phép trên một đường thẳng dài 2 ô.\n\nNhiệm Vụ: Khi thi triển trong giao tranh người chơi, Illaoi nhận [BlingBaseGainPerCast] Danh Vọng + 1 cho mỗi 10 vàng bạn đang sở hữu, tối đa [MaxGoldToEarnBlingFrom] vàng. Khi có [BlingRequired] Danh Vọng, Illaoi đạt chứng nhận Đĩa Bạch Kim, nhận [BlingDurability] Chống Chịu và thay vào đó tạo ra [BlingGoldAmount] vàng khi thi triển. \n\n(Danh Vọng hiện tại: /[BlingRequired])Illaoi đã trở thành Ngôi Sao Bạch Kim! (Vàng Đã Tạo: )",
+    "icon": "T_19_Illaoi_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Janna19",
+    "name": "Janna",
+    "en_name": "Janna",
+    "cost": 5,
+    "traits": [
+      "Ân Phong",
+      "Cổ Phong",
+      "Phi Thường"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 45,
+      "armor": 45,
+      "attackSpeed": 0.85,
+      "hp": 900,
+      "magicResist": 45,
+      "damage": 35,
+      "damageByStar": [
+        35,
+        52.5,
+        78.75,
+        105
+      ]
+    },
+    "ability_name": "Thánh Ca Cuồng Phong Thiên Giới",
+    "ability_desc": "Phóng thiên long vào tối đa [NumMissiles] kẻ địch ở gần, mỗi thiên long gây sát thương phép.\n\nSau [NumCastsForStorm] lần thi triển, Cuồng Phong Thiên Giới bao phủ đấu trường, gây sát thương phép lên tất cả kẻ địch trong [StormDuration] giây.",
+    "icon": "T_19_Janna_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Jax19",
+    "name": "Jax",
+    "en_name": "Jax",
+    "cost": 2,
+    "traits": [
+      "EDM",
+      "Vệ Sĩ",
+      "Tốc Kích"
+    ],
+    "role": "DA_Role_MagicFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 50,
+      "attackSpeed": 0.75,
+      "hp": 750,
+      "magicResist": 50,
+      "damage": 15,
+      "damageByStar": [
+        15,
+        22.5,
+        33.75,
+        45
+      ]
+    },
+    "ability_name": "Nghiền Nát Tức Thì",
+    "ability_desc": "Đập mục tiêu hiện tại, gây sát thương phép và hồi máu bằng [PercentHeal] lượng sát thương gây ra. Nhận [ASOnCast] Tốc Độ Đánh cho đến hết giao tranh.\n\nNâng Cấp EDM: Bắn tia năng lượng vào [EDM_NumBeams] kẻ địch gần nhất gây sát thương phép, giảm đi [EDM_DamageReductionPerEnemyHit ] với mỗi kẻ địch tia năng lượng xuyên qua.",
+    "icon": "T_19_Jax_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Jhin19",
+    "name": "Jhin",
+    "en_name": "Jhin",
+    "cost": 4,
+    "traits": [
+      "Cổ Điển",
+      "Encore"
+    ],
+    "role": "DA_Role_AttackSpecialist_Ammo",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 5,
+      "initialMana": 4,
+      "mana": 4,
+      "armor": 44,
+      "attackSpeed": 0.84,
+      "hp": 804,
+      "magicResist": 44,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Tứ Tấu Đàn Dây",
+    "ability_desc": "Nội Tại: Chuyển hóa 1% Tốc Độ Đánh cộng thêm thành 0,8% Sức Mạnh Công Kích.\n\nCác đòn đánh triệu hồi những cây vĩ cầm cùng lúc tấn công, gây sát thương vật lý và Mê Hoặc mục tiêu trong [CaptivateDuration] giây. Mỗi đòn đánh thứ 4 được cường hóa, gây sát thương vật lý và đặt lại các cây vĩ cầm.\n\nTừ chuỗi thứ 4 trở đi, tất cả vĩ cầm sẽ ở lại, Jhin nhận được tầm đánh vô hạn và đòn đánh xuyên thấu, gây sát thương giảm đi [DamageReductionPerHit] với mỗi mục tiêu trúng đòn.",
+    "icon": "T_19_Jhin_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Jinx19",
+    "name": "Jinx",
+    "en_name": "Jinx",
+    "cost": 4,
+    "traits": [
+      "Ionic Spark",
+      "Hitmaker"
+    ],
+    "role": "DA_Role_AttackMarksman",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 30,
+      "mana": 90,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 850,
+      "magicResist": 40,
+      "damage": 55,
+      "damageByStar": [
+        55,
+        83.25,
+        124.875,
+        166.5
+      ]
+    },
+    "ability_name": "Boom Boom POW POW",
+    "ability_desc": "Bắn liên tục tên lửa vào những kẻ địch ở gần, mỗi quả gây sát thương vật lý.",
+    "icon": "T_19_Jinx_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Kaisa19",
+    "name": "Kai'Sa",
+    "en_name": "Kai'Sa",
+    "cost": 3,
+    "traits": [
+      "K/DA",
+      "Xạ Thuật Sư"
+    ],
+    "role": "DA_Role_AttackMarksman",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 5,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 35,
+      "attackSpeed": 0.75,
+      "hp": 650,
+      "magicResist": 35,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Mưa Đạn",
+    "ability_desc": "Nội Tại: Cứ mỗi [NumAttacksForMissiles] đòn đánh, bắn [NumMissiles] tên lửa gây sát thương vật lý. \n\nKích Hoạt: Nhận [ASOnCast] Tốc Độ Đánh cho đến hết giao tranh.",
+    "icon": "T_19_Kaisa_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Karthus19",
+    "name": "Karthus",
+    "en_name": "Karthus",
+    "cost": 2,
+    "traits": [
+      "Pentakill",
+      "Pháp Sư"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 10,
+      "mana": 50,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 550,
+      "magicResist": 30,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Khúc Cầu Hồn",
+    "ability_desc": "Sau một khoảng trễ ngắn, gây sát thương phép lên mục tiêu hiện tại. Nếu hạ gục mục tiêu, tái kích hoạt kỹ năng này với [PercentDamageOfPreviousCast] hiệu lực.",
+    "icon": "T_19_Karthus_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Katarina19",
+    "name": "Katarina",
+    "en_name": "Katarina",
+    "cost": 1,
+    "traits": [
+      "Cổ Điển",
+      "Đồ Tể"
+    ],
+    "role": "DA_Role_MagicFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 35,
+      "attackSpeed": 0.75,
+      "hp": 650,
+      "magicResist": 35,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Bản Sonata Lưỡi Kiếm",
+    "ability_desc": "Xoay tròn, chém những kẻ địch liền kề gây sát thương phép. Sau đó, xẻ thịt mục tiêu hiện tại, gây sát thương phép lên chúng. Kẻ địch trúng chiêu bị Mê Hoặc trong [CaptivateDuration] giây.\n\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển.",
+    "icon": "T_19_Katarina_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Kayle19",
+    "name": "Kayle",
+    "en_name": "Kayle",
+    "cost": 4,
+    "traits": [
+      "Pentakill",
+      "Tốc Kích"
+    ],
+    "role": "DA_Role_MagicMarksman",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 850,
+      "magicResist": 40,
+      "damage": 10,
+      "damageByStar": [
+        10,
+        15,
+        22.5,
+        30
+      ]
+    },
+    "ability_name": "Bậc Thang Tới Địa Ngục",
+    "ability_desc": "Nội Tại: Đòn đánh gây thêm sát thương phép.\n\nKích Hoạt: Trong [Duration] giây, nhận [BonusAttackSpeed] Tốc Độ Đánh, tầm đánh vô hạn và triệu hồi một thanh kiếm với mỗi đòn đánh. Sau đó, trút mưa kiếm xuống mục tiêu, gây lên tất cả kẻ địch trong phạm vi [AOEHexRange] ô, cộng thêm sát thương phép lên mục tiêu với mỗi thanh kiếm.",
+    "icon": "T_19_Kayle_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Kayn19",
+    "name": "Kayn",
+    "en_name": "Kayn",
+    "cost": 1,
+    "traits": [
+      "Heartsteel",
+      "Đồ Tể"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 35,
+      "attackSpeed": 0.75,
+      "hp": 650,
+      "magicResist": 35,
+      "damage": 42,
+      "damageByStar": [
+        42,
+        63,
+        94.5,
+        126
+      ]
+    },
+    "ability_name": "Bóng Đêm Huyền Bí",
+    "ability_desc": "Lướt tới và chém, gây sát thương vật lý lên kẻ địch trong một đường thẳng 2 ô.\n\nNâng Cấp Heartsteel: Ở mức [HeartsteelStan_PercentHealthTrigger] Máu, biến thành Sát Thủ Bóng Tối, trở nên không thể bị chỉ định trong thoáng chốc và gây thêm [HeartsteelStan_MagicDamagePostTransform] sát thương phép cho đến hết giao tranh.",
+    "icon": "T_19_Kayn_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Kennen19",
+    "name": "Kennen",
+    "en_name": "Kennen",
+    "cost": 1,
+    "traits": [
+      "True Damage",
+      "Vệ Sĩ"
+    ],
+    "role": "DA_Role_MagicTank_Manaless",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 45,
+      "attackSpeed": 0.65,
+      "hp": 700,
+      "magicResist": 45,
+      "damage": 45,
+      "damageByStar": [
+        45,
+        67.5,
+        101.25,
+        135
+      ]
+    },
+    "ability_name": "Điện Giật",
+    "ability_desc": "Nội Tại: Giảm tất cả sát thương nhận vào đi . Mỗi giây, giật sét những kẻ địch liền kề, gây sát thương phép.",
+    "icon": "T_19_Kennen_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Kobuko19",
+    "name": "Kobuko",
+    "en_name": "Kobuko",
+    "cost": 1,
+    "traits": [
+      "Hyperpop",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 40,
+      "mana": 90,
+      "armor": 40,
+      "attackSpeed": 0.6,
+      "hp": 700,
+      "magicResist": 40,
+      "damage": 65,
+      "damageByStar": [
+        65,
+        97.5,
+        146.25,
+        195
+      ]
+    },
+    "ability_name": "Khuấy Động Nào!",
+    "ability_desc": "Nội Tại: Kobuko mạnh nhất của bạn nhận Máu cộng thêm bằng [HealthPerHype] lượng Phấn Khích Hyperpop của bạn. (Máu Hiện Tại: )\n\nKích Hoạt: Tăng Cường Sức Mạnh trong [Duration] giây, hồi máu mỗi giây.",
+    "icon": "T_19_Kobuko_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_KSante19",
+    "name": "K'Sante",
+    "en_name": "K'Sante",
+    "cost": 3,
+    "traits": [
+      "Heartsteel",
+      "Vệ Sĩ"
+    ],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 70,
+      "mana": 140,
+      "armor": 50,
+      "attackSpeed": 0.65,
+      "hp": 1100,
+      "magicResist": 50,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Đến Rồi Đây!",
+    "ability_desc": "Nhận Lá Chắn trong [ShieldDuration] giây. Lao tới và đẩy lùi mục tiêu, Làm Choáng chúng và những kẻ địch khác trúng chiêu trong [StunDuration] giây. Sau đó đập mạnh chúng, gây sát thương vật lý. Sau khi lao tới, Khiêu Khích những kẻ địch ở gần.\n\nNâng Cấp Heartsteel: Nhận [HeartsteelStan_ArmorMR][HeartsteelStan_ArmorMR] Giáp & Kháng Phép và gây sát thương vật lý cộng thêm trên đòn đánh.",
+    "icon": "T_19_KSante_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_LeeSin19",
+    "name": "Lee Sin",
+    "en_name": "Lee Sin",
+    "cost": 5,
+    "traits": [
+      "Cổ Phong"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 70,
+      "attackSpeed": 0.85,
+      "hp": 1200,
+      "magicResist": 70,
+      "damage": 60,
+      "damageByStar": [
+        60,
+        90,
+        180
+      ]
+    },
+    "ability_name": "Combo Thượng Giới Đại Náo Thiên Cung",
+    "ability_desc": "Tung ra combo đòn tấn công uy lực, bắt đầu bằng Long Kích rồi lần lượt thực hiện các chiêu thức tiếp theo. Các lần thi triển sau sẽ kéo dài combo.\n\nLong Kích: Gây sát thương vật lý lên mục tiêu. Những kẻ địch khác trong phạm vi [SlamHexRange] ô chịu [SlamAOEPercent] sát thương từ đòn đánh này.\n\nCuồng Phong Quyền: Gây sát thương vật lý lên mục tiêu và hất tung chúng trong [SpinKnockupDuration] giây. Những kẻ địch khác trong phạm vi [SpinHexRange] ô chịu [SpinAOEPercent] sát thương từ đòn đánh này.\n\nThiên Quyền: Gây sát thương vật lý lên mục tiêu và đánh dấu chúng. Nếu mục tiêu đã bị đánh dấu, cú đấm sẽ đánh thẳng vào điểm yếu của kẻ đó, gây [PunchBonusPercent] sát thương chuẩn cộng thêm.",
+    "icon": "T_19_LeeSin_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Leona19",
+    "name": "Leona",
+    "en_name": "Leona",
+    "cost": 4,
+    "traits": [
+      "K/DA",
+      "Vệ Sĩ",
+      "Quản Lý"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 60,
+      "mana": 115,
+      "armor": 60,
+      "attackSpeed": 0.65,
+      "hp": 1300,
+      "magicResist": 60,
+      "damage": 60,
+      "damageByStar": [
+        60,
+        90,
+        135,
+        180
+      ]
+    },
+    "ability_name": "Màn Trình Diễn Ánh Sáng Đồng Bộ",
+    "ability_desc": "Nhận Lá Chắn trong [ShieldDuration] giây Gọi [NumLasers] tia sáng giáng xuống kẻ địch xung quanh, mỗi tia gây sát thương phép và giảm Kháng Phép của mục tiêu đi [MRShred].",
+    "icon": "T_19_Leona_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Lillia19",
+    "name": "Lillia",
+    "en_name": "Lillia",
+    "cost": 1,
+    "traits": [
+      "K/DA",
+      "Vệ Sĩ"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 40,
+      "mana": 100,
+      "armor": 40,
+      "attackSpeed": 0.6,
+      "hp": 700,
+      "magicResist": 40,
+      "damage": 45,
+      "damageByStar": [
+        45,
+        67.5,
+        101.25,
+        135
+      ]
+    },
+    "ability_name": "Chúng Tôi Yêu K/DA",
+    "ability_desc": "Hồi Máu và tấn công mục tiêu, gây sát thương phép lên kẻ địch trong bán kính 1 ô và gây Suy Yếu [WeakenPercent]% lên chúng trong [WeakenDuration] giây.\n\nSuy Yếu: giảm Khuếch Đại Sát Thương",
+    "icon": "T_19_Lillia_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Locke19",
+    "name": "Locke",
+    "en_name": "Locke",
+    "cost": 4,
+    "traits": [
+      "Rock",
+      "Tốc Kích"
+    ],
+    "role": "DA_Role_MagicAssassin",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 25,
+      "armor": 65,
+      "attackSpeed": 0.85,
+      "magicResist": 65,
+      "damage": 10,
+      "damageByStar": [
+        10,
+        15,
+        22.5,
+        30
+      ]
+    },
+    "ability_name": "Truy Đuổi Tội Lỗi (Bài Hát Đinh Hồn)",
+    "ability_desc": "Nội Tại: Đòn đánh gây thêm sát thương phép. Mọi sát thương Locke gây lên kẻ địch được tăng thêm [BonusPercentPerNail] với mỗi dấu ấn hắn đã đặt lên chúng.\n\nKích Hoạt: Phóng 3 Đinh Hồn vào kẻ địch xa nhất trong phạm vi [SearchHexRange] ô, mỗi chiếc gây sát thương phép và đánh dấu mọi kẻ địch trúng chiêu. Sau đó, dịch chuyển đến kẻ địch đó và gây sát thương phép.",
+    "icon": "T_19_Locke_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Lucian19",
+    "name": "Lucian",
+    "en_name": "Lucian",
+    "cost": 2,
+    "traits": [
+      "Jazz",
+      "Hitmaker",
+      "Encore"
+    ],
+    "role": "DA_Role_AttackCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 20,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 550,
+      "magicResist": 30,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Truy Cùng Diệt Tận",
+    "ability_desc": "Lướt tới một ô gần đó, sau đó bắn 2 phát vào mục tiêu, mỗi phát gây sát thương vật lý.",
+    "icon": "T_19_Lucian_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Lulu19",
+    "name": "Lulu",
+    "en_name": "Lulu",
+    "cost": 2,
+    "traits": [
+      "Hyperpop",
+      "Biên Đạo"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 550,
+      "magicResist": 30,
+      "damage": 35,
+      "damageByStar": [
+        35,
+        52.5,
+        78.75,
+        105
+      ]
+    },
+    "ability_name": "Cô Nàng Phấn Khích",
+    "ability_desc": "Luân phiên giữa 2 hiệu ứng:\n\nBiến Hóa!: Cho một đồng minh Tốc Độ Đánh giảm dần và sát thương phép trên đòn đánh trong [WhimsyDuration] giây. \n\nKhổng Lồ Hóa: Tăng Máu của một đồng minh thêm trong [WildGrowthDuration] giây. Khi đang kích hoạt, kẻ địch liền kề nhận sát thương phép mỗi giây.",
+    "icon": "T_19_Lulu_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Lux19",
+    "name": "Lux",
+    "en_name": "Lux",
+    "cost": 2,
+    "traits": [
+      "Ionic Spark",
+      "Phi Thường"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 550,
+      "magicResist": 30,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Tia Lux Lux!",
+    "ability_desc": "Tung một lăng kính lên không trung, sau đó bắn một tia sáng vào nó. Tia sáng phân tách, gây sát thương phép lên mục tiêu, và sát thương lên một kẻ địch khác ở gần. Với mỗi kẻ bị hạ gục, nhận [ManaRefundOnKill] Năng Lượng.",
+    "icon": "T_19_Lux_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Malzahar19",
+    "name": "Malzahar",
+    "en_name": "Malzahar",
+    "cost": 3,
+    "traits": [
+      "Nhạc Sĩ",
+      "Phi Thường"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 55,
+      "armor": 35,
+      "attackSpeed": 0.8,
+      "hp": 800,
+      "magicResist": 35,
+      "damage": 35,
+      "damageByStar": [
+        35,
+        52.5,
+        78.75,
+        105
+      ]
+    },
+    "ability_name": "Tạp Âm Cấm Kỵ",
+    "ability_desc": "Bắn một tia năng lượng vào mục tiêu trong [DamageOverSecondsDONTCHANGE] giây, gây sát thương phép. Năng lượng phát nổ 4 lần theo nhịp, Cào Xé kẻ địch [ShredPercent]% trong phạm vi [AOEHexRange] ô trong [ShredDuration] giây và gây sát thương phép mỗi lần nổ.\n\nCào Xé: giảm Kháng Phép",
+    "icon": "T_19_Malzahar_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Mel19",
+    "name": "Mel",
+    "en_name": "Mel",
+    "cost": 4,
+    "traits": [
+      "R&B",
+      "Pháp Sư"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 850,
+      "magicResist": 40,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Chuỗi Blues",
+    "ability_desc": "Bắn [NumMissiles] tia năng lượng chia cho [NumEnemies] kẻ địch gần nhất, mỗi tia gây sát thương phép và gây 1 cộng dồn Blues. Với mỗi [RadianceStacksForNegativeDR] cộng dồn Blues, kẻ địch chịu thêm [NegativeDRForRadianceBundle] sát thương từ Kỹ Năng này.",
+    "icon": "T_19_Mel_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_MissFortune19",
+    "name": "Miss Fortune",
+    "en_name": "Miss Fortune",
+    "cost": 5,
+    "traits": [
+      "8-Bit",
+      "Hitmaker"
+    ],
+    "role": "DA_Role_AttackCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 45,
+      "attackSpeed": 0.85,
+      "hp": 900,
+      "magicResist": 45,
+      "damage": 85,
+      "damageByStar": [
+        85,
+        127.5,
+        190,
+        250
+      ]
+    },
+    "ability_name": "Phù Thủy Bi Lăn",
+    "ability_desc": "Bắn 1 viên bi lăn về phía mục tiêu, gây sát thương vật lý. Sau khi trúng 1 kẻ địch, nó tiếp tục nảy cho đến khi gây sát thương lên kẻ địch [ProjectileHitNumBeforeExpire] lần, mỗi lần trúng giảm [DamageReductionPerHit] sát thương. (Sát thương tối thiểu: [MinimumDamagePercent])",
+    "icon": "T_19_MissFortune_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Mordekaiser19",
+    "name": "Mordekaiser",
+    "en_name": "Mordekaiser",
+    "cost": 5,
+    "traits": [
+      "Pentakill"
+    ],
+    "role": "DA_Role_MagicFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 60,
+      "armor": 65,
+      "attackSpeed": 0.5,
+      "hp": 1200,
+      "magicResist": 65,
+      "damage": 75,
+      "damageByStar": [
+        75,
+        112.5,
+        168.75,
+        253.125
+      ]
+    },
+    "ability_name": "Bàn Tay Diệt Vong",
+    "ability_desc": "Nhận [Durability] Chống Chịu trong thời gian ngắn. Triệu hồi một móng vuốt gây sát thương phép trên một đường thẳng cực rộng. [NumToYeet] kẻ địch gần nhất chịu thêm [ClawBonusDamageAmp] sát thương và bị kéo về phía Mordekaiser.\n\nTrong phần còn lại của giao tranh, nhận [Omnivamp] Hút Máu Toàn Phần, tăng [RangeBonus] Tầm Đánh và thay thế đòn đánh bằng cú nện gây sát thương phép lên mục tiêu và sát thương lên những kẻ địch khác trong phạm vi [SlamRadius] ô.",
+    "icon": "T_19_Mordekaiser_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Nasus19",
+    "name": "Nasus",
+    "en_name": "Nasus",
+    "cost": 2,
+    "traits": [
+      "Cổ Điển",
+      "Vệ Sĩ"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 25,
+      "mana": 75,
+      "armor": 45,
+      "attackSpeed": 0.6,
+      "hp": 950,
+      "magicResist": 45,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Hộ Thần Nghệ Thuật",
+    "ability_desc": "Tạo ra một vùng ảnh hưởng tráng lệ rộng [FieldHexRange] ô, tồn tại trong [FieldDuration] giây. Trong thời gian hiệu lực, Nasus hồi máu mỗi giây và các đồng minh trong vùng được hồi máu. Kẻ địch chịu sát thương phép và bị Mê Hoặc nếu có Máu tối đa thấp hơn Nasus.\n\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển.",
+    "icon": "T_19_Nasus_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Neeko19",
+    "name": "Neeko",
+    "en_name": "Neeko",
+    "cost": 1,
+    "traits": [
+      "K/DA",
+      "Encore",
+      "Phi Thường"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 25,
+      "attackSpeed": 0.7,
+      "hp": 500,
+      "magicResist": 25,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Fan Club K/DA",
+    "ability_desc": "Triệu tập câu lạc bộ người hâm mộ K/DA, ném [NumProjectiles] dải hoa giấy vào mục tiêu, mỗi dải gây sát thương phép. Nếu chúng hạ gục kẻ địch, vĩnh viễn nhận [APGain] Sức Mạnh Phép Thuật.\n\nThưởng Hiện Tại: Sức Mạnh Phép Thuật",
+    "icon": "T_19_Neeko_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Nidalee19",
+    "name": "Nidalee",
+    "en_name": "Nidalee",
+    "cost": 5,
+    "traits": [
+      "Mariachi",
+      "Biên Đạo"
+    ],
+    "role": "DA_Role_MagicFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 6,
+      "initialMana": 20,
+      "mana": 45,
+      "armor": 65,
+      "attackSpeed": 0.8,
+      "hp": 1200,
+      "magicResist": 65,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Tiệc Vồ Mồi/Vũ Điệu Đời Thường",
+    "ability_desc": "Tiệc Vồ Mồi: Vồ [NumPounces] lần lên kẻ địch, gây sát thương phép, tăng thêm [ExtraDamagePercentPerPounce] với mỗi cú vồ.\n\nVũ Điệu Đời Thường: Hồi Máu. Phóng một ngọn giáo vào mục tiêu, gây sát thương phép và rải [NumFlowers] bông hoa quanh chúng. Hoa gây sát thương phép lên kẻ địch trong bán kính [AOEHexRange] ô sau một khoảng trễ ngắn.\n\nThi triển Tiệc Vồ Mồi ở Dạng Báo và Vũ Điệu Đời Thường ở Dạng Người.",
+    "icon": "T_19_Nidalee_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "TFT19_Nidalee_Cougar",
+    "name": "Nidalee",
+    "en_name": "Nidalee",
+    "cost": 5,
+    "traits": [
+      "Mariachi",
+      "Biên Đạo"
+    ],
+    "role": "DA_Role_MagicFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 55,
+      "attackSpeed": 0.8,
+      "hp": 1050,
+      "magicResist": 55,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Tiệc Vồ Mồi/Vũ Điệu Đời Thường",
+    "ability_desc": "Tiệc Vồ Mồi: Vồ [NumPounces] lần lên kẻ địch, gây sát thương phép, tăng thêm [ExtraDamagePercentPerPounce] với mỗi cú vồ.\n\nVũ Điệu Đời Thường: Hồi Máu. Sau đó xoay vòng và phóng một ngọn giáo vào mục tiêu hiện tại, gây sát thương phép và rải [NumFlowers] bông hoa quanh chúng. Hoa nở sau một khoảng trễ ngắn, gây sát thương phép lên kẻ địch trong phạm vi [AOEHexRange] ô.\n\nThi triển Tiệc Vồ Mồi ở Dạng Báo và Vũ Điệu Đời Thường ở Dạng Người.",
+    "icon": "T_19_Nidalee_PC"
+  },
+  {
+    "apiName": "DA_Nunu19",
+    "name": "Nunu & Willump",
+    "en_name": "Nunu & Willump",
+    "cost": 5,
+    "traits": [
+      "Disco",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_MagicSpecialist",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 20,
+      "mana": 75,
+      "armor": 60,
+      "attackSpeed": 0.5,
+      "hp": 1200,
+      "magicResist": 60,
+      "damage": 15,
+      "damageByStar": [
+        15,
+        23,
+        34,
+        55
+      ]
+    },
+    "ability_name": "Đã đến giờ nhảy Disco!",
+    "ability_desc": "Nội Tại: Nhận [ManaRegen] Hồi Năng Lượng. Từ từ lăn một quả cầu disco, gây sát thương phép lên tất cả kẻ địch nó đi qua.\n\nKích Hoạt: Trong thời gian giao tranh còn lại, di chuyển nhanh hơn, đồng thời tăng kích thước cũng như sát thương của quả cầu disco thêm [SizeDamageIncrease].",
+    "icon": "T_19_Nunu_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Olaf19",
+    "name": "Olaf",
+    "en_name": "Olaf",
+    "cost": 1,
+    "traits": [
+      "Pentakill",
+      "Rock",
+      "Dũng Sĩ"
+    ],
+    "role": "DA_Role_AttackTank_Manaless",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.6,
+      "hp": 650,
+      "magicResist": 40,
+      "damage": 60,
+      "damageByStar": [
+        60,
+        90,
+        135,
+        202.5
+      ]
+    },
+    "ability_name": "Ragnarok 'n' Roll",
+    "ability_desc": "Nội Tại: Khi tấn công, hồi máu.\n\nKhi bị hạ gục, thay vào đó hồi đầy máu và nhận thêm [BonusAS] Tốc Độ Đánh, nhưng liên tục mất [HealthDrainPercent] Máu tối đa mỗi giây.",
+    "icon": "T_19_Olaf_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "TFT19_Demonvision_InfernalIdol",
+    "name": "Thần Tượng Hỏa Ngục",
+    "en_name": "Infernal Idol",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_HybridTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 10,
+      "mana": 70,
+      "armor": 60,
+      "attackSpeed": 0.7,
+      "hp": 350,
+      "magicResist": 60,
+      "damage": null
+    },
+    "ability_name": "Kẻ Khuấy Đảo Địa Ngục",
+    "ability_desc": "Nội Tại: Mỗi đòn đánh thứ 3 được thay bằng 1 cú nện gây sát thương vật lý theo 1 đường thẳng và hồi Máu.",
+    "icon": "T_19_Pyke_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Pyke19",
+    "name": "Pyke",
+    "en_name": "Pyke",
+    "cost": 5,
+    "traits": [
+      "Rock",
+      "Ngoại Đạo"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 65,
+      "attackSpeed": 0.85,
+      "hp": 1200,
+      "magicResist": 65,
+      "damage": 70,
+      "damageByStar": [
+        70,
+        105,
+        157.5,
+        210
+      ]
+    },
+    "ability_name": "Hành Quyết Tới Đây",
+    "ability_desc": "Nội Tại: Mỗi khi 1 kẻ địch tụt xuống dưới Máu tối đa, lập tức thi triển lên chúng, rồi lướt về mục tiêu hiện tại.\n\nKích Hoạt: Gây sát thương vật lý lên mục tiêu và lên tất cả kẻ địch khác theo hình chữ X. Hành quyết mọi kẻ địch dưới Máu.",
+    "icon": "T_19_Pyke_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Qiyana19",
+    "name": "Qiyana",
+    "en_name": "Qiyana",
+    "cost": 2,
+    "traits": [
+      "True Damage",
+      "Ngoại Đạo"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 750,
+      "magicResist": 40,
+      "damage": 45,
+      "damageByStar": [
+        45,
+        67.5,
+        101.25,
+        135
+      ]
+    },
+    "ability_name": "Danh Sách Nhạc Ngẫu Nhiên",
+    "ability_desc": "Nội Tại: Vòng của Qiyana thay đổi màu sắc theo chu kỳ, ban cho Kỹ Năng của cô các hiệu ứng thưởng.\n\nKích Hoạt: Lướt đi để tấn công những kẻ địch trên một đường thẳng, gây sát thương vật lý lên mục tiêu và sát thương lên những kẻ địch khác trúng chiêu.\n\nĐỏ: Gây [RedBonusDamagePercent] sát thương cộng thêm\nXanh Lá: Hồi máu bằng [GreenHealPercent] lượng sát thương gây ra\nXanh Lam: Hoàn trả [BlueManaRefund] Năng Lượng\nVàng: Nhận [GoldAmount] vàng và áp dụng ngẫu nhiên một hiệu ứng khác. (Vàng Nhận Được: )",
+    "icon": "T_19_Qiyana_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Rakan19",
+    "name": "Rakan",
+    "en_name": "Rakan",
+    "cost": 7,
+    "traits": [
+      "Boy Band",
+      "Biên Đạo"
+    ],
+    "role": "DA_Role_MagicAssassin",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 2,
+      "initialMana": 0,
+      "mana": 55,
+      "armor": 80,
+      "attackSpeed": 0.9,
+      "hp": 1450,
+      "magicResist": 80,
+      "damage": 65,
+      "damageByStar": [
+        65,
+        97.5,
+        195
+      ]
+    },
+    "ability_name": "Bay Lượn Như Chim Công",
+    "ability_desc": "Lướt một nhóm kẻ địch gần đó, sau đó phóng ra [NumFeathers] lông vũ chia đều cho các kẻ địch trong phạm vi 1 ô, mỗi chiếc gây sát thương phép.\n\nRakan chính đánh trúng kẻ địch trong phạm vi 2 ô và hất tung chúng lên trong giây lát.",
+    "icon": "T_19_Rakan_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Rakan19_UniqueTraitHistoryOverride",
+    "name": "",
+    "en_name": "",
+    "cost": 0,
+    "traits": [],
+    "role": null,
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "damage": null
+    },
+    "ability_name": "",
+    "ability_desc": "",
+    "icon": "T_19_Rakan_PC"
+  },
+  {
+    "apiName": "DA_Rell19",
+    "name": "Rell",
+    "en_name": "Rell",
+    "cost": 5,
+    "traits": [
+      "R&B",
+      "Phối Nhịp"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 40,
+      "mana": 100,
+      "armor": 65,
+      "attackSpeed": 0.7,
+      "hp": 1400,
+      "magicResist": 65,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Pháo Nhịp Điệu / Kim Mã Chiến",
+    "ability_desc": "Pháo Nhịp Điệu: Trong [ShieldDuration] giây, nhận Lá Chắn và triệu hồi 3 chiếc loa. Mỗi giây, chúng phát ra một đợt sóng âm, gây sát thương phép lên kẻ địch trúng chiêu.\n\nKim Mã Chiến: Lao vào đám đông kẻ địch, gây sát thương phép lên kẻ địch ở trung tâm và sát thương chia ra cho các kẻ địch trong phạm vi 2 ô.\n\nThi triển Pháo Nhịp Điệu khi không cưỡi ngựa và Kim Mã Chiến khi đang cưỡi ngựa.",
+    "icon": "T_19_Rell_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_RenataGlasc19",
+    "name": "Renata Glasc",
+    "en_name": "Renata Glasc",
+    "cost": 2,
+    "traits": [
+      "Cổ Điển",
+      "Biên Đạo"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 45,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 550,
+      "magicResist": 30,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Biện Pháp Thù Địch",
+    "ability_desc": "Bắn 1 khuông nhạc vào mục tiêu, áp dụng [PrimaryTargetStacks] cộng dồn Độc Tố. Các cộng dồn Độc Tố gây sát thương phép trong [ToxinDuration] giây. Ngoài ra, áp dụng [SecondaryTargetStacks] cộng dồn Độc Tố lên [NumSecondaryTargets] kẻ địch ở gần, ưu tiên những kẻ địch chưa bị trúng độc.\n\nKẻ địch bị Mê Hoặc trong [CaptivateDurationShort] giây khi trúng Độc Tố, tăng lên [CaptivateDurationLong] giây nếu cấp sao của chúng thấp hơn của Renata.\n\nKẻ địch bị Mê Hoặc trao hiệu ứng thưởng cho các tướng Cổ Điển.",
+    "icon": "T_Set19_Renata_PORTRAIT_adj_128x128"
+  },
+  {
+    "apiName": "DA_Renekton19",
+    "name": "Renekton",
+    "en_name": "Renekton",
+    "cost": 2,
+    "traits": [
+      "Beach Pop",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 60,
+      "mana": 110,
+      "armor": 40,
+      "attackSpeed": 0.65,
+      "hp": 950,
+      "magicResist": 40,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Rock Cá Sấu",
+    "ability_desc": "Hóa lớn, nhận Máu tối đa cho đến hết giao tranh. Sau đó xoay tròn, gây sát thương vật lý lên những kẻ địch liền kề.",
+    "icon": "T_19_Renekton_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Samira19",
+    "name": "Samira",
+    "en_name": "Samira",
+    "cost": 2,
+    "traits": [
+      "Cổ Điển",
+      "Ngoại Đạo",
+      "Xạ Thuật Sư"
+    ],
+    "role": "DA_Role_AttackCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 55,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 550,
+      "magicResist": 30,
+      "damage": 42,
+      "damageByStar": [
+        42,
+        63,
+        94.5,
+        126
+      ]
+    },
+    "ability_name": "Bullets N' Roses",
+    "ability_desc": "Nội Tại: Khi Samira chí mạng một kẻ địch, kẻ đó bị Mê Hoặc trong [CaptivateDuration] giây.\n\nKích Hoạt: Bắn [NumBullets] viên đạn vào mục tiêu hiện tại, mỗi viên gây sát thương.\n\nNhững kẻ địch bị Mê Hoặc sẽ ban hiệu ứng thưởng cho tướng Cổ Điển.",
+    "icon": "T_Set19_Samira_PORTRAIT_adj_128x128"
+  },
+  {
+    "apiName": "DA_Senna19",
+    "name": "Senna",
+    "en_name": "Senna",
+    "cost": 3,
+    "traits": [
+      "True Damage",
+      "Hitmaker"
+    ],
+    "role": "DA_Role_AttackCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 20,
+      "armor": 35,
+      "attackSpeed": 0.75,
+      "hp": 650,
+      "magicResist": 35,
+      "damage": 55,
+      "damageByStar": [
+        55,
+        82.5,
+        123.75,
+        185.625
+      ]
+    },
+    "ability_name": "Âm Dội Hủy Diệt",
+    "ability_desc": "Bắn vào mục tiêu, gây sát thương vật lý và đánh dấu chúng. Nếu mục tiêu đã bị đánh dấu, thay vào đó kích nổ dấu ấn, gây sát thương.\n\nKhi kích nổ dấu ấn hoặc hạ gục kẻ địch bị đánh dấu, nhận [BonusDA] Khuếch Đại Sát Thương cho đến hết giao tranh.",
+    "icon": "T_19_Senna_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Seraphine19_Indie",
+    "name": "Seraphine",
+    "en_name": "Seraphine",
+    "cost": 2,
+    "traits": [
+      "Indie"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 700,
+      "magicResist": 30,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Livestream Nổi Bật",
+    "ability_desc": "Indie: Tung ra luồng nốt nhạc về phía mục tiêu trong khi tạo dáng cho người hâm mộ, gây sát thương phép trong 2,5 giây.\n\nTân Binh: Tung thêm nốt nhạc vào những kẻ địch ở gần.\n\nSiêu Sao: Tung nốt cao vào mọi kẻ địch.",
+    "icon": "T_Set19_SeraphineF1_PORTRAIT_128x128"
+  },
+  {
+    "apiName": "TFT19_Seraphine",
+    "name": "Seraphine",
+    "en_name": "Seraphine",
+    "cost": 2,
+    "traits": [
+      "Tân Binh"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 700,
+      "magicResist": 30,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Livestream Nổi Bật",
+    "ability_desc": "Indie: Tung ra luồng nốt nhạc về phía mục tiêu trong khi tạo dáng cho người hâm mộ, gây sát thương phép trong 2,5 giây.\n\nTân Binh: Trong khi tạo dáng, tung thêm nốt nhạc vào kẻ địch ở gần, mỗi nốt gây sát thương phép.\n\nSiêu Sao: Tung nốt cao vào mọi kẻ địch.",
+    "icon": "T_Set19_SeraphineF2_PORTRAIT_128x128"
+  },
+  {
+    "apiName": "DA_Sett19",
+    "name": "Sett",
+    "en_name": "Sett",
+    "cost": 1,
+    "traits": [
+      "Heartsteel",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 30,
+      "mana": 90,
+      "armor": 30,
+      "attackSpeed": 0.6,
+      "hp": 700,
+      "magicResist": 30,
+      "damage": 45,
+      "damageByStar": [
+        45,
+        67.5,
+        101.25,
+        135
+      ]
+    },
+    "ability_name": "Live My Life",
+    "ability_desc": "Nội Tại: Nhận thêm [BonusMaxHealth] Máu tối đa từ mọi nguồn.\n\nKích Hoạt: Hồi Máu. Sau đó đánh mục tiêu hai lần, gây sát thương vật lý mỗi đòn.\n\nNâng Cấp Heartsteel: Mỗi [HeartsteelStan_RefreshDuration] giây, hồi [HeartsteelStan_PercentHealth] Máu tối đa, tăng thêm tối đa [HeartsteelStan_PercentIncreaseMaxBasedOnMissingHealth] dựa trên Máu đã mất.",
+    "icon": "T_Set19_Sett_TEAMPLANNER_256x256"
+  },
+  {
+    "apiName": "DA_Shyvana19",
+    "name": "Shyvana",
+    "en_name": "Shyvana",
+    "cost": 4,
+    "traits": [
+      "Ionic Spark",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 40,
+      "mana": 100,
+      "armor": 60,
+      "attackSpeed": 0.65,
+      "magicResist": 60,
+      "damage": 55,
+      "damageByStar": [
+        55,
+        82.5,
+        123.75,
+        185.625
+      ]
+    },
+    "ability_name": "Long Lực",
+    "ability_desc": "Nội Tại: Ở [TransformHealthThreshold] Máu, biến đổi thành Dạng Rồng. Khi biến hình, nhận [DragonHealth] Máu tối đa, [DragonAttackSpeed] Tốc Độ Đánh, và mỗi đòn đánh thứ 3 gây thêm sát thương phép trong phạm vi 1 ô.\n\nKích Hoạt: Nhận Lá Chắn trong [ShieldDuration] giây.",
+    "icon": "T_19_Shyvana_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "TFT_Shyvana19",
+    "name": "Shyvana",
+    "en_name": "Shyvana",
+    "cost": 4,
+    "traits": [
+      "Ionic Spark",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 30,
+      "mana": 90,
+      "armor": 60,
+      "attackSpeed": 0.65,
+      "magicResist": 60,
+      "damage": 55,
+      "damageByStar": [
+        55,
+        82.5,
+        123.75,
+        185.625
+      ]
+    },
+    "ability_name": "Long Lực",
+    "ability_desc": "Nội Tại: Khi tụt xuống [TransformHealthThreshold] Máu, biến thành Dạng Rồng, nhận [DragonHealth] Máu tối đa và [DragonAttackSpeed] Tốc Độ Đánh. Ở Dạng Rồng, mỗi đòn đánh thứ 3 còn gây sát thương phép trong phạm vi 1 ô.\n\nKích Hoạt: Nhận Lá Chắn trong [ShieldDuration] giây.",
+    "icon": "T_Shyvana19_Icon"
+  },
+  {
+    "apiName": "DA_Smeech19",
+    "name": "Smeech",
+    "en_name": "Smeech",
+    "cost": 7,
+    "traits": [
+      "Jazz",
+      "Đồ Tể"
+    ],
+    "role": "DA_Role_AttackSpecialist_Time",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 4,
+      "armor": 65,
+      "attackSpeed": 0.9,
+      "hp": 1300,
+      "magicResist": 65,
+      "damage": 70,
+      "damageByStar": [
+        70,
+        105,
+        157.5,
+        236.25
+      ]
+    },
+    "ability_name": "Nổi Lên",
+    "ability_desc": "Nội Tại: Nhận từ [BeatGainMin] đến [BeatGainMax] Nhịp mỗi đòn đánh. Mỗi [PassiveDuration] giây, thi triển.\n\nKích Hoạt: Nhận Lá Chắn trong [ShieldDuration] giây và gây sát thương vật lý lên tất cả kẻ địch trong phạm vi 2 ô. Sau đó tấn công mục tiêu hiện tại [MaxStrikes] lần, mỗi lần gây sát thương vật lý + cho mỗi Nhịp.\n\nSau khi tung ra Nhịp, nhận 1 Ấn của một tộc/hệ bạn chưa kích hoạt và tăng số Nhịp cần thiết.\n\n(Nhịp đã tung: /)",
+    "icon": "T_19_Smeech_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Sona19",
+    "name": "Sona",
+    "en_name": "Sona",
+    "cost": 7,
+    "traits": [
+      "Nhà Sản Xuất",
+      "Collab"
+    ],
+    "role": "DA_Role_MagicSpecialist",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 10,
+      "initialMana": 0,
+      "mana": 220,
+      "armor": 50,
+      "attackSpeed": 0.8,
+      "magicResist": 50,
+      "damage": 0,
+      "damageByStar": [
+        0,
+        0
+      ]
+    },
+    "ability_name": "feat. Sona",
+    "ability_desc": "Nội Tại: Không thể tấn công, thay vào đó, mỗi [PassiveCadence] giây, nhận Năng Lượng, gây sát thương phép lên [PassiveNumEnemies] kẻ địch gần nhất, và [PassiveNumAllies] đồng minh nhận Lá Chắn trong [PassiveDuration] giây. Sona đang trong trạng thái Không Thể Cản Phá.\n\nKích Hoạt: Phóng một đợt sóng âm khắp chiến trường, gây sát thương phép chia ra cho mọi kẻ địch và Làm Choáng chúng trong [ActiveStunDuration] giây. Đồng minh nhận Lá Chắn chia ra cho các đồng minh trong [ActiveShieldDuration] giây.",
+    "icon": "T_Sona19_Base_TeamPlannerPortait"
+  },
+  {
+    "apiName": "DA_Sona19_UniqueTraitHistoryOverride",
+    "name": "",
+    "en_name": "",
+    "cost": 0,
+    "traits": [],
+    "role": null,
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "damage": 0,
+      "damageByStar": [
+        0,
+        0
+      ]
+    },
+    "ability_name": "",
+    "ability_desc": "",
+    "icon": "T_19_Rakan_PC"
+  },
+  {
+    "apiName": "DA_Swain19",
+    "name": "Swain",
+    "en_name": "Swain",
+    "cost": 3,
+    "traits": [
+      "Rock",
+      "Pháp Sư",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 70,
+      "mana": 120,
+      "armor": 50,
+      "attackSpeed": 0.6,
+      "hp": 1100,
+      "magicResist": 50,
+      "damage": 40,
+      "damageByStar": [
+        40,
+        60,
+        90,
+        135
+      ]
+    },
+    "ability_name": "Luận Án Của Ác Quỷ",
+    "ability_desc": "Tiến vào Dạng Quỷ, nhận Máu tối đa và gây sát thương phép lên kẻ địch liền kề mỗi giây. Những lần tung chiêu tiếp theo hồi lại Máu và tăng sát thương thêm .",
+    "icon": "T_19_Swain_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Syndra19",
+    "name": "Syndra",
+    "en_name": "Syndra",
+    "cost": 3,
+    "traits": [
+      "Beach Pop",
+      "Biên Đạo"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 35,
+      "attackSpeed": 0.75,
+      "hp": 650,
+      "magicResist": 35,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Giao Bóng",
+    "ability_desc": "Đập 1 quả bóng chuyền vào mục tiêu, gây sát thương phép. Bóng sẽ nảy sang kẻ địch có ít trang bị nhất phía sau mục tiêu, gây sát thương phép.",
+    "icon": "T_19_Syndra_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Taliyah19",
+    "name": "Taliyah",
+    "en_name": "Taliyah",
+    "cost": 5,
+    "traits": [
+      "Beach Pop",
+      "Encore"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 50,
+      "attackSpeed": 0.8,
+      "hp": 950,
+      "magicResist": 50,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Lướt Sóng Khán Giả",
+    "ability_desc": "Ném [SmallSpellNumRocks] tảng đá vào mục tiêu, mỗi tảng gây sát thương phép.\n\nMỗi lần tung chiêu thứ [WaveEveryNthCast], nhanh chóng đổi vị trí và thay vào đó lướt đi theo một đường thẳng. Kẻ địch trúng chiêu chịu sát thương phép bằng + Máu tối đa và bị hất tung trong chốc lát.",
+    "icon": "T_19_Taliyah_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Taric19",
+    "name": "Taric",
+    "en_name": "Taric",
+    "cost": 1,
+    "traits": [
+      "Beach Pop",
+      "Dũng Sĩ"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 30,
+      "mana": 90,
+      "armor": 40,
+      "attackSpeed": 0.65,
+      "hp": 700,
+      "magicResist": 40,
+      "damage": 65,
+      "damageByStar": [
+        65,
+        82.5,
+        123.75,
+        165
+      ]
+    },
+    "ability_name": "Âm Dội Dịu Êm",
+    "ability_desc": "Trao Lá Chắn cho Taric và 1 đồng đội chịu sát thương gần đó trong [Duration] giây.",
+    "icon": "T_19_Taric_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Teemo19",
+    "name": "Teemo",
+    "en_name": "Teemo",
+    "cost": 5,
+    "traits": [
+      "Hyperpop",
+      "Khuấy Động"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 100,
+      "armor": 45,
+      "attackSpeed": 0.8,
+      "hp": 900,
+      "magicResist": 45,
+      "damage": 55,
+      "damageByStar": [
+        55,
+        82.5,
+        123.75,
+        185.625
+      ]
+    },
+    "ability_name": "Gây Sốt",
+    "ability_desc": "Nội Tại: Đòn đánh áp dụng Lây Lan, gây sát thương phép trong [ViralDuration] giây. Kẻ địch bị lây nhiễm sẽ biến thành thây ma khi bị hạ gục, tìm kiếm những kẻ địch chưa bị ảnh hưởng và phát nổ, gây sát thương lên kẻ địch liền kề và áp dụng Lây Lan.\n\nKích Hoạt: Phóng ra một cây nấm áp dụng Lây Lan lên kẻ địch trong bán kính 3 ô và gây sát thương phép, giảm đi [PercentReductionFromCenter] với mỗi ô cách xa tâm.",
+    "icon": "T_19_Teemo_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Thresh19",
+    "name": "Thresh",
+    "en_name": "Thresh",
+    "cost": 4,
+    "traits": [
+      "Cổ Điển",
+      "Hát Chính"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 40,
+      "mana": 100,
+      "armor": 60,
+      "attackSpeed": 0.6,
+      "hp": 1200,
+      "magicResist": 60,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Con Đường Tăm Tối (Điệp Khúc)",
+    "ability_desc": "Nội Tại: Sau mỗi [CaptivateTimer] giây, Mê Hoặc kẻ địch ở xa nhất chưa bị Mê Hoặc trong [CaptivateDuration] giây.\n\nKích Hoạt: Hồi máu. Sau đó, hút Máu tối đa từ tối đa [NumEnemiesToDrain] kẻ địch gần đó trong [DrainDuration] giây. Trong khi hút máu, nhận [Durability] Chống Chịu.\n\nKẻ địch bị Mê Hoặc sẽ trao hiệu ứng thưởng cho tướng Cổ Điển.",
+    "icon": "T_19_Thresh_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Tibbers19",
+    "name": "Tibbers",
+    "en_name": "Tibbers",
+    "cost": 3,
+    "traits": [
+      "Ionic Spark",
+      "Vệ Sĩ"
+    ],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 40,
+      "mana": 100,
+      "armor": 50,
+      "attackSpeed": 0.65,
+      "magicResist": 50,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Bạn Thân Của Phái Đẹp",
+    "ability_desc": "Nội Tại: Khi còn [EnrageThreshold] Máu hoặc khi Annie mạnh nhất của bạn bị hạ gục, trở nên điên cuồng, nhận [EnrageHealth] Máu tối đa, [EnrageAD] Sức Mạnh Công Kích và [EnrageAS] Tốc Độ Đánh giảm dần trong [DecayOverSeconds] giây.\n\nKích Hoạt: Nhận Lá Chắn trong [ShieldDuration] giây. Nếu đang điên cuồng, làm mới lượng Tốc Độ Đánh đang giảm dần.",
+    "icon": "T_19_Tibbers_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Tristana19",
+    "name": "Tristana",
+    "en_name": "Tristana",
+    "cost": 2,
+    "traits": [
+      "Hyperpop",
+      "Hitmaker"
+    ],
+    "role": "DA_Role_AttackCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 55,
+      "armor": 30,
+      "attackSpeed": 0.75,
+      "hp": 550,
+      "magicResist": 30,
+      "damage": 45,
+      "damageByStar": [
+        45,
+        67.5,
+        101.25,
+        135
+      ]
+    },
+    "ability_name": "Kẻ Lắc Lư",
+    "ability_desc": "Ném bom vào 3 kẻ địch ở gần và kích nổ chúng, mỗi quả gây sát thương vật lý. Vụ nổ cuối cùng, thay vào đó gây sát thương.",
+    "icon": "T_19_Tristana_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_TwistedFate19",
+    "name": "Twisted Fate",
+    "en_name": "Twisted Fate",
+    "cost": 5,
+    "traits": [
+      "Tango",
+      "Xạ Thuật Sư"
+    ],
+    "role": "DA_Role_MagicMarksman",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 45,
+      "attackSpeed": 0.8,
+      "hp": 900,
+      "magicResist": 45,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Cortado Biến Số",
+    "ability_desc": "Nội Tại: Khi bắt đầu giao tranh, rút 1 lá bài cho mỗi tướng trong cửa hàng. Nếu cửa hàng của bạn đã được làm mới trong vòng này, nhận báu vật dựa trên các lá bài đã rút!\n\nĐơn hoặc Đôi: [2MatchGold] Vàng\nBộ Ba: Tướng ngẫu nhiên\nTứ Quý: Hộp Bí Ẩn\nNgũ Quý: Hộp Bí Ẩn Hoàng Gia!\n\nKích Hoạt: 5 đòn đánh tiếp theo nhận [AttackSpeed] Tốc Độ Đánh và được thay thế bằng các lá bài gây sát thương phép lên mục tiêu và sát thương phép lên 2 kẻ địch ở gần.",
+    "icon": "T_19_TwistedFate_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Varus19",
+    "name": "Varus",
+    "en_name": "Varus",
+    "cost": 1,
+    "traits": [
+      "Rock",
+      "Encore"
+    ],
+    "role": "DA_Role_AttackCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 30,
+      "mana": 70,
+      "armor": 25,
+      "attackSpeed": 0.7,
+      "hp": 500,
+      "magicResist": 25,
+      "damage": 35,
+      "damageByStar": [
+        35,
+        67.5,
+        101.25,
+        135
+      ]
+    },
+    "ability_name": "Một Ngàn Mũi Tên",
+    "ability_desc": "Bắn một cơn mưa tên, gây sát thương vật lý lên mục tiêu và sát thương lên các kẻ địch liền kề. Làm Chậm chúng đi [SlowLevel]% trong [SlowDuration] giây.\n\nLàm Chậm: Giảm Tốc Độ Đánh",
+    "icon": "T_19_Varus_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Vayne19",
+    "name": "Vayne",
+    "en_name": "Vayne",
+    "cost": 4,
+    "traits": [
+      "Rock",
+      "Xạ Thuật Sư"
+    ],
+    "role": "DA_Role_AttackMarksman",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 5,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 850,
+      "magicResist": 40,
+      "damage": 62,
+      "damageByStar": [
+        62,
+        93,
+        139.5,
+        185
+      ]
+    },
+    "ability_name": "Thời Khắc Đen Tối Nhất",
+    "ability_desc": "Nội Tại: Khi thi triển hoặc khi trúng đòn, nhào lộn và nhận Chống Chịu trong [DurabilityDuration] giây. ([TumbleCooldown] giây hồi chiêu)\n\nKích Hoạt: Nhận sức mạnh hắc ám, cường hóa [NumAttacks] đòn đánh tiếp theo để gây sát thương vật lý + [PercentMaxHealthDamage] Máu tối đa của mục tiêu dưới dạng sát thương chuẩn.",
+    "icon": "T_Set19_Vayne_PORTRAIT_128x128"
+  },
+  {
+    "apiName": "DA_Vi19",
+    "name": "Vi",
+    "en_name": "Vi",
+    "cost": 5,
+    "traits": [
+      "EDM",
+      "Dũng Sĩ"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 65,
+      "attackSpeed": 0.9,
+      "hp": 1200,
+      "magicResist": 65,
+      "damage": 80,
+      "damageByStar": [
+        80,
+        120,
+        180,
+        240
+      ]
+    },
+    "ability_name": "Thả Beat Thôi Nào",
+    "ability_desc": "Triệu hồi 2 nắm đấm ảo ảnh khổng lồ. Nhận Lá Chắn trong [ShieldDuration] giây và ban Lá Chắn cho [NumBonusAlliesForShield] đồng minh ở gần. Nện mục tiêu [BoardSlamsTotal] lần, mỗi lần gây sát thương vật lý lên mục tiêu và sát thương lên tất cả kẻ địch khác trong phạm vi 2 ô.\n\nNâng Cấp EDM: Nện thêm một lần nữa và hồi máu bằng [EDMUpgradeHealPercent] lượng sát thương gây ra bởi kỹ năng này.",
+    "icon": "T_19_Vi_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Viego19",
+    "name": "Viego",
+    "en_name": "Viego",
+    "cost": 3,
+    "traits": [
+      "Pentakill",
+      "Biên Đạo",
+      "Đồ Tể"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 55,
+      "attackSpeed": 0.8,
+      "hp": 850,
+      "magicResist": 55,
+      "damage": 55,
+      "damageByStar": [
+        55,
+        82.5,
+        123.75,
+        185.625
+      ]
+    },
+    "ability_name": "Tách Biệt",
+    "ability_desc": "Triệu hồi thanh kiếm xung quanh mục tiêu. Sau một khoảng trễ ngắn, các thanh kiếm đâm xuyên mục tiêu, mỗi thanh gây sát thương vật lý.\n\nMỗi [KillsToGainSword] lần tham gia hạ gục, nhận 1 thanh kiếm vĩnh viễn. (Tham Gia Hạ Gục Hiện Tại: )",
+    "icon": "T_19_Viego_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Vladimir19",
+    "name": "Vladimir",
+    "en_name": "Vladimir",
+    "cost": 5,
+    "traits": [
+      "Cổ Điển",
+      "Pháp Sư"
+    ],
+    "role": "DA_Role_MagicFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 2,
+      "initialMana": 0,
+      "mana": 40,
+      "armor": 60,
+      "attackSpeed": 0.75,
+      "hp": 1150,
+      "magicResist": 60,
+      "damage": 40,
+      "damageByStar": [
+        40,
+        60,
+        90,
+        120
+      ]
+    },
+    "ability_name": "Bóng Ma Nhà Hát",
+    "ability_desc": "Nội Tại: Nhận [PassiveOmnivamp] Hút Máu Toàn Phần. Những kẻ địch Chịu Hiệu Ứng Bất Lợi sẽ bị Mê Hoặc.\n\nKích Hoạt: Gây sát thương phép lên [NumEnemiesMainCast] kẻ địch gần nhất và Mê Hoặc chúng trong [CaptivateSpellDuration] giây.\n\nMỗi lần tung chiêu thứ [NumCastsForChandelier], thả 1 chiếc đèn chùm xuống bàn đấu. Chiếc đèn gây sát thương phép lên tất cả kẻ địch, giảm đi [DamageReductionPerHexFromCenter] với mỗi ô khoảng cách tính từ tâm điểm.\n\nHiệu Ứng Bất Lợi: Thiêu Đốt, Vết Thương Sâu, Cào Xé, Phân Tách, Phá Năng Lượng, Suy Yếu, Làm Chậm, Tổn Thương",
+    "icon": "T_19_Vladimir_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Wukong19",
+    "name": "Ngộ Không",
+    "en_name": "Wukong",
+    "cost": 4,
+    "traits": [
+      "Cổ Phong"
+    ],
+    "role": "DA_Role_AttackTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 40,
+      "mana": 100,
+      "armor": 65,
+      "attackSpeed": 0.65,
+      "hp": 1350,
+      "magicResist": 65,
+      "damage": 60,
+      "damageByStar": [
+        60,
+        90,
+        135,
+        180
+      ]
+    },
+    "ability_name": "Thiên Biến Vạn Hóa",
+    "ability_desc": "Hồi Máu và phóng ra [NumClones] phân thân theo vòng tròn 2 ô rồi nhanh chóng quay lại. Các phân thân đánh cắp [ResistStealPerHit] Giáp và Kháng Phép từ những kẻ địch chúng đi qua và gây sát thương vật lý. Khi phân thân quay lại, Ngộ Không nhận được chỉ số chống chịu đã đánh cắp.",
+    "icon": "T_19_Wukong_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Xayah19",
+    "name": "Xayah",
+    "en_name": "Xayah",
+    "cost": 4,
+    "traits": [
+      "Cổ Phong",
+      "Hitmaker"
+    ],
+    "role": "DA_Role_AttackCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 60,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 850,
+      "magicResist": 40,
+      "damage": 55,
+      "damageByStar": [
+        55,
+        82.5,
+        123.75,
+        165
+      ]
+    },
+    "ability_name": "Lông Vũ Bay Như Lá Trong Gió",
+    "ability_desc": "Triệu hồi [NumFeathers] lông vũ tấn công mục tiêu, mỗi chiếc gây sát thương vật lý và giảm [ArmorReduction] Giáp.",
+    "icon": "T_19_Xayah_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Yasuo19",
+    "name": "Yasuo",
+    "en_name": "Yasuo",
+    "cost": 4,
+    "traits": [
+      "True Damage",
+      "Đồ Tể"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 30,
+      "armor": 65,
+      "attackSpeed": 0.85,
+      "hp": 1100,
+      "magicResist": 65,
+      "damage": 60,
+      "damageByStar": [
+        60,
+        90,
+        135,
+        180
+      ]
+    },
+    "ability_name": "Trăng Trối",
+    "ability_desc": "Lướt tới và đâm kiếm về phía trước, gây sát thương vật lý lên kẻ địch theo đường thẳng.\n\nMỗi lần tung chiêu thứ 3, hất tung mục tiêu và gây sát thương vật lý. Sau đó, quật mục tiêu xuống gây sát thương vật lý lên những kẻ địch trong phạm vi [AOEHexRadius] Ô.",
+    "icon": "T_19_Yasuo_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Yone19",
+    "name": "Yone",
+    "en_name": "Yone",
+    "cost": 4,
+    "traits": [
+      "Heartsteel",
+      "Đồ Tể"
+    ],
+    "role": "DA_Role_AttackFighter",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 70,
+      "attackSpeed": 0.85,
+      "hp": 1150,
+      "magicResist": 70,
+      "damage": 58,
+      "damageByStar": [
+        58,
+        87,
+        130.5,
+        175
+      ]
+    },
+    "ability_name": "Hai Mặt",
+    "ability_desc": "Nội Tại: Kỹ năng này tỉ lệ với Sức Mạnh Công Kích hoặc Sức Mạnh Phép Thuật, tùy vào chỉ số nào cao hơn. Đòn đánh gây sát thương vật lý.\n\nKích Hoạt: Chém liên hoàn vào mục tiêu và tối đa [NumBonusEnemies] kẻ địch ở gần [NumSpirits] lần, mỗi lần gây sát thương vật lý. Sau loạt tấn công, tung ra một nhát chém cực mạnh gây sát thương vật lý lên mục tiêu.\n\nNâng Cấp Heartsteel: Chiêu thức chém thêm [HeartsteelStan_ExtraClones] lần và bỏ qua [HeartsteelStan_ArmorIgnore][HeartsteelStan_ArmorIgnore] Giáp.",
+    "icon": "T_19_Yone_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Yorick19",
+    "name": "Yorick",
+    "en_name": "Yorick",
+    "cost": 4,
+    "traits": [
+      "Pentakill",
+      "Dũng Sĩ"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 50,
+      "mana": 100,
+      "armor": 60,
+      "attackSpeed": 0.6,
+      "hp": 1300,
+      "magicResist": 60,
+      "damage": 65,
+      "damageByStar": [
+        65,
+        97.5,
+        146.25,
+        219.375
+      ]
+    },
+    "ability_name": "Vũ Khúc Tử Thần",
+    "ability_desc": "Chơi một bản solo hoành tráng, hồi Máu và tạo ra một khu vực [HexRange] ô gây sát thương phép mỗi giây cho các kẻ địch. Nốt nhạc cuối cùng gây sát thương lên những kẻ địch bên trong và Làm Chậm chúng đi [ChillAmount]% trong [DebuffDuration] giây.\n\nLàm Chậm: Giảm Tốc Độ Đánh",
+    "icon": "T_19_Yorick_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Yunara19",
+    "name": "Yunara",
+    "en_name": "Yunara",
+    "cost": 1,
+    "traits": [
+      "Ionic Spark",
+      "Tốc Kích"
+    ],
+    "role": "DA_Role_AttackMarksman",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 50,
+      "mana": 80,
+      "armor": 25,
+      "attackSpeed": 0.7,
+      "hp": 500,
+      "magicResist": 25,
+      "damage": 50,
+      "damageByStar": [
+        50,
+        75,
+        112.5,
+        150
+      ]
+    },
+    "ability_name": "Kết Linh Thiếu Nữ",
+    "ability_desc": "Trong phần còn lại của giao tranh, các đòn đánh bắn ra thêm 1 quả cầu gây sát thương vật lý.",
+    "icon": "T_19_Yunara_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Yuumi19",
+    "name": "Yuumi",
+    "en_name": "Yuumi",
+    "cost": 4,
+    "traits": [
+      "Illbeats",
+      "Encore"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 20,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 850,
+      "magicResist": 40,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        90
+      ]
+    },
+    "ability_name": "Girl, Put Your Records On (Your Head)",
+    "ability_desc": "Ném ra một chiếc đĩa xoay gây sát thương phép và chồng lên đầu mục tiêu, giảm Kháng Phép của kẻ đó đi 1 mỗi giây.\n\nKhi mục tiêu có chiếc đĩa, chồng đĩa sẽ đổ sụp, gây [PoppedDotPercentToMainTarget] tổng sát thương của chồng đĩa trên mục tiêu và [PoppedDotPercentToOtherTargets] sát thương chia đều cho [NumTargetsToDistributeDiscs] kẻ địch lân cận.\n\nNếu một kẻ địch bị hạ gục khi đang có đĩa, đĩa sẽ bay sang kẻ địch khác.",
+    "icon": "T_19_Yuumi_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Zac19",
+    "name": "Zac",
+    "en_name": "Zac",
+    "cost": 4,
+    "traits": [
+      "Beach Pop",
+      "Dũng Sĩ"
+    ],
+    "role": "DA_Role_MagicTank",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 60,
+      "mana": 110,
+      "armor": 60,
+      "attackSpeed": 0.6,
+      "hp": 1300,
+      "magicResist": 60,
+      "damage": 65,
+      "damageByStar": [
+        65,
+        97.5,
+        146.25,
+        195
+      ]
+    },
+    "ability_name": "Đạn Đại Bác!",
+    "ability_desc": "Vận sức trong [ChargeDuration] giây, nhận [Durability] Chống Chịu và hồi lại Máu. Sau đó nhảy và giáng xuống mục tiêu, gây sát thương phép lên kẻ địch liền kề và hất tung chúng trong thoáng chốc.",
+    "icon": "T_19_Zac_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Zeri19",
+    "name": "Zeri",
+    "en_name": "Zeri",
+    "cost": 5,
+    "traits": [
+      "Goth",
+      "Tốc Kích"
+    ],
+    "role": "DA_Role_AttackCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 150,
+      "armor": 45,
+      "attackSpeed": 0.8,
+      "hp": 900,
+      "magicResist": 45,
+      "damage": 60,
+      "damageByStar": [
+        60,
+        90,
+        135,
+        202.5
+      ]
+    },
+    "ability_name": "Laser Xuyên Màn Đêm",
+    "ability_desc": "Lướt nhanh quanh sân đấu, nhắm [NumLasers] tia laser vào mục tiêu hiện tại. Các tia laser bắn liên tiếp, mỗi tia gây sát thương vật lý lên kẻ địch trúng phải và bỏ qua [ArmorPen] Giáp của chúng.",
+    "icon": "T_19_Zeri_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Ziggs19",
+    "name": "Ziggs",
+    "en_name": "Ziggs",
+    "cost": 1,
+    "traits": [
+      "Hyperpop",
+      "Pháp Sư",
+      "Tốc Kích"
+    ],
+    "role": "DA_Role_MagicMarksman",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 0,
+      "mana": 50,
+      "armor": 25,
+      "attackSpeed": 0.7,
+      "hp": 500,
+      "magicResist": 25,
+      "damage": 10,
+      "damageByStar": [
+        10,
+        15,
+        22.5,
+        30
+      ]
+    },
+    "ability_name": "GlitterBOM3S",
+    "ability_desc": "Nội Tại: Đòn đánh gây sát thương phép cộng thêm.\n\nKích Hoạt: Ném một quả bom vào mục tiêu gây sát thương phép lên kẻ đó và sát thương phép lên những kẻ địch liền kề.",
+    "icon": "T_19_Ziggs_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_Zoe19",
+    "name": "Zoe",
+    "en_name": "Zoe",
+    "cost": 1,
+    "traits": [
+      "Beach Pop",
+      "Pháp Sư"
+    ],
+    "role": "DA_Role_MagicCaster",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 4,
+      "initialMana": 15,
+      "mana": 90,
+      "armor": 25,
+      "attackSpeed": 0.7,
+      "hp": 500,
+      "magicResist": 25,
+      "damage": 30,
+      "damageByStar": [
+        30,
+        45,
+        67.5,
+        101.25
+      ]
+    },
+    "ability_name": "Nghịch Bóng",
+    "ability_desc": "Bắn một quả bóng nảy về phía sau và chuyển hướng nó về phía kẻ địch xa nhất, gây sát thương phép lên kẻ địch đầu tiên trúng phải. Nếu mục tiêu bị hạ gục, bóng sẽ nảy đi, gây sát thương phụ trội lên kẻ địch tiếp theo trúng đòn.",
+    "icon": "T_19_Zoe_TeamPlanner_Portrait"
+  },
+  {
+    "apiName": "DA_19_IonicSparkFan",
+    "name": "Người Hâm Mộ Ionic Spark",
+    "en_name": "Ionic Spark Fan",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_AttackTank_Manaless",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 40,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 40,
+      "damage": null
+    },
+    "ability_name": "Quẩy Tới Bến",
+    "ability_desc": "Khi Triệu Hồi: Nhận [Ghoul_RapidlyDecayingASAmount] Tốc Độ Đánh giảm dần nhanh chóng trong [Ghoul_RapidlyDecayingASDuration] giây.",
+    "icon": "T_19_PentakillGhoul_Square"
+  },
+  {
+    "apiName": "TFT19_Bongos",
+    "name": "Bongos",
+    "en_name": "Bongos",
+    "cost": 0,
+    "traits": [],
+    "role": null,
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "damage": null
+    },
+    "ability_name": "Trống Bongo",
+    "ability_desc": "",
+    "icon": "T_Oceansong19_Bongos"
+  },
+  {
+    "apiName": "TFT19_Maracas",
+    "name": "Lục Lạc",
+    "en_name": "Maracas",
+    "cost": 0,
+    "traits": [],
+    "role": null,
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "damage": null
+    },
+    "ability_name": "Lục Lạc",
+    "ability_desc": "",
+    "icon": "T_Oceansong19_Maracas"
+  },
+  {
+    "apiName": "TFT19_Panflute",
+    "name": "Sáo Pan",
+    "en_name": "Pan Flute",
+    "cost": 0,
+    "traits": [],
+    "role": null,
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "damage": null
+    },
+    "ability_name": "Sáo Quạt",
+    "ability_desc": "",
+    "icon": "T_Oceansong19_Panflute"
+  },
+  {
+    "apiName": "TFT19_Rainstick",
+    "name": "Gậy Mưa",
+    "en_name": "Rainstick",
+    "cost": 0,
+    "traits": [],
+    "role": null,
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "damage": null
+    },
+    "ability_name": "Gậy Mưa",
+    "ability_desc": "",
+    "icon": "T_Oceansong19_Rainstick"
+  },
+  {
+    "apiName": "TFT19_Steeldrum",
+    "name": "Trống Thép",
+    "en_name": "Steel Drums",
+    "cost": 0,
+    "traits": [],
+    "role": null,
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "damage": null
+    },
+    "ability_name": "Trống Thép",
+    "ability_desc": "",
+    "icon": "T_Oceansong19_Steeldrums"
+  },
+  {
+    "apiName": "TFT19_Ukelele",
+    "name": "Đàn Ukulele",
+    "en_name": "Ukelele",
+    "cost": 0,
+    "traits": [],
+    "role": null,
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "damage": null
+    },
+    "ability_name": "Đàn Ukulele",
+    "ability_desc": "",
+    "icon": "T_Oceansong19_Ukelele"
+  },
+  {
+    "apiName": "DA_19_Pentakill_Ghoul",
+    "name": "Ma Sương Pentakill",
+    "en_name": "Pentakill Ghoul",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_AttackTank_Manaless",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 1,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 30,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 30,
+      "damage": null
+    },
+    "ability_name": "Quẩy Tới Bến",
+    "ability_desc": "Khi Triệu Hồi: Nhận [Ghoul_RapidlyDecayingASAmount] Tốc Độ Đánh giảm dần nhanh chóng trong [Ghoul_RapidlyDecayingASDuration] giây.",
+    "icon": "T_19_PentakillGhoul_Square"
+  },
+  {
+    "apiName": "DA_19_Pentakill_Maiden",
+    "name": "Nữ Kỵ Sĩ Thép",
+    "en_name": "The Iron Maiden",
+    "cost": 0,
+    "traits": [],
+    "role": "DA_Role_AttackTank_Manaless",
+    "stats": {
+      "critChance": 0.25,
+      "critMultiplier": 1.4,
+      "range": 2,
+      "initialMana": 0,
+      "mana": 0,
+      "armor": 80,
+      "attackSpeed": 0.8,
+      "hp": 1,
+      "magicResist": 80,
+      "damage": null
+    },
+    "ability_name": "HÉT LÊN CÙNG TA",
+    "ability_desc": "Nội Tại: Sau 5 điểm hạ gục, hồi đầy Máu và gào lên một tiếng thất thanh ban cho TẤT CẢ đồng minh [Maiden_AscensionAS] Tốc Độ Đánh cho đến hết giao tranh. Nếu Nữ Kỵ Sĩ Thép đã bị tiêu diệt, cô ta sẽ hồi sinh trước khi gào.",
+    "icon": "T_19_Pentakill_Maiden_Square"
+  }
+]
